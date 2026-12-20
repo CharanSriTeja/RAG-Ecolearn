@@ -1,0 +1,305 @@
+{
+  "chapter_id": "class_11_biointeractive_organisms_and_populations",
+  "chapter": "Biointeractive  Organisms and Populations",
+  "class_level": 11,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-15T23:58:31.878742+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 56,
+  "total_batches": 15,
+  "completed_batches": 4,
+  "cards": [
+    {
+      "card_id": "class_11_biointeractive_organisms_and_populations-001",
+      "chapter_id": "class_11_biointeractive_organisms_and_populations",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "How vs Why Questions in Biology"
+      },
+      "hook": {
+        "en": "Ever wondered why a bird sings or how it does it?"
+      },
+      "key_idea": {
+        "en": "In biology, ‘how’ questions ask for the mechanism behind a process, while ‘why’ questions seek the significance or purpose of that process. Both types help us understand life at every level of organization."
+      },
+      "local_example": {
+        "en": "Why are night‑blooming flowers generally white?"
+      },
+      "check": [
+        {
+          "question": "Which type of question seeks the mechanism behind a process?",
+          "options": [
+            "How",
+            "Why",
+            "Both",
+            "None"
+          ],
+          "correctIndex": 0,
+          "explanation": "‘How’ questions ask for the mechanism."
+        },
+        {
+          "question": "Which type of question asks about the significance of a process?",
+          "options": [
+            "How",
+            "Why",
+            "Both",
+            "None"
+          ],
+          "correctIndex": 1,
+          "explanation": "‘Why’ questions seek the significance."
+        },
+        {
+          "question": "In the example ‘Why are night‑blooming flowers generally white?’, what kind of question is it?",
+          "options": [
+            "How",
+            "Why",
+            "Both",
+            "None"
+          ],
+          "correctIndex": 1,
+          "explanation": "It asks for the significance of the flower’s color."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0004",
+          "breadcrumb": "ORGANISMS AND POPULATIONS",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_11_biointeractive_organisms_and_populations-002",
+      "chapter_id": "class_11_biointeractive_organisms_and_populations",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Population Attributes in Ecology"
+      },
+      "hook": {
+        "en": "Ever wondered how a pond’s lotus count changes yearly?"
+      },
+      "key_idea": {
+        "en": "A population is a group of individuals of the same species sharing a defined area. Unlike a single organism, a population has measurable attributes such as birth rate, death rate, sex ratio, and age distribution (age pyramid). These attributes help ecologists study natural selection and population dynamics."
+      },
+      "local_example": {
+        "en": "In a pond, 20 lotus plants produced 8 new ones, giving a birth rate of 0.4 offspring per lotus per year."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT an attribute of a population?",
+          "options": [
+            "Birth rate",
+            "Individual lifespan",
+            "Sex ratio",
+            "Age pyramid"
+          ],
+          "correctIndex": 1,
+          "explanation": "Individual lifespan is a trait of a single organism, not a population attribute."
+        },
+        {
+          "question": "If 4 out of 40 fruitflies die in a week, what is the death rate?",
+          "options": [
+            "0.1 per fruitfly per week",
+            "0.4 per fruitfly per week",
+            "0.25 per fruitfly per week"
+          ],
+          "correctIndex": 0,
+          "explanation": "Death rate = 4/40 = 0.1 individuals per fruitfly per week."
+        },
+        {
+          "question": "A population with 60% females and 40% males has what sex ratio?",
+          "options": [
+            "1:1",
+            "3:2",
+            "2:3"
+          ],
+          "correctIndex": 1,
+          "explanation": "60% females to 40% males gives a ratio of 3:2."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0005",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS",
+          "page_start": 3,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0006",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0007",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0008",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_11_biointeractive_organisms_and_populations-003",
+      "chapter_id": "class_11_biointeractive_organisms_and_populations",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Population Size and Density"
+      },
+      "hook": {
+        "en": "Ever wondered how scientists gauge a species’ presence?"
+      },
+      "key_idea": {
+        "en": "Population size, or density (N), indicates how many individuals of a species exist in a habitat. It can be measured by total number, percent cover, biomass, or relative indices like catch per trap. Accurate estimation often relies on indirect methods such as pug marks or fecal pellets."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT a method to estimate population density mentioned in the passage?",
+          "options": [
+            "Counting every individual",
+            "Using percent cover",
+            "Measuring biomass",
+            "Recording weather patterns"
+          ],
+          "correctIndex": 3,
+          "explanation": "The passage lists counting, percent cover, biomass, and relative indices, but not weather patterns as a direct method."
+        },
+        {
+          "question": "Why might total number be a meaningless measure in some cases?",
+          "options": [
+            "It is always accurate",
+            "It is difficult to count large populations",
+            "It ignores ecological roles",
+            "All of the above"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states that total number can be meaningless or difficult to determine when populations are huge or counting is time‑consuming."
+        },
+        {
+          "question": "What does the passage suggest when a single large tree is compared to many small plants?",
+          "options": [
+            "The tree has a higher density",
+            "The tree’s role is underestimated",
+            "The plants dominate the habitat",
+            "The tree is irrelevant"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage notes that stating the tree’s density as low relative to many small plants underestimates its enormous role."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0009",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0010",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0011",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_11_biointeractive_organisms_and_populations-004",
+      "chapter_id": "class_11_biointeractive_organisms_and_populations",
+      "band": "achiever",
+      "order": 4,
+      "title": {
+        "en": "Population Growth Equation"
+      },
+      "hook": {
+        "en": "How does a population change from one year to the next?"
+      },
+      "key_idea": {
+        "en": "Population density at time t+1 equals the density at time t plus births and immigrants minus deaths and emigrants: Nt+1 = Nt + [(B + I) – (D + E)]. If births plus immigration exceed deaths plus emigration, the population grows; otherwise it declines."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which term represents the number of individuals that leave the habitat?",
+          "options": [
+            "Natality",
+            "Mortality",
+            "Emigration"
+          ],
+          "correctIndex": 2,
+          "explanation": "Emigration is defined as the number of individuals who leave the habitat."
+        },
+        {
+          "question": "If B + I > D + E, what happens to the population density?",
+          "options": [
+            "It decreases",
+            "It remains constant",
+            "It increases"
+          ],
+          "correctIndex": 2,
+          "explanation": "When births plus immigrants exceed deaths plus emigrants, the population density increases."
+        },
+        {
+          "question": "Which factor is usually most important in influencing population density under normal conditions?",
+          "options": [
+            "Immigration",
+            "Emigration",
+            "Births and deaths"
+          ],
+          "correctIndex": 2,
+          "explanation": "Births and deaths are the most important factors influencing population density under normal conditions."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0013",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes > 11.1.2 Population Growth > ORGANISMS AND POPULATIONS",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_11_biointeractive_organisms_and_populations_chunk_0015",
+          "breadcrumb": "ORGANISMS AND POPULATIONS > ORGANISMS AND POPULATIONS > 11.1.1 Population Attributes > 11.1.2 Population Growth > ORGANISMS AND POPULATIONS",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

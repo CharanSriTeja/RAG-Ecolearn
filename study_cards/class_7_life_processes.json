@@ -1,0 +1,1402 @@
+{
+  "chapter_id": "class_7_life_processes",
+  "chapter": "Life Processes",
+  "class_level": 7,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:31:29.844452+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 72,
+  "total_batches": 23,
+  "completed_batches": 19,
+  "cards": [
+    {
+      "card_id": "class_7_life_processes-001",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Sunlight and Water in Plant Growth"
+      },
+      "hook": {
+        "en": "Why do some plants grow tall while others stay short?"
+      },
+      "key_idea": {
+        "en": "Plants need sunlight and water to grow. In the experiment, pot A with sunlight and water grew best, pot B with sunlight but no water grew poorly, and pot C in the dark with water grew the least. Sunlight helps plants make food, and water keeps them hydrated."
+      },
+      "local_example": {
+        "en": "Pot A (sunlight + water) grew taller and had more leaves than pot B (sunlight only) and pot C (dark + water)."
+      },
+      "check": [
+        {
+          "question": "Which pot grew the tallest after two weeks?",
+          "options": [
+            "Pot A",
+            "Pot B",
+            "Pot C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pot A had both sunlight and water, leading to the best growth."
+        },
+        {
+          "question": "What happened to the plant in pot B?",
+          "options": [
+            "It grew well",
+            "It grew poorly",
+            "It did not grow at all"
+          ],
+          "correctIndex": 1,
+          "explanation": "Without water, the plant in pot B grew poorly despite sunlight."
+        },
+        {
+          "question": "Which factor is NOT essential for plant growth?",
+          "options": [
+            "Sunlight",
+            "Water",
+            "Wind"
+          ],
+          "correctIndex": 2,
+          "explanation": "Wind is not mentioned as essential for growth in the passage."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0001",
+          "breadcrumb": "**10**",
+          "page_start": 1,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0002",
+          "breadcrumb": "**10** > **10** > **Activity 10.1: Let us test some explanations**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0003",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations**",
+          "page_start": 2,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-002",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Plants Need Sunlight and Water"
+      },
+      "hook": {
+        "en": "Why did the plant in Pot B die?"
+      },
+      "key_idea": {
+        "en": "Plants grow best when they get both sunlight and water. In the experiment, the plant in Pot A (direct sunlight + water) grew the most, the plant in Pot C (water but no sunlight) grew less, and the plant in Pot B (sunlight but no water) died. This shows both are essential."
+      },
+      "local_example": {
+        "en": "Pot A had the tallest plant after two weeks."
+      },
+      "check": [
+        {
+          "question": "Which pot had the plant that grew the most?",
+          "options": [
+            "Pot A",
+            "Pot B",
+            "Pot C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pot A had direct sunlight and water, giving the best growth."
+        },
+        {
+          "question": "What happened to the plant in Pot B?",
+          "options": [
+            "It grew taller than Pot A",
+            "It stayed the same size",
+            "It died"
+          ],
+          "correctIndex": 2,
+          "explanation": "Without water, the plant could not survive even though it had sunlight."
+        },
+        {
+          "question": "Which factor is NOT enough alone for plant growth?",
+          "options": [
+            "Sunlight",
+            "Water",
+            "Both"
+          ],
+          "correctIndex": 2,
+          "explanation": "Plants need both sunlight and water; one alone is not enough."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0004",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **10** > **Activity 10.1: Let us test some explanations** > **Table 10.1: Eff ect of sunlight and water on plant growth**",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0005",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **Table 10.1: Eff ect of sunlight and water on plant growth**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-003",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "Plants Make Their Own Food"
+      },
+      "hook": {
+        "en": "How do plants grow without eating?"
+      },
+      "key_idea": {
+        "en": "Plants use sunlight, water and carbon dioxide to make food in their leaves. The green pigment chlorophyll captures light, and the leaf’s cells convert it into starch, a stored carbohydrate."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What pigment helps plants capture sunlight?",
+          "options": [
+            "Chlorophyll",
+            "Carotene",
+            "Anthocyanin"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chlorophyll is the green pigment that captures sunlight for photosynthesis."
+        },
+        {
+          "question": "Where is starch produced in a plant?",
+          "options": [
+            "Roots",
+            "Stems",
+            "Leaves"
+          ],
+          "correctIndex": 2,
+          "explanation": "Starch is made in the leaves, which act as food factories."
+        },
+        {
+          "question": "What is the main role of chlorophyll?",
+          "options": [
+            "Store water",
+            "Capture sunlight",
+            "Make roots"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chlorophyll captures sunlight to power food production."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0007",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-004",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Starch in Leaves"
+      },
+      "hook": {
+        "en": "Why does a leaf turn blue‑black after iodine test?"
+      },
+      "key_idea": {
+        "en": "Leaves are food factories. When we remove their colour, we can see if they contain starch. Adding iodine turns a starch‑rich leaf blue‑black, showing the stored food."
+      },
+      "local_example": {
+        "en": "After decolourising, a drop of iodine made the leaf blue‑black, proving starch presence."
+      },
+      "check": [
+        {
+          "question": "What does a blue‑black leaf indicate?",
+          "options": [
+            "Presence of water",
+            "Presence of starch",
+            "Presence of oxygen"
+          ],
+          "correctIndex": 1,
+          "explanation": "Iodine turns starch blue‑black."
+        },
+        {
+          "question": "Why decolourise the leaf first?",
+          "options": [
+            "To clean it",
+            "To see colour change easily",
+            "To make it dry"
+          ],
+          "correctIndex": 1,
+          "explanation": "Decolourisation lets us observe the iodine colour change."
+        },
+        {
+          "question": "What is the role of sunlight in plants?",
+          "options": [
+            "It provides water",
+            "It helps in photosynthesis",
+            "It makes leaves blue"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sunlight is essential for plant growth and photosynthesis."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0010",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)**",
+          "page_start": 4,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0011",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0012",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)**",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-005",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 5,
+      "title": {
+        "en": "Sunlight and Starch Production"
+      },
+      "hook": {
+        "en": "Why do green leaves turn blue‑black after iodine test?"
+      },
+      "key_idea": {
+        "en": "Plants make food (starch) in green parts of leaves using sunlight. When a leaf is exposed to light, the green cells produce starch, which turns blue‑black after iodine test. In dark, no starch forms, so the color stays unchanged."
+      },
+      "local_example": {
+        "en": "The plant kept in sunlight showed blue‑black colour in green parts after iodine test, proving starch formation."
+      },
+      "check": [
+        {
+          "question": "What happens to green leaf parts after iodine test when the plant was kept in sunlight?",
+          "options": [
+            "They turn blue‑black",
+            "They stay green",
+            "They turn yellow",
+            "They turn red"
+          ],
+          "correctIndex": 0,
+          "explanation": "Iodine reacts with starch, turning green parts blue‑black."
+        },
+        {
+          "question": "What was observed in the dark‑kept plant after iodine test?",
+          "options": [
+            "Blue‑black colour",
+            "No colour change",
+            "Green colour",
+            "Yellow colour"
+          ],
+          "correctIndex": 1,
+          "explanation": "No starch formed in dark, so iodine test showed no colour change."
+        },
+        {
+          "question": "Which part of the leaf is called the food factory of plants?",
+          "options": [
+            "Stem",
+            "Root",
+            "Leaf",
+            "Flower"
+          ],
+          "correctIndex": 2,
+          "explanation": "Leaves are the food factories where starch is produced."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0013",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0014",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)** > **Activity 10.3: Let us check**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0015",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)** > **Activity 10.3: Let us check** > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)** > **Table 10.2: Presence of starch in green and non-green parts of the leaves of plants**",
+          "page_start": 5,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-006",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 6,
+      "title": {
+        "en": "Chlorophyll and Starch Production"
+      },
+      "hook": {
+        "en": "Why do green parts of leaves make food while others don’t?"
+      },
+      "key_idea": {
+        "en": "Chlorophyll in green leaf patches captures sunlight and helps plants make starch. When a leaf is kept in sunlight, the green parts turn blue‑black after iodine test, showing starch. In dark or non‑green parts, no starch appears because chlorophyll is missing or insufficient."
+      },
+      "local_example": {
+        "en": "Bhaskar saw blue‑black colour only on green patches of a leaf kept in sunlight, showing starch was made there."
+      },
+      "check": [
+        {
+          "question": "What happens to green leaf patches in sunlight?",
+          "options": [
+            "They turn blue‑black after iodine test",
+            "They become red",
+            "They dry out"
+          ],
+          "correctIndex": 0,
+          "explanation": "Iodine test shows starch in green patches exposed to sunlight."
+        },
+        {
+          "question": "Why do non‑green patches not show blue‑black colour?",
+          "options": [
+            "They lack enough chlorophyll to make starch",
+            "They have too much starch",
+            "They are always in sunlight"
+          ],
+          "correctIndex": 0,
+          "explanation": "Non‑green patches may not have enough chlorophyll to produce detectable starch."
+        },
+        {
+          "question": "What does the blue‑black colour indicate?",
+          "options": [
+            "Presence of starch",
+            "Presence of chlorophyll",
+            "Presence of water"
+          ],
+          "correctIndex": 0,
+          "explanation": "Blue‑black colour after iodine test indicates starch presence."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0016",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)** > **Table 10.2: Presence of starch in green and non-green parts of the leaves of plants**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0018",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)** > FASCINATING FACTS",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-007",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 7,
+      "title": {
+        "en": "CO₂: Plant’s Food Factory Fuel"
+      },
+      "hook": {
+        "en": "Why do plants need air to make food?"
+      },
+      "key_idea": {
+        "en": "Plants use leaves as food factories. They need a gas from air, carbon dioxide (CO₂), to prepare food. The experiment shows CO₂ is absorbed by the leaf to make food."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which gas from air is essential for plant food preparation?",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide"
+          ],
+          "correctIndex": 2,
+          "explanation": "Plants need CO₂ to make food."
+        },
+        {
+          "question": "What happens when a leaf is kept in the dark?",
+          "options": [
+            "It stores more starch",
+            "It loses stored starch",
+            "It grows faster"
+          ],
+          "correctIndex": 1,
+          "explanation": "Darkness makes the plant destarch."
+        },
+        {
+          "question": "Why is caustic soda used in the experiment?",
+          "options": [
+            "It provides oxygen",
+            "It absorbs CO₂",
+            "It feeds the plant"
+          ],
+          "correctIndex": 1,
+          "explanation": "Caustic soda absorbs CO₂ from the air."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0019",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **Activity 10.2: Let us check (demonstration activity)** > FASCINATING FACTS > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.4: Let us experiment (demonstration activity)**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0020",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.4: Let us experiment (demonstration activity)**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0021",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.4: Let us experiment (demonstration activity)**",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-008",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 8,
+      "title": {
+        "en": "Air Helps Plants Make Food"
+      },
+      "hook": {
+        "en": "Why do plants need air to grow?"
+      },
+      "key_idea": {
+        "en": "Plants use air, especially carbon dioxide, to make food in their leaves. The leaves, called food factories, use sunlight, water, and chlorophyll to combine carbon dioxide into starch. Without air, the plant cannot produce food."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What is the main gas from air that plants use to make food?",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide"
+          ],
+          "correctIndex": 2,
+          "explanation": "Plants need carbon dioxide from air to produce food."
+        },
+        {
+          "question": "Which part of the plant is called the food factory?",
+          "options": [
+            "Roots",
+            "Stem",
+            "Leaves"
+          ],
+          "correctIndex": 2,
+          "explanation": "Leaves are the food factories of plants."
+        },
+        {
+          "question": "What happens if a plant is kept in a closed bottle with no air?",
+          "options": [
+            "It grows faster",
+            "It stops making food",
+            "It produces more oxygen"
+          ],
+          "correctIndex": 1,
+          "explanation": "Without air, the plant cannot make food."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0022",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.4: Let us experiment (demonstration activity)**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0023",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.4: Let us experiment (demonstration activity)**",
+          "page_start": 7,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0024",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.4: Let us experiment (demonstration activity)**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0025",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Table 10.3: Role of air in the preparation of starch by plants**",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-009",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 9,
+      "title": {
+        "en": "Photosynthesis and CO₂"
+      },
+      "hook": {
+        "en": "Why does a leaf turn blue‑black when exposed to air?"
+      },
+      "key_idea": {
+        "en": "Plants make food in their leaves using sunlight, water, chlorophyll and carbon dioxide from the air. This process is called photosynthesis. The leaf is the main site where this happens."
+      },
+      "local_example": {
+        "en": "The part of the leaf outside the bottle turned blue‑black, showing starch was made, while the part inside the bottle did not, proving CO₂ is needed."
+      },
+      "check": [
+        {
+          "question": "What is the main site of photosynthesis in a plant?",
+          "options": [
+            "Roots",
+            "Stem",
+            "Leaves"
+          ],
+          "correctIndex": 2,
+          "explanation": "Leaves contain chlorophyll and are the primary site for photosynthesis."
+        },
+        {
+          "question": "Which gas is essential for plants to make food?",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide"
+          ],
+          "correctIndex": 2,
+          "explanation": "Plants take in CO₂ from the air to produce food during photosynthesis."
+        },
+        {
+          "question": "What happens to the leaf part inside the bottle?",
+          "options": [
+            "It turns blue‑black",
+            "It turns green",
+            "It does not turn blue‑black"
+          ],
+          "correctIndex": 2,
+          "explanation": "The caustic soda inside the bottle absorbs CO₂, so no starch forms and it stays colorless."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0026",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Table 10.3: Role of air in the preparation of starch by plants**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0027",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Table 10.3: Role of air in the preparation of starch by plants**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0028",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Table 10.3: Role of air in the preparation of starch by plants**",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-010",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 10,
+      "title": {
+        "en": "Oxygen Released in Photosynthesis"
+      },
+      "hook": {
+        "en": "Why does a plant bubble when you light it up?"
+      },
+      "key_idea": {
+        "en": "Plants use light, water, and carbon dioxide to make food. During this process, they release oxygen as a gas. The experiment with the inverted test tube shows bubbles forming, and a matchstick lights, proving the gas is oxygen."
+      },
+      "local_example": {
+        "en": "In the experiment, bubbles appeared in the inverted test tube when the plant was exposed to sunlight, and a matchstick lit, showing oxygen was released."
+      },
+      "check": [
+        {
+          "question": "What gas is released during photosynthesis?",
+          "options": [
+            "Nitrogen",
+            "Oxygen",
+            "Carbon dioxide"
+          ],
+          "correctIndex": 1,
+          "explanation": "The experiment showed bubbles that could light a match, indicating oxygen."
+        },
+        {
+          "question": "Which condition is needed for photosynthesis to release oxygen?",
+          "options": [
+            "Darkness",
+            "Sunlight",
+            "No water"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states oxygen is released when the plant is in sunlight."
+        },
+        {
+          "question": "What did the matchstick test prove?",
+          "options": [
+            "Plants absorb oxygen",
+            "Plants release oxygen",
+            "Plants produce carbon dioxide"
+          ],
+          "correctIndex": 1,
+          "explanation": "The matchstick lit, proving the gas was oxygen."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0029",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Table 10.3: Role of air in the preparation of starch by plants** > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.5: Let us explore**",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0030",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.5: Let us explore**",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0031",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.5: Let us explore**",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0032",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.5: Let us explore**",
+          "page_start": 9,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-011",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 11,
+      "title": {
+        "en": "How Plants Make Food"
+      },
+      "hook": {
+        "en": "Ever wondered how a leaf turns sunlight into sugar?"
+      },
+      "key_idea": {
+        "en": "Plants use photosynthesis to make food. They need water, sunlight, carbon dioxide from air, and chlorophyll. The leaf’s cells use these to produce glucose, an energy source, and later store it as starch. Oxygen is released as a by‑product."
+      },
+      "local_example": {
+        "en": "Leaves are the food factories of plants, where photosynthesis happens."
+      },
+      "check": [
+        {
+          "question": "What is the main product of photosynthesis?",
+          "options": [
+            "Oxygen",
+            "Glucose",
+            "Water"
+          ],
+          "correctIndex": 1,
+          "explanation": "Glucose is the food made by plants during photosynthesis."
+        },
+        {
+          "question": "Which part of the plant exchanges gases?",
+          "options": [
+            "Roots",
+            "Stem",
+            "Leaves"
+          ],
+          "correctIndex": 2,
+          "explanation": "Leaves allow carbon dioxide in and oxygen out."
+        },
+        {
+          "question": "What does chlorophyll help the plant do?",
+          "options": [
+            "Store water",
+            "Absorb sunlight",
+            "Release oxygen"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chlorophyll captures sunlight for photosynthesis."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0033",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > **10.2.2 Role of** air in the preparation of food > **Activity 10.5: Let us explore** > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0034",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0035",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > KNOW A SCIENTIST",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0036",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > KNOW A SCIENTIST",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-012",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 12,
+      "title": {
+        "en": "Leaves: Food Factories"
+      },
+      "hook": {
+        "en": "Why do leaves look so green? Find out!"
+      },
+      "key_idea": {
+        "en": "Leaves are the main food factories of plants. They use sunlight, water, and carbon dioxide to make food through photosynthesis. The green colour comes from chlorophyll, which helps capture light."
+      },
+      "local_example": {
+        "en": "Collect a leaf from a plant such as money plant or hibiscus and observe its green colour."
+      },
+      "check": [
+        {
+          "question": "What is the main role of leaves in a plant?",
+          "options": [
+            "Store water",
+            "Make food",
+            "Produce flowers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Leaves make food through photosynthesis."
+        },
+        {
+          "question": "Which pigment gives leaves their green colour?",
+          "options": [
+            "Chlorophyll",
+            "Carotene",
+            "Anthocyanin"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chlorophyll is the green pigment in leaves."
+        },
+        {
+          "question": "What process do leaves use to make food?",
+          "options": [
+            "Respiration",
+            "Photosynthesis",
+            "Transpiration"
+          ],
+          "correctIndex": 1,
+          "explanation": "Leaves use photosynthesis to produce food."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0037",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > KNOW A SCIENTIST > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > **Activity 10.6: Let us examine (demonstration activity)**",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0038",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > **Activity 10.6: Let us examine (demonstration activity)**",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0039",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > **Activity 10.6: Let us examine (demonstration activity)**",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-013",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 13,
+      "title": {
+        "en": "Stomata: Tiny Gases Gates"
+      },
+      "hook": {
+        "en": "Why do leaves have little holes? Find out!"
+      },
+      "key_idea": {
+        "en": "Stomata are tiny pores on leaf surfaces that allow plants to exchange gases. They let carbon dioxide in for photosynthesis and release oxygen and water vapor out."
+      },
+      "local_example": {
+        "en": "The picture in Fig. 10.6 shows stomata on a leaf peel."
+      },
+      "check": [
+        {
+          "question": "What is the main function of stomata?",
+          "options": [
+            "Store water",
+            "Exchange gases",
+            "Produce food"
+          ],
+          "correctIndex": 1,
+          "explanation": "Stomata allow gas exchange for photosynthesis."
+        },
+        {
+          "question": "Where are stomata usually found?",
+          "options": [
+            "Roots",
+            "Stem",
+            "Leaves"
+          ],
+          "correctIndex": 2,
+          "explanation": "Stomata are on the leaf surface."
+        },
+        {
+          "question": "What happens if stomata close?",
+          "options": [
+            "Plant grows faster",
+            "Plant stops gas exchange",
+            "Plant produces more food"
+          ],
+          "correctIndex": 1,
+          "explanation": "Closed stomata stop gas exchange."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0040",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > **Activity 10.6: Let us examine (demonstration activity)**",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0041",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.2.1 Leaves: the **̒** food factories **̓** of plants > 10.2.3 Photosynthesis: in a nutshell > **Activity 10.6: Let us examine (demonstration activity)**",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-014",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 14,
+      "title": {
+        "en": "Water Moves Up Plants"
+      },
+      "hook": {
+        "en": "Why does red ink rise in a plant?"
+      },
+      "key_idea": {
+        "en": "Plants absorb water from the soil and carry it up through tiny tubes called xylem. The water moves because of pressure and the plant’s need for nutrients."
+      },
+      "local_example": {
+        "en": "In the experiment, red ink in tumbler B rose into the plant’s stem, showing water transport."
+      },
+      "check": [
+        {
+          "question": "What carries water up in a plant?",
+          "options": [
+            "Roots",
+            "Leaves",
+            "Xylem"
+          ],
+          "correctIndex": 2,
+          "explanation": "Xylem is the tissue that transports water."
+        },
+        {
+          "question": "Why did the red ink rise in the plant?",
+          "options": [
+            "It was attracted to light",
+            "It followed the water flow",
+            "It was repelled by the stem"
+          ],
+          "correctIndex": 1,
+          "explanation": "The ink moved with the water moving up the stem."
+        },
+        {
+          "question": "What is the main purpose of water transport in plants?",
+          "options": [
+            "To cool the plant",
+            "To provide nutrients",
+            "To make flowers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Water carries minerals and nutrients from roots to leaves."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0043",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.1 Transport of water and minerals > **Activity 10.7: Let us experiment**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0044",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.1 Transport of water and minerals > **Activity 10.7: Let us experiment**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0045",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.1 Transport of water and minerals > **Activity 10.7: Let us experiment**",
+          "page_start": 12,
+          "page_end": 12
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-015",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 15,
+      "title": {
+        "en": "How Plants Move Water"
+      },
+      "hook": {
+        "en": "Ever wondered how a plant drinks from the soil?"
+      },
+      "key_idea": {
+        "en": "Plants use xylem to carry water and minerals from roots to leaves. When a twig is cut and placed in coloured water, the colour moves up the stem, showing the path of water transport."
+      },
+      "local_example": {
+        "en": "In the experiment, a cut twig placed in coloured water showed the colour rising in the stem after one day."
+      },
+      "check": [
+        {
+          "question": "What part of the plant carries water from roots to leaves?",
+          "options": [
+            "Phloem",
+            "Xylem",
+            "Stomata"
+          ],
+          "correctIndex": 1,
+          "explanation": "Xylem is the tissue that transports water and minerals."
+        },
+        {
+          "question": "What happened when the twig was placed in coloured water?",
+          "options": [
+            "Colour stayed at the cut end",
+            "Colour moved up the stem",
+            "Colour disappeared"
+          ],
+          "correctIndex": 1,
+          "explanation": "The coloured water moved up the stem, showing water transport."
+        },
+        {
+          "question": "Which experiment showed red colour in leaves?",
+          "options": [
+            "Tumbler A",
+            "Tumbler B",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tumbler B had red colour in stem, leaves, and flowers after one day."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0046",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.1 Transport of water and minerals > **Activity 10.7: Let us experiment**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0047",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.1 Transport of water and minerals > **Activity 10.7: Let us experiment**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0048",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.1 Transport of water and minerals > **Activity 10.7: Let us experiment**",
+          "page_start": 12,
+          "page_end": 12
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-016",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 16,
+      "title": {
+        "en": "Transport of Water and Food in Plants"
+      },
+      "hook": {
+        "en": "Ever wondered how a plant drinks and feeds itself?"
+      },
+      "key_idea": {
+        "en": "Plants move water and minerals from roots to leaves through xylem, a thin tube‑like structure. Food made in leaves travels to other parts via phloem, another set of tubes. Both help the plant grow and store food."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What carries water up the plant?",
+          "options": [
+            "Phloem",
+            "Xylem",
+            "Roots"
+          ],
+          "correctIndex": 1,
+          "explanation": "Xylem transports water and minerals upward."
+        },
+        {
+          "question": "Where is food produced in a plant?",
+          "options": [
+            "Roots",
+            "Leaves",
+            "Stem"
+          ],
+          "correctIndex": 1,
+          "explanation": "Leaves are the primary site for photosynthesis."
+        },
+        {
+          "question": "Through which structure does food move?",
+          "options": [
+            "Xylem",
+            "Phloem",
+            "Leaves"
+          ],
+          "correctIndex": 1,
+          "explanation": "Phloem carries food from leaves to other parts."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0049",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.1 Transport of water and minerals > **Activity 10.7: Let us experiment**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0050",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food",
+          "page_start": 12,
+          "page_end": 12
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-017",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 17,
+      "title": {
+        "en": "How Plants Move Water"
+      },
+      "hook": {
+        "en": "Ever wondered how a plant drinks from the soil to its leaves?"
+      },
+      "key_idea": {
+        "en": "Plants transport water and food from roots to leaves through a process called transpiration. The water moves up a long tube called the xylem, pulled by evaporation from leaf surfaces."
+      },
+      "local_example": {
+        "en": "Soak moong bean seeds in water, place them on wet cotton in a conical flask, and observe the rise of water in tubes after 24 hours."
+      },
+      "check": [
+        {
+          "question": "What pulls water up through a plant's xylem?",
+          "options": [
+            "Photosynthesis",
+            "Transpiration",
+            "Root pressure"
+          ],
+          "correctIndex": 1,
+          "explanation": "Evaporation from leaf surfaces creates a pull that draws water upward."
+        },
+        {
+          "question": "In the experiment, what keeps the cotton wet?",
+          "options": [
+            "Dry air",
+            "Moist cotton",
+            "Sunlight"
+          ],
+          "correctIndex": 1,
+          "explanation": "The cotton is moistened with water to maintain moisture for the seeds."
+        },
+        {
+          "question": "Why is the conical flask left in the dark?",
+          "options": [
+            "To prevent photosynthesis",
+            "To keep the experiment simple",
+            "To avoid light damage"
+          ],
+          "correctIndex": 0,
+          "explanation": "Darkness stops photosynthesis, focusing the experiment on water movement."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0052",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food > **Activity 10.8: Let us fi nd out (demonstration activity)**",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0053",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food > **Activity 10.8: Let us fi nd out (demonstration activity)**",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0054",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food > **Activity 10.8: Let us fi nd out (demonstration activity)**",
+          "page_start": 13,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-018",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 18,
+      "title": {
+        "en": "Plant Respiration Basics"
+      },
+      "hook": {
+        "en": "Why does lime water turn milky when seeds are inside a tube?"
+      },
+      "key_idea": {
+        "en": "Plants breathe by respiration. Glucose + oxygen gives carbon dioxide, water and energy. The CO₂ makes lime water milky, showing that seeds produce CO₂ while breathing."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What happens to glucose during plant respiration?",
+          "options": [
+            "It turns into sugar",
+            "It breaks down",
+            "It disappears"
+          ],
+          "correctIndex": 1,
+          "explanation": "Glucose is broken down during respiration."
+        },
+        {
+          "question": "What makes lime water milky in the test tube?",
+          "options": [
+            "Water",
+            "Oxygen",
+            "Carbon dioxide"
+          ],
+          "correctIndex": 2,
+          "explanation": "CO₂ turns lime water milky."
+        },
+        {
+          "question": "Which part of the plant also does respiration?",
+          "options": [
+            "Only green parts",
+            "Only non‑green parts",
+            "All parts"
+          ],
+          "correctIndex": 2,
+          "explanation": "All parts of a plant respire."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0055",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food > **Activity 10.8: Let us fi nd out (demonstration activity)**",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0056",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food > **Activity 10.8: Let us fi nd out (demonstration activity)**",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0057",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food > **Activity 10.8: Let us fi nd out (demonstration activity)**",
+          "page_start": 13,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_life_processes-019",
+      "chapter_id": "class_7_life_processes",
+      "band": "explorer",
+      "order": 19,
+      "title": {
+        "en": "Transport in Plants"
+      },
+      "hook": {
+        "en": "How do plants move water and food inside?"
+      },
+      "key_idea": {
+        "en": "Plants have two main tubes: xylem carries water and minerals from roots to leaves, while phloem carries food (glucose) from leaves to all parts of the plant."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What does xylem transport?",
+          "options": [
+            "Food",
+            "Water and minerals",
+            "Oxygen",
+            "Carbon dioxide"
+          ],
+          "correctIndex": 1,
+          "explanation": "Xylem carries water and minerals from roots."
+        },
+        {
+          "question": "Which tube carries food from leaves?",
+          "options": [
+            "Xylem",
+            "Phloem",
+            "Stomata",
+            "Chlorophyll"
+          ],
+          "correctIndex": 1,
+          "explanation": "Phloem carries food from leaves to all parts of the plant."
+        },
+        {
+          "question": "Where do stomata help?",
+          "options": [
+            "Transport water",
+            "Exchange gases",
+            "Store food",
+            "Produce chlorophyll"
+          ],
+          "correctIndex": 1,
+          "explanation": "Stomata help in the exchange of oxygen and carbon dioxide."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_life_processes_chunk_0058",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > 10.3.2 Transport of food > **Activity 10.8: Let us fi nd out (demonstration activity)** > **10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > In a Nutshell",
+          "page_start": 13,
+          "page_end": 14
+        },
+        {
+          "chunk_id": "class_7_life_processes_chunk_0059",
+          "breadcrumb": "**10** > **Activity 10.1: Let us test some explanations** > **फलकुसुमसंपदुिचता रोपणतो भवित केवलान् न यत: ।** > 10.3 Trans **p** ort in Plants > In a Nutshell",
+          "page_start": 14,
+          "page_end": 14
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

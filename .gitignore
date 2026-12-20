@@ -1,0 +1,21 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw/intermediate PDF extraction artifacts (large, not needed at runtime)
+raw/
+extracted/
+figures/
+
+# OS / editor files
+.DS_Store
+Thumbs.db

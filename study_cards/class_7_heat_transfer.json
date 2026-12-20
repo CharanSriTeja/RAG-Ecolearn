@@ -1,0 +1,1363 @@
+{
+  "chapter_id": "class_7_heat_transfer",
+  "chapter": "Heat Transfer",
+  "class_level": 7,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:20:59.688095+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 60,
+  "total_batches": 20,
+  "completed_batches": 19,
+  "cards": [
+    {
+      "card_id": "class_7_heat_transfer-001",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Heat Moves Through Metals"
+      },
+      "hook": {
+        "en": "Ever wonder why a metal spoon gets hot fast?"
+      },
+      "key_idea": {
+        "en": "Heat moves from the hot end to the cold end of a metal by conduction. In a metal strip, atoms vibrate and pass energy to neighboring atoms, so the whole strip warms up. This is why metal pans heat quickly."
+      },
+      "local_example": {
+        "en": "Pema sees her grandmother cooking thukpa in a metal pan, and the pan heats fast because metal conducts heat well."
+      },
+      "check": [
+        {
+          "question": "What is the main way heat travels in a metal strip?",
+          "options": [
+            "By radiation",
+            "By conduction",
+            "By convection"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heat moves through the metal by conduction, where atoms transfer energy to neighbors."
+        },
+        {
+          "question": "Why does a metal pan heat up quickly?",
+          "options": [
+            "It reflects heat",
+            "It conducts heat",
+            "It absorbs light"
+          ],
+          "correctIndex": 1,
+          "explanation": "Metal conducts heat, so heat from the stove spreads fast across the pan."
+        },
+        {
+          "question": "In the experiment, what is used to heat the metal strip?",
+          "options": [
+            "A candle or spirit lamp",
+            "A refrigerator",
+            "A fan"
+          ],
+          "correctIndex": 0,
+          "explanation": "The activity says to heat the strip with a candle or spirit lamp."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0001",
+          "breadcrumb": "**Heat Transfer 7 in Nature**",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0002",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment**",
+          "page_start": 1,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0003",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment**",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-002",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Heat Moves by Conduction"
+      },
+      "hook": {
+        "en": "Why did the pin nearest the flame fall first?"
+      },
+      "key_idea": {
+        "en": "Heat moves through a solid by conduction. When one part of a metal strip gets hot, its particles vibrate and give heat to neighboring particles. The heat travels along the strip, melting wax on pins one by one, but the particles themselves stay in place."
+      },
+      "local_example": {
+        "en": "The pin closest to the candle flame (pin I) fell first, followed by pins II, III, and IV."
+      },
+      "check": [
+        {
+          "question": "Which part of the metal strip gets hot first?",
+          "options": [
+            "The end near the candle flame",
+            "The end far from the flame",
+            "Both ends equally",
+            "None of the above"
+          ],
+          "correctIndex": 0,
+          "explanation": "The flame heats the end of the strip nearest it."
+        },
+        {
+          "question": "What happens to the particles in the metal during conduction?",
+          "options": [
+            "They move from one place to another",
+            "They vibrate and transfer heat",
+            "They melt",
+            "They shrink"
+          ],
+          "correctIndex": 1,
+          "explanation": "Particles vibrate and pass heat to neighbors."
+        },
+        {
+          "question": "Why did all the pins not fall together?",
+          "options": [
+            "They were glued differently",
+            "Heat reached each pin at different times",
+            "The strip was uneven",
+            "The wax was different"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heat travels along the strip, reaching pins at different times."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0004",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment** > **Table 7.1: Falling of pins**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0006",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment** > **Table 7.1: Falling of pins**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-003",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "Good and Poor Conductors of Heat"
+      },
+      "hook": {
+        "en": "Why does a metal spoon heat up faster than a wooden one?"
+      },
+      "key_idea": {
+        "en": "Materials that let heat pass through easily are called good conductors (e.g., steel, metal). Materials that resist heat flow are poor conductors or insulators (e.g., wood, glass, clay). This is why metal utensils cook food quickly and clay cups keep tea hot."
+      },
+      "local_example": {
+        "en": "Tea kept in a porcelain cup stays hot longer because porcelain is a poor conductor of heat."
+      },
+      "check": [
+        {
+          "question": "Which material is a good conductor of heat?",
+          "options": [
+            "Wood",
+            "Steel",
+            "Glass"
+          ],
+          "correctIndex": 1,
+          "explanation": "Steel conducts heat well, so it is a good conductor."
+        },
+        {
+          "question": "Why does a wooden spoon stay cool after cooking?",
+          "options": [
+            "It is a good conductor",
+            "It is a poor conductor",
+            "It melts"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wood resists heat flow, making it a poor conductor."
+        },
+        {
+          "question": "Which of these is an insulator?",
+          "options": [
+            "Metal",
+            "Clay",
+            "Steel"
+          ],
+          "correctIndex": 1,
+          "explanation": "Clay does not allow heat to pass easily, so it is an insulator."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0007",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment** > **Table 7.1: Falling of pins**",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0008",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment** > **Table 7.1: Falling of pins** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment** > **Table 7.1: Falling of pins** > **Table 7.2: List of good or poor conductors of heat**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-004",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Air as a Poor Heat Conductor"
+      },
+      "hook": {
+        "en": "Why do we feel warm in woollen clothes?"
+      },
+      "key_idea": {
+        "en": "Air trapped in fabrics or between layers is a poor conductor of heat. It slows down heat flow from our bodies to the outside, keeping us warm. This principle is used in clothing and house walls."
+      },
+      "local_example": {
+        "en": "Woollen fabric traps air in its pores, reducing heat flow from our bodies to surroundings."
+      },
+      "check": [
+        {
+          "question": "What keeps us warm in woollen clothes?",
+          "options": [
+            "More fabric",
+            "Air trapped in pores",
+            "Heat from the sun"
+          ],
+          "correctIndex": 1,
+          "explanation": "Air trapped in the pores of woollen fabric is a poor conductor of heat, reducing heat loss."
+        },
+        {
+          "question": "Why do two thin blankets feel warmer than one thick blanket?",
+          "options": [
+            "They are lighter",
+            "They trap more air",
+            "They are made of wool"
+          ],
+          "correctIndex": 1,
+          "explanation": "Air between two thin blankets acts as a poor conductor, keeping us warm."
+        },
+        {
+          "question": "Which material is a poor conductor of heat?",
+          "options": [
+            "Wood",
+            "Copper",
+            "Steel"
+          ],
+          "correctIndex": 0,
+          "explanation": "Wood is mentioned as a poor conductor of heat in the passage."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0010",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > **Activity 7.1: Let us experiment** > **Table 7.1: Falling of pins** > **Table 7.2: List of good or poor conductors of heat**",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-005",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 5,
+      "title": {
+        "en": "Hot Air Rises"
+      },
+      "hook": {
+        "en": "Why does the cup lift when the candle burns?"
+      },
+      "key_idea": {
+        "en": "When air is heated, it expands and becomes lighter. The lighter air rises, pushing the cup upward. This is a basic example of convection, where heat moves through rising warm air."
+      },
+      "local_example": {
+        "en": "The cup under the candle rises because the heated air inside it expands and becomes lighter."
+      },
+      "check": [
+        {
+          "question": "What happens to air when it is heated?",
+          "options": [
+            "It becomes heavier",
+            "It becomes lighter",
+            "It stays the same"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heating makes air expand, so it occupies more space and becomes lighter."
+        },
+        {
+          "question": "Why does the cup lift?",
+          "options": [
+            "The candle pushes it",
+            "The air inside becomes lighter",
+            "The candle cools the air"
+          ],
+          "correctIndex": 1,
+          "explanation": "The lighter air inside the cup rises, lifting the cup."
+        },
+        {
+          "question": "What is this process called?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The movement of heat by rising warm air is convection."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0013",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate**",
+          "page_start": 4,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0014",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Observation about the cups Probable reasons for the observation**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0015",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Observation about the cups Probable reasons for the observation**",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-006",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 6,
+      "title": {
+        "en": "Heat Moves in Liquids"
+      },
+      "hook": {
+        "en": "Ever wondered why hot water rises?"
+      },
+      "key_idea": {
+        "en": "In liquids, heat moves by convection. When part of the liquid gets hot, it becomes lighter and rises, while cooler liquid sinks. This creates a cycle that spreads heat through the liquid."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What happens to hot liquid in a beaker?",
+          "options": [
+            "It sinks",
+            "It rises",
+            "It stays still"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hot liquid is lighter and rises."
+        },
+        {
+          "question": "What causes the cycle of rising and sinking?",
+          "options": [
+            "Gravity only",
+            "Heat only",
+            "Heat and gravity"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heat makes liquid lighter; gravity pulls the cooler liquid down."
+        },
+        {
+          "question": "Which activity shows this?",
+          "options": [
+            "Burning incense in sun",
+            "Placing candle under beaker",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "explanation": "The candle under the beaker heats the water, causing convection."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0017",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Observation about the cups Probable reasons for the observation** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Activity 7.3: Let us fi nd out**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0018",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Activity 7.3: Let us fi nd out**",
+          "page_start": 5,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-007",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 7,
+      "title": {
+        "en": "Convection in Water"
+      },
+      "hook": {
+        "en": "Why does the coloured streak rise and fall in the beaker?"
+      },
+      "key_idea": {
+        "en": "When the bottom water is heated it expands, becomes lighter and rises. Cooler water from the sides moves down to replace it. This cycle keeps repeating, moving heat through the liquid. This movement of hot and cold water is called convection."
+      },
+      "local_example": {
+        "en": "The coloured streak in the beaker rises in the middle and falls from the sides as heat is supplied."
+      },
+      "check": [
+        {
+          "question": "What happens to water when it is heated at the bottom of the beaker?",
+          "options": [
+            "It becomes heavier and sinks",
+            "It becomes lighter and rises",
+            "It turns into steam"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heating makes water expand and become lighter, so it rises."
+        },
+        {
+          "question": "Why does water from the sides move downwards?",
+          "options": [
+            "Because it is hotter",
+            "Because it is cooler and heavier",
+            "Because it is lighter"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cooler side water is heavier and moves down to replace rising hot water."
+        },
+        {
+          "question": "What is the process of this movement called?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The cycle of rising hot and falling cool water is convection."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0019",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Activity 7.3: Let us fi nd out**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0020",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Activity 7.3: Let us fi nd out**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0021",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Activity 7.3: Let us fi nd out**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-008",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 8,
+      "title": {
+        "en": "Convection Heats Land and Sea"
+      },
+      "hook": {
+        "en": "Why does sand get hotter than sea during the day?"
+      },
+      "key_idea": {
+        "en": "Convection is the transfer of heat by the movement of particles in liquids and gases. In a sunny day, the air above the sand moves up, carrying heat, while cooler air comes down. This makes the sand warmer than the sea. At night, the process reverses and the sand cools faster."
+      },
+      "local_example": {
+        "en": "Palden saw that on a beach in Kerala, the sand was hotter than the sea during the day and cooler at night."
+      },
+      "check": [
+        {
+          "question": "What causes the sand to heat up faster than the sea during the day?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Convection moves warm air from the sand to the sea, heating the sand more."
+        },
+        {
+          "question": "During the night, why does the sand become cooler than the sea?",
+          "options": [
+            "Sand loses heat faster",
+            "Sea loses heat faster",
+            "Sand gains heat faster"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sand loses heat faster through convection, making it cooler."
+        },
+        {
+          "question": "Which of the following is NOT a way heat is transferred?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Reflection"
+          ],
+          "correctIndex": 2,
+          "explanation": "Reflection is not a heat transfer method described here."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0022",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > **Table 7.3: Recording observations and probable reasons** > **Activity 7.3: Let us fi nd out** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0023",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Activity 7.4: Let us investigate**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0024",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Activity 7.4: Let us investigate**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-009",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 9,
+      "title": {
+        "en": "Soil Heats Faster Than Water"
+      },
+      "hook": {
+        "en": "Why does soil warm up quicker than water?"
+      },
+      "key_idea": {
+        "en": "When both soil and water are heated, the soil’s temperature rises faster because it has a lower heat capacity and conducts heat more readily. After 20 minutes, the soil’s temperature is higher than the water’s, showing it heats up quicker."
+      },
+      "local_example": {
+        "en": "After 20 minutes, the temperature of the soil rises more than that of the water, indicating soil heats up faster."
+      },
+      "check": [
+        {
+          "question": "Which material heats up faster in the experiment?",
+          "options": [
+            "Soil",
+            "Water",
+            "Both equally"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states the soil’s temperature rises more than the water’s after 20 minutes."
+        },
+        {
+          "question": "What happens to the soil and water when they cool?",
+          "options": [
+            "Soil cools faster",
+            "Water cools faster",
+            "They cool at the same rate"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says the soil cools faster than water after heating."
+        },
+        {
+          "question": "Why does soil heat up faster?",
+          "options": [
+            "Higher heat capacity",
+            "Lower heat capacity",
+            "Same heat capacity"
+          ],
+          "correctIndex": 1,
+          "explanation": "Soil has a lower heat capacity, so it heats up faster than water."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0025",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Activity 7.4: Let us investigate** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Table 7.4: Temperature of soil and water when heated**",
+          "page_start": 6,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0026",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Table 7.4: Temperature of soil and water when heated**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0027",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Table 7.4: Temperature of soil and water when heated**",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-010",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 10,
+      "title": {
+        "en": "Sea and Land Breezes"
+      },
+      "hook": {
+        "en": "Why does wind change direction from day to night near the sea?"
+      },
+      "key_idea": {
+        "en": "During the day, land heats faster than sea, making warm air rise and pulling cooler sea air inland – this is the sea breeze. At night, land cools faster, warm sea air rises and cooler land air moves out to sea, creating a land breeze."
+      },
+      "local_example": {
+        "en": "People living in coastal areas experience that the direction of the wind reverses in the day and night."
+      },
+      "check": [
+        {
+          "question": "What causes a sea breeze?",
+          "options": [
+            "Land heats faster than sea",
+            "Sea heats faster than land",
+            "Both heat at same rate"
+          ],
+          "correctIndex": 0,
+          "explanation": "Land heats faster, warm air rises, pulling cooler sea air inland."
+        },
+        {
+          "question": "What happens at night near the sea?",
+          "options": [
+            "Sea breeze continues",
+            "Land breeze forms",
+            "No breeze"
+          ],
+          "correctIndex": 1,
+          "explanation": "Land cools faster, warm sea air rises, cooler land air moves to sea."
+        },
+        {
+          "question": "Which statement is true?",
+          "options": [
+            "Wind direction stays same day and night",
+            "Wind direction reverses day and night",
+            "Wind only blows during day"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wind direction reverses from day to night near the sea."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0028",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Table 7.4: Temperature of soil and water when heated**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0029",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Table 7.4: Temperature of soil and water when heated**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0030",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.2 Convection > **Activity 7.2: Let us investigate** > 7.2.1 Land and Sea Breeze > **Table 7.4: Temperature of soil and water when heated** > **Heat Transfer 7 in Nature** > 7.1 Conduction of Heat > 7.3 Radiation",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-011",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 11,
+      "title": {
+        "en": "Three Ways Heat Moves"
+      },
+      "hook": {
+        "en": "Ever wondered how a pan gets hot? Let’s uncover the secret paths of heat!"
+      },
+      "key_idea": {
+        "en": "Heat moves in three ways: conduction, convection, and radiation. Conduction happens when particles touch and pass heat without moving. Convection is heat carried by moving particles, like hot water rising. Radiation is heat that travels through empty space, like the warmth from a flame."
+      },
+      "local_example": {
+        "en": "In the pan example, heat goes from the flame to the pan by conduction, then to the water by convection, and the warmth we feel around the flame is radiation."
+      },
+      "check": [
+        {
+          "question": "Which method transfers heat when a metal spoon touches a hot pot?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 0,
+          "explanation": "Heat passes through touching particles, so it is conduction."
+        },
+        {
+          "question": "What carries heat when hot water rises in a pot?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heat moves with the moving water, which is convection."
+        },
+        {
+          "question": "How do we feel warmth from a fire without touching it?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heat travels through air to our skin, which is radiation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0031",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup>",
+          "page_start": 8,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0032",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup>",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0033",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > **Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > FASCINATING FACTS",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-012",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 12,
+      "title": {
+        "en": "How Sun Drives the Water Cycle"
+      },
+      "hook": {
+        "en": "Ever wondered why rain falls after a sunny day?"
+      },
+      "key_idea": {
+        "en": "The Sun heats water in oceans, rivers, and lakes. This heat makes water evaporate into vapour. The vapour rises, cools, and condenses into clouds. Clouds then release water as rain, snow, or hail, completing the cycle."
+      },
+      "local_example": {
+        "en": "Wet clothes dry faster on a sunny day because the Sun’s heat speeds up evaporation."
+      },
+      "check": [
+        {
+          "question": "What happens to water when it is heated by the Sun?",
+          "options": [
+            "It freezes",
+            "It evaporates",
+            "It turns into ice"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heat from the Sun makes water evaporate into vapour."
+        },
+        {
+          "question": "What is the process called when water vapour cools and forms clouds?",
+          "options": [
+            "Transpiration",
+            "Condensation",
+            "Precipitation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cooling vapour condenses to form clouds."
+        },
+        {
+          "question": "Which of the following is NOT part of the water cycle?",
+          "options": [
+            "Evaporation",
+            "Condensation",
+            "Burning"
+          ],
+          "correctIndex": 2,
+          "explanation": "Burning is not a step in the water cycle."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0034",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > FASCINATING FACTS",
+          "page_start": 9,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0035",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0036",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-013",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 13,
+      "title": {
+        "en": "Water Seepage Through Soil"
+      },
+      "hook": {
+        "en": "Ever wondered why water moves faster through some soils?"
+      },
+      "key_idea": {
+        "en": "Water moves through the spaces between soil particles. Clay has tiny spaces, so water moves slowly. Sand has larger spaces, so water moves faster. Gravel has the largest spaces, so water moves fastest."
+      },
+      "local_example": {
+        "en": "In the activity, water passed quickest through the bottle with gravel."
+      },
+      "check": [
+        {
+          "question": "Which material lets water seep the fastest?",
+          "options": [
+            "Clay",
+            "Sand",
+            "Gravel"
+          ],
+          "correctIndex": 2,
+          "explanation": "Gravel has the largest spaces, so water moves fastest."
+        },
+        {
+          "question": "Why does water move slowly through clay?",
+          "options": [
+            "Clay has large spaces",
+            "Clay has tiny spaces",
+            "Clay is dry"
+          ],
+          "correctIndex": 1,
+          "explanation": "Clay particles are very small, leaving tiny spaces for water."
+        },
+        {
+          "question": "In the experiment, what was added to each bottle?",
+          "options": [
+            "200 mL of water",
+            "200 mL of sand",
+            "200 mL of gravel"
+          ],
+          "correctIndex": 0,
+          "explanation": "Each bottle was filled with 200 mL of water."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0037",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0038",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > **Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Activity 7.5: Let us investigate**",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0039",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Activity 7.5: Let us investigate**",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-014",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 14,
+      "title": {
+        "en": "How Water Moves Underground"
+      },
+      "hook": {
+        "en": "Why does water flow faster through gravel than clay?"
+      },
+      "key_idea": {
+        "en": "Water moves through soil and rocks by infiltration. It moves fastest where the spaces between particles are wide, open, and connected, like in gravel. In sand the spaces are smaller, and in clay they are very small, so water moves slowest."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which material lets water seep the fastest?",
+          "options": [
+            "Clay",
+            "Sand",
+            "Gravel"
+          ],
+          "correctIndex": 2,
+          "explanation": "Gravel has the widest spaces, so water moves fastest."
+        },
+        {
+          "question": "What is the process called when water enters the ground?",
+          "options": [
+            "Evaporation",
+            "Condensation",
+            "Infiltration"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage defines infiltration as water seeping through soil and rocks."
+        },
+        {
+          "question": "Water moves slowest through which material?",
+          "options": [
+            "Gravel",
+            "Sand",
+            "Clay"
+          ],
+          "correctIndex": 2,
+          "explanation": "Clay has the smallest spaces, so water moves slowest."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0043",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Table 7.5: Seepage of water**",
+          "page_start": 12,
+          "page_end": 12
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-015",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 15,
+      "title": {
+        "en": "Groundwater Recharge"
+      },
+      "hook": {
+        "en": "How does rain help refill underground water?"
+      },
+      "key_idea": {
+        "en": "Groundwater is water that seeps into the ground and is stored in aquifers. It is used from wells. But too much use and less rain means it runs out. To keep it full, we collect rainwater and put it back into the ground, so the water cycle can refill the aquifers."
+      },
+      "local_example": {
+        "en": "In Ladakh, people make ice stupas to store winter water, which later melts and recharges groundwater."
+      },
+      "check": [
+        {
+          "question": "What is groundwater?",
+          "options": [
+            "Water in rivers",
+            "Water in the sky",
+            "Water stored in underground pores"
+          ],
+          "correctIndex": 2,
+          "explanation": "Groundwater is water that seeps into the ground and is stored in pore spaces of sediments and rocks."
+        },
+        {
+          "question": "Why is groundwater getting depleted?",
+          "options": [
+            "More trees",
+            "Less concrete",
+            "More extraction and less infiltration"
+          ],
+          "correctIndex": 2,
+          "explanation": "Groundwater is depleted because of excessive extraction and less infiltration due to less vegetation and more concrete."
+        },
+        {
+          "question": "How is groundwater recharged in Ladakh?",
+          "options": [
+            "By pumping from wells",
+            "By building dams",
+            "By making ice stupas that melt later"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ice stupas store winter water which melts and recharges groundwater."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0044",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Table 7.5: Seepage of water**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0045",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Table 7.5: Seepage of water**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0046",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Table 7.5: Seepage of water** > **Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Ice Stupa**",
+          "page_start": 13,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-016",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 16,
+      "title": {
+        "en": "Three Ways Heat Moves"
+      },
+      "hook": {
+        "en": "Ever wonder how heat travels from hot to cold?"
+      },
+      "key_idea": {
+        "en": "Heat moves in three ways: conduction (through solids, particles stay in place), convection (through liquids/gases, particles move), and radiation (through empty space, like sunlight)."
+      },
+      "local_example": {
+        "en": "The ice stupa melts slowly in spring, giving water for farms."
+      },
+      "check": [
+        {
+          "question": "Which method uses moving particles?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Convection involves actual movement of particles."
+        },
+        {
+          "question": "Heat from the Sun reaches Earth by?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sunlight reaches Earth through radiation."
+        },
+        {
+          "question": "Heat passes easily through which material?",
+          "options": [
+            "Poor conductor",
+            "Good conductor",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "explanation": "Good conductors allow heat to pass through easily."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0047",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > 7.4.1 Seepage of water beneath the Earth > **Ice Stupa** > **Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > In a Nutshell",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0048",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > In a Nutshell",
+          "page_start": 13,
+          "page_end": 14
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0049",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > In a Nutshell",
+          "page_start": 14,
+          "page_end": 14
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-017",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 17,
+      "title": {
+        "en": "Heat Transfer: Conduction, Convection, Radiation"
+      },
+      "hook": {
+        "en": "Why does a metal spoon get hot but a wooden spoon stays cool?"
+      },
+      "key_idea": {
+        "en": "Conduction and convection need a material to carry heat, but radiation can travel through empty space. In conduction, heat moves through touching particles; in convection, heat moves with moving fluid; radiation uses electromagnetic waves."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which heat transfer needs a medium?",
+          "options": [
+            "Conduction",
+            "Radiation",
+            "Both"
+          ],
+          "correctIndex": 0,
+          "explanation": "Conduction requires a material to transfer heat."
+        },
+        {
+          "question": "Heat can travel through air by?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Radiation can move through air without a medium."
+        },
+        {
+          "question": "Which process is used in designing houses?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Both"
+          ],
+          "correctIndex": 2,
+          "explanation": "Both conduction and convection principles are used in house design."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0050",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > **K** NOW A SCIENTIST > In a Nutshell",
+          "page_start": 14,
+          "page_end": 14
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-018",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 18,
+      "title": {
+        "en": "Heat Conduction in Materials"
+      },
+      "hook": {
+        "en": "Why do some metals melt faster than wood when heated?"
+      },
+      "key_idea": {
+        "en": "Heat moves faster through good conductors like metal than through poor conductors like wood. In experiments, pins on a metal strip heated by a candle fall earlier if the strip is a good conductor, showing faster heat transfer."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which material conducts heat better?",
+          "options": [
+            "Wood",
+            "Metal",
+            "Both equally"
+          ],
+          "correctIndex": 1,
+          "explanation": "Metal is a good conductor, wood is a poor conductor."
+        },
+        {
+          "question": "If a candle heats a metal strip, what happens to pins on it?",
+          "options": [
+            "All pins fall at the same time",
+            "Pins on the hot side fall earlier",
+            "Pins on the cold side fall earlier"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heat travels faster, so pins on the hotter side fall sooner."
+        },
+        {
+          "question": "Where should a smoke detector be placed for best detection?",
+          "options": [
+            "Near the floor",
+            "In the middle of a wall",
+            "Near the ceiling"
+          ],
+          "correctIndex": 2,
+          "explanation": "Smoke rises, so placing it near the ceiling detects smoke earlier."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0053",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > Let Us Enhance Our Learning",
+          "page_start": 14,
+          "page_end": 14
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0054",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > Let Us Enhance Our Learning",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_7_heat_transfer-019",
+      "chapter_id": "class_7_heat_transfer",
+      "band": "explorer",
+      "order": 19,
+      "title": {
+        "en": "Heat Transfer by Convection"
+      },
+      "hook": {
+        "en": "Ever wondered how hot air rises and cool air falls?"
+      },
+      "key_idea": {
+        "en": "Heat transfer by convection happens when a fluid (liquid or gas) moves, carrying heat with it. In a liquid, warmer parts rise and cooler parts sink, creating a cycle that spreads heat. In air, warm air rises and cool air moves in to replace it."
+      },
+      "local_example": {
+        "en": "In a room, warm air from a heater rises to the ceiling, while cooler air from the floor moves in, keeping the room evenly warm."
+      },
+      "check": [
+        {
+          "question": "Which statement about convection is true?",
+          "options": [
+            "Heat transfer in solids is by convection.",
+            "Heat transfer by convection involves movement of particles.",
+            "Heat transfer by conduction involves particle movement."
+          ],
+          "correctIndex": 1,
+          "explanation": "Convection needs actual movement of fluid particles to transfer heat."
+        },
+        {
+          "question": "What happens to warm air in a room?",
+          "options": [
+            "It sinks to the floor.",
+            "It rises to the ceiling.",
+            "It stays in place."
+          ],
+          "correctIndex": 1,
+          "explanation": "Warm air is less dense and rises."
+        },
+        {
+          "question": "Which of these is NOT a result of convection?",
+          "options": [
+            "Heat spreads in a liquid.",
+            "Heat spreads in a gas.",
+            "Heat spreads in a solid by particle movement."
+          ],
+          "correctIndex": 2,
+          "explanation": "Convection does not occur in solids; it occurs in liquids and gases."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0055",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > Let Us Enhance Our Learning",
+          "page_start": 15,
+          "page_end": 15
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0056",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > Let Us Enhance Our Learning",
+          "page_start": 15,
+          "page_end": 15
+        },
+        {
+          "chunk_id": "class_7_heat_transfer_chunk_0057",
+          "breadcrumb": "**Heat Transfer 7 in Nature** > DEEPER<sup>IVE</sup> > 7.4 Water C **y** cle > Let Us Enhance Our Learning",
+          "page_start": 15,
+          "page_end": 15
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

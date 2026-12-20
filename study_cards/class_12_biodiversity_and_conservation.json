@@ -1,0 +1,840 @@
+{
+  "chapter_id": "class_12_biodiversity_and_conservation",
+  "chapter": "BIODIVERSITY AND CONSERVATION",
+  "class_level": 12,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-16T00:07:00.609004+00:00",
+  "status": "completed",
+  "total_source_chunks": 44,
+  "total_batches": 12,
+  "completed_batches": 12,
+  "cards": [
+    {
+      "card_id": "class_12_biodiversity_and_conservation-001",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "Biodiversity: Levels and Importance"
+      },
+      "hook": {
+        "en": "Why does Earth host millions of species?"
+      },
+      "key_idea": {
+        "en": "Biodiversity refers to the combined diversity at all biological levels: genetic, species, and ecological. Genetic diversity is variation within a species; species diversity is the variety of species in an area; ecological diversity is the variety of ecosystems. These levels together sustain life and human well‑being."
+      },
+      "local_example": {
+        "en": "The Western Ghats have a greater amphibian species diversity than the Eastern Ghats."
+      },
+      "check": [
+        {
+          "question": "Which level of biodiversity deals with variation within a species?",
+          "options": [
+            "Genetic diversity",
+            "Species diversity",
+            "Ecological diversity"
+          ],
+          "correctIndex": 0,
+          "explanation": "Genetic diversity is the variation within a species."
+        },
+        {
+          "question": "Which Indian region is noted for higher amphibian species diversity?",
+          "options": [
+            "Eastern Ghats",
+            "Western Ghats",
+            "Himalayas"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states Western Ghats have greater amphibian species diversity."
+        },
+        {
+          "question": "What does ecological diversity refer to?",
+          "options": [
+            "Variation within a species",
+            "Variety of species in an area",
+            "Variety of ecosystems"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ecological diversity is the variety of ecosystems."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0001",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0002",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION",
+          "page_start": 1,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0003",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-002",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Estimating Earth’s Species Diversity"
+      },
+      "hook": {
+        "en": "How do scientists guess the unseen millions of species?"
+      },
+      "key_idea": {
+        "en": "Scientists use recorded species and statistical extrapolation from well‑studied groups, especially insects, to estimate total diversity. While 1.5 million species are described, estimates range from 7 million to 50 million, reflecting uncertainty and the vast tropical fauna."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which group is most species‑rich among animals?",
+          "options": [
+            "Mammals",
+            "Reptiles",
+            "Insects"
+          ],
+          "correctIndex": 2,
+          "explanation": "Insects make up more than 70 % of all recorded animal species."
+        },
+        {
+          "question": "What method helps estimate undiscovered species?",
+          "options": [
+            "Counting only tropical species",
+            "Extrapolating temperate‑tropical ratios",
+            "Ignoring insects"
+          ],
+          "correctIndex": 1,
+          "explanation": "Scientists compare temperate‑tropical species richness of a well‑studied group and extrapolate to other groups."
+        },
+        {
+          "question": "What is the conservative estimate by Robert May?",
+          "options": [
+            "20 million",
+            "7 million",
+            "50 million"
+          ],
+          "correctIndex": 1,
+          "explanation": "Robert May estimates global species diversity at about 7 million."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0004",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-003",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Latitudinal Gradient in Biodiversity"
+      },
+      "hook": {
+        "en": "Why do tropical forests teem with life while polar regions are sparse?"
+      },
+      "key_idea": {
+        "en": "Species diversity generally decreases from the equator towards the poles. Tropical latitudes (23.5° N to 23.5° S) host far more species than temperate or polar zones because they have remained relatively undisturbed for millions of years, allowing continuous speciation."
+      },
+      "local_example": {
+        "en": "India, largely in tropical latitudes, has more than 1,200 species of birds."
+      },
+      "check": [
+        {
+          "question": "Which region has the highest species diversity according to the passage?",
+          "options": [
+            "Polar",
+            "Temperate",
+            "Tropical"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage states that tropics harbour more species than temperate or polar areas."
+        },
+        {
+          "question": "What is one reason tropical regions have higher biodiversity?",
+          "options": [
+            "Frequent glaciations",
+            "Long periods of stability",
+            "Higher latitude"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tropical latitudes have remained relatively undisturbed for millions of years, promoting speciation."
+        },
+        {
+          "question": "India’s bird species count is an example of which pattern?",
+          "options": [
+            "Latitudinal gradient",
+            "Altitudinal gradient",
+            "Habitat fragmentation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage links India’s high bird species count to its tropical location, illustrating the latitudinal gradient."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0008",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-004",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 4,
+      "title": {
+        "en": "Species–Area Relationship"
+      },
+      "hook": {
+        "en": "Why does a bigger area usually mean more species?"
+      },
+      "key_idea": {
+        "en": "The species–area relationship shows that species richness (S) increases with area (A) following a rectangular hyperbola. On a log–log plot it becomes a straight line: log S = log C + Z log A. The slope Z (0.1–0.2 for small areas, 0.6–1.2 for continents) indicates how rapidly species richness rises with area."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which equation represents the species–area relationship on a log scale?",
+          "options": [
+            "S = C + Z·A",
+            "log S = log C + Z·log A",
+            "S = C·A^Z",
+            "log S = C + Z·A"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states the relationship as log S = log C + Z log A."
+        },
+        {
+          "question": "What does a steeper slope (higher Z) imply about species richness?",
+          "options": [
+            "Species richness increases slowly with area",
+            "Species richness increases rapidly with area",
+            "Species richness decreases with area"
+          ],
+          "correctIndex": 1,
+          "explanation": "A steeper slope means species richness rises more quickly as area increases."
+        },
+        {
+          "question": "For small regions, typical Z values are about",
+          "options": [
+            "0.01–0.05",
+            "0.1–0.2",
+            "0.5–0.7"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage notes Z lies in the range 0.1 to 0.2 for small areas."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0010",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0011",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0012",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0013",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-005",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 5,
+      "title": {
+        "en": "Species Diversity and Ecosystem Stability"
+      },
+      "hook": {
+        "en": "Why does a richer species mix keep ecosystems steady?"
+      },
+      "key_idea": {
+        "en": "Ecologists suggest that communities with more species tend to be more stable, showing less year‑to‑year variation in productivity and higher overall biomass, as shown in David Tilman’s long‑term experiments. Rich biodiversity is essential for ecosystem health and human survival."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which attribute is NOT mentioned as part of a stable community?",
+          "options": [
+            "Resistance to disturbances",
+            "High year‑to‑year productivity variation",
+            "Resistance to alien species invasions"
+          ],
+          "correctIndex": 1,
+          "explanation": "A stable community should not show too much variation in productivity; high variation contradicts stability."
+        },
+        {
+          "question": "What did Tilman’s experiments reveal about species richness?",
+          "options": [
+            "It reduces total biomass",
+            "It increases year‑to‑year variation",
+            "It increases productivity and reduces variation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tilman found that more species led to less variation and higher productivity."
+        },
+        {
+          "question": "The ‘rivet popper hypothesis’ illustrates that",
+          "options": [
+            "All species are equally important",
+            "Removing any species has no effect",
+            "Loss of key species weakens ecosystem function more"
+          ],
+          "correctIndex": 2,
+          "explanation": "The hypothesis shows that losing critical species (rivets on wings) is more damaging than losing less critical ones."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0014",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > 13.1.3 The importance of Species Diversity to the Ecosystem",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0015",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > BIODIVERSITY AND CONSERVATION",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0016",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > BIODIVERSITY AND CONSERVATION",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0017",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > BIODIVERSITY AND CONSERVATION",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-006",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 6,
+      "title": {
+        "en": "Human‑Driven Extinction Rates"
+      },
+      "hook": {
+        "en": "Why are species vanishing faster than ever?"
+      },
+      "key_idea": {
+        "en": "Human activities have accelerated extinction rates by 100 to 1,000 times compared to past mass extinctions, leading to a projected loss of nearly half of all species within 100 years."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which group is most vulnerable to extinction according to the passage?",
+          "options": [
+            "Mammals",
+            "Birds",
+            "Amphibians"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage states amphibians appear to be more vulnerable to extinction."
+        },
+        {
+          "question": "What is the estimated current extinction rate relative to pre‑human times?",
+          "options": [
+            "10–50 times faster",
+            "100–1,000 times faster",
+            "1,000–10,000 times faster"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says current rates are 100 to 1,000 times faster."
+        },
+        {
+          "question": "How many species are currently threatened with extinction worldwide?",
+          "options": [
+            "15,500",
+            "784",
+            "27"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage mentions more than 15,500 species are facing threat of extinction."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0018",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > 13.1.4 Loss of Biodiversity",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0020",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > 13.1.4 Loss of Biodiversity",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0021",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > 13.1.4 Loss of Biodiversity",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-007",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 7,
+      "title": {
+        "en": "Habitat Loss and Fragmentation"
+      },
+      "hook": {
+        "en": "Why does cutting a forest into patches hurt wildlife?"
+      },
+      "key_idea": {
+        "en": "Habitat loss and fragmentation, the most important cause of extinction, occurs when large habitats are destroyed or broken into small fragments by human activities. This reduces available space for species that need large territories or migratory routes, leading to population declines."
+      },
+      "local_example": {
+        "en": "The Amazon rainforest, once covering over 14% of Earth’s land, now covers less than 6% and is being cleared for soy cultivation and cattle grazing."
+      },
+      "check": [
+        {
+          "question": "Which of the following is a direct consequence of habitat fragmentation?",
+          "options": [
+            "Increased genetic diversity",
+            "Reduced need for migration",
+            "Population decline of large‑territory species"
+          ],
+          "correctIndex": 2,
+          "explanation": "Fragmentation limits space for species that require large territories, causing their populations to shrink."
+        },
+        {
+          "question": "What percentage of the Earth’s land surface did tropical rain forests cover before major loss?",
+          "options": [
+            "6%",
+            "14%",
+            "22%"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states they covered more than 14% before being reduced to less than 6%."
+        },
+        {
+          "question": "Which activity is NOT mentioned as a cause of habitat loss in the passage?",
+          "options": [
+            "Deforestation for soybeans",
+            "Conversion to grasslands for cattle",
+            "Urban expansion"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage cites soy cultivation and cattle grasslands, but not urban expansion."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0022",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > 13.1.4 Loss of Biodiversity",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0023",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > 13.1.4 Loss of Biodiversity",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-008",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 8,
+      "title": {
+        "en": "Invasive Species and Their Impact"
+      },
+      "hook": {
+        "en": "Ever wondered how a single fish can wipe out hundreds of others?"
+      },
+      "key_idea": {
+        "en": "Invasive species are organisms introduced, intentionally or accidentally, that outcompete or harm native species, leading to declines or extinctions. Examples include the Nile perch in Lake Victoria and invasive weeds like carrot grass, Lantana, and water hyacinth."
+      },
+      "local_example": {
+        "en": "The Nile perch introduced into Lake Victoria caused the extinction of more than 200 species of cichlid fish."
+      },
+      "check": [
+        {
+          "question": "Which invasive species led to the extinction of over 200 cichlid species in Lake Victoria?",
+          "options": [
+            "Nile perch",
+            "Carrot grass",
+            "Lantana"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states that the Nile perch introduced into Lake Victoria led to the extinction of an assemblage of more than 200 cichlid species."
+        },
+        {
+          "question": "Which of the following is NOT mentioned as an invasive weed species in the passage?",
+          "options": [
+            "Carrot grass",
+            "Water hyacinth",
+            "Eucalyptus"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists carrot grass, Lantana, and water hyacinth as invasive weeds; Eucalyptus is not mentioned."
+        },
+        {
+          "question": "What is a primary threat posed by the illegal introduction of African catfish?",
+          "options": [
+            "It increases fish population diversity",
+            "It threatens indigenous catfishes in rivers",
+            "It improves water quality"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage notes that the illegal introduction of African catfish poses a threat to indigenous catfishes in rivers."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0025",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > BIODIVERSITY AND CONSERVATION > 13.1.2 Patterns of Biodiversity > BIODIVERSITY AND CONSERVATION",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-009",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 9,
+      "title": {
+        "en": "In Situ vs Ex Situ Conservation"
+      },
+      "hook": {
+        "en": "Why do we sometimes protect species in their natural habitat and other times elsewhere?"
+      },
+      "key_idea": {
+        "en": "In situ conservation protects whole ecosystems on site, safeguarding all species together. Ex situ conservation saves endangered species off site, such as in zoos or seed banks, when immediate action is needed to prevent extinction."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which conservation method involves protecting an entire ecosystem on its natural site?",
+          "options": [
+            "In situ",
+            "Ex situ",
+            "Both",
+            "Neither"
+          ],
+          "correctIndex": 0,
+          "explanation": "In situ conservation means on site, protecting the whole ecosystem."
+        },
+        {
+          "question": "When a species faces a very high risk of extinction in the wild, which approach is preferable?",
+          "options": [
+            "In situ",
+            "Ex situ",
+            "Both",
+            "Neither"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ex situ is used for urgent protection of endangered species."
+        },
+        {
+          "question": "Which term refers to conservation that takes place off the natural habitat?",
+          "options": [
+            "In situ",
+            "Ex situ",
+            "Biodiversity hotspot",
+            "Endemism"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ex situ means off site conservation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0030",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > 13.2 BIODIVERSITY CONSERVATION",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0032",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > 13.2 BIODIVERSITY CONSERVATION",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-010",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 10,
+      "title": {
+        "en": "Ex Situ Conservation"
+      },
+      "hook": {
+        "en": "Ever wondered how endangered species survive outside their natural homes?"
+      },
+      "key_idea": {
+        "en": "Ex situ conservation removes threatened animals and plants from their natural habitats and protects them in controlled environments like zoos, botanical gardens, and wildlife safari parks. It also includes advanced techniques such as cryopreservation of gametes, in‑vitro fertilisation, tissue culture for plants, and seed banks."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT a method of ex situ conservation mentioned in the passage?",
+          "options": [
+            "Cryopreservation of gametes",
+            "In‑vitro fertilisation of eggs",
+            "Reintroduction into the wild",
+            "Tissue culture of plants"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists cryopreservation, in‑vitro fertilisation, tissue culture, and seed banks, but does not mention reintroduction into the wild."
+        },
+        {
+          "question": "What is the primary purpose of ex situ conservation?",
+          "options": [
+            "To protect species in their natural habitats",
+            "To maintain species in special settings outside their natural habitats",
+            "To increase the number of species in the wild",
+            "To study species without any protection"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ex situ conservation protects threatened species by keeping them in special settings outside their natural habitats."
+        },
+        {
+          "question": "Which facility is NOT mentioned as part of ex situ conservation?",
+          "options": [
+            "Zoological parks",
+            "Botanical gardens",
+            "Wildlife safari parks",
+            "National parks"
+          ],
+          "correctIndex": 3,
+          "explanation": "The passage mentions zoological parks, botanical gardens, and wildlife safari parks, but not national parks as part of ex situ conservation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0035",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > 13.2 BIODIVERSITY CONSERVATION > BIODIVERSITY AND CONSERVATION",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-011",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 11,
+      "title": {
+        "en": "In Situ vs Ex Situ Conservation"
+      },
+      "hook": {
+        "en": "Why protect species inside or outside their homes?"
+      },
+      "key_idea": {
+        "en": "In situ conservation protects endangered species in their natural habitats, safeguarding the whole ecosystem. Ex situ conservation keeps species in zoos, botanical gardens, or labs using techniques like tissue culture and cryopreservation."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which method protects species in their natural habitat?",
+          "options": [
+            "In situ",
+            "Ex situ",
+            "Both",
+            "Neither"
+          ],
+          "correctIndex": 0,
+          "explanation": "In situ conservation keeps species in their natural environment."
+        },
+        {
+          "question": "Which technique is used in ex situ conservation?",
+          "options": [
+            "Habitat restoration",
+            "Tissue culture propagation",
+            "Protected migration",
+            "Natural selection"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tissue culture propagation is an ex situ method."
+        },
+        {
+          "question": "How many biodiversity hotspots cover India?",
+          "options": [
+            "3",
+            "5",
+            "10",
+            "12"
+          ],
+          "correctIndex": 0,
+          "explanation": "Three hotspots (Western Ghats‑Sri Lanka, Himalaya, Indo‑Burma) cover India."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0042",
+          "breadcrumb": "BIODIVERSITY AND CONSERVATION > 13.1 BIODIVERSITY > BIODIVERSITY AND CONSERVATION > 13.2 BIODIVERSITY CONSERVATION > SUMMARY > EXERCISES",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_biodiversity_and_conservation-012",
+      "chapter_id": "class_12_biodiversity_and_conservation",
+      "band": "achiever",
+      "order": 12,
+      "title": {
+        "en": "Species–Area Relationship"
+      },
+      "hook": {
+        "en": "Why does a larger area usually mean more species?"
+      },
+      "key_idea": {
+        "en": "The slope of the regression line in a species–area relationship shows how rapidly species richness increases with area. A steeper slope indicates that species numbers rise quickly as area grows, reflecting high habitat diversity or low dispersal limits."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What does a steep slope in a species–area regression indicate?",
+          "options": [
+            "Species richness increases slowly with area",
+            "Species richness increases rapidly with area",
+            "Area has no effect on species richness"
+          ],
+          "correctIndex": 1,
+          "explanation": "A steep slope means species numbers rise quickly as area increases."
+        },
+        {
+          "question": "Which of the following best describes a shallow slope in a species–area relationship?",
+          "options": [
+            "High habitat diversity",
+            "Low habitat diversity or high dispersal",
+            "Both high habitat diversity and low dispersal"
+          ],
+          "correctIndex": 1,
+          "explanation": "A shallow slope suggests species richness increases slowly, often due to low habitat diversity or high dispersal."
+        },
+        {
+          "question": "The slope of the species–area regression is most useful for:",
+          "options": [
+            "Estimating total species count",
+            "Predicting species loss in a region",
+            "Understanding how species richness scales with area"
+          ],
+          "correctIndex": 2,
+          "explanation": "It helps understand how species richness changes as area changes."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_biodiversity_and_conservation_chunk_0043",
+          "breadcrumb": "EXERCISES > EXERCISES > BIODIVERSITY AND CONSERVATION",
+          "page_start": 11,
+          "page_end": 12
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

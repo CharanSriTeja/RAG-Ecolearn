@@ -1,0 +1,13 @@
+{
+  "chapter_id": "class_9_diversity_and_classification",
+  "chapter": "Diversity and Classification",
+  "class_level": 9,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:50:23.676352+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 114,
+  "total_batches": 31,
+  "completed_batches": 0,
+  "cards": []
+}

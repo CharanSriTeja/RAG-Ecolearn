@@ -1,0 +1,13 @@
+{
+  "chapter_id": "class_8_resources",
+  "chapter": "Resources",
+  "class_level": 8,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:50:11.117223+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 17,
+  "total_batches": 6,
+  "completed_batches": 0,
+  "cards": []
+}

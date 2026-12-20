@@ -1,0 +1,642 @@
+{
+  "chapter_id": "class_12_ecosystem",
+  "chapter": "Ecosystem",
+  "class_level": 12,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-16T00:11:39.162775+00:00",
+  "status": "completed",
+  "total_source_chunks": 29,
+  "total_batches": 9,
+  "completed_batches": 9,
+  "cards": [
+    {
+      "card_id": "class_12_ecosystem-001",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "Ecosystem Structure and Function"
+      },
+      "hook": {
+        "en": "How do living and non‑living parts work together in nature?"
+      },
+      "key_idea": {
+        "en": "An ecosystem is a functional unit where biotic and abiotic components interact. Their structure—species composition, vertical stratification, and physical characteristics—determines productivity, decomposition, energy flow, and nutrient cycling, which together sustain the system."
+      },
+      "local_example": {
+        "en": "In a forest, trees form the top layer, shrubs the middle, and herbs and grasses the bottom layer, illustrating vertical stratification."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT a component of ecosystem function mentioned in the passage?",
+          "options": [
+            "Productivity",
+            "Decomposition",
+            "Water supply",
+            "Energy flow"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists productivity, decomposition, energy flow, and nutrient cycling as functions; water supply is not mentioned."
+        },
+        {
+          "question": "What term describes the vertical arrangement of species in an ecosystem?",
+          "options": [
+            "Stratification",
+            "Symbiosis",
+            "Biogeography"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vertical distribution of species occupying different levels is called stratification."
+        },
+        {
+          "question": "Which of these is an example of a terrestrial ecosystem?",
+          "options": [
+            "Pond",
+            "Forest",
+            "River"
+          ],
+          "correctIndex": 1,
+          "explanation": "Forest is a terrestrial ecosystem; pond and river are aquatic."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0001",
+          "breadcrumb": "ECOSYSTEM",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0002",
+          "breadcrumb": "ECOSYSTEM > ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION",
+          "page_start": 1,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0003",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-002",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Primary Productivity in Ecosystems"
+      },
+      "hook": {
+        "en": "Ever wondered how a pond turns sunlight into food?"
+      },
+      "key_idea": {
+        "en": "Primary productivity is the amount of organic matter produced per unit area by autotrophs during photosynthesis. It is measured as gross primary productivity (GPP) and, after subtracting plant respiration, as net primary productivity (NPP)."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What does gross primary productivity (GPP) represent?",
+          "options": [
+            "Energy lost as heat",
+            "Organic matter produced by autotrophs",
+            "Organic matter after respiration",
+            "Energy consumed by heterotrophs"
+          ],
+          "correctIndex": 1,
+          "explanation": "GPP is the total organic matter produced during photosynthesis by autotrophs."
+        },
+        {
+          "question": "Net primary productivity (NPP) is obtained by subtracting which component from GPP?",
+          "options": [
+            "Heterotrophic consumption",
+            "Decomposer activity",
+            "Respiration losses",
+            "Solar input"
+          ],
+          "correctIndex": 2,
+          "explanation": "NPP = GPP – respiration losses (R)."
+        },
+        {
+          "question": "Which of the following is NOT a component of an ecosystem as described in the pond example?",
+          "options": [
+            "Abiotic",
+            "Biotic",
+            "Atmospheric",
+            "Autotrophs"
+          ],
+          "correctIndex": 2,
+          "explanation": "The pond example lists abiotic, autotrophs, consumers, and decomposers; atmospheric is not mentioned."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0004",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0005",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0006",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.2 PRODUCTIVITY > ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.2 PRODUCTIVITY > ECOSYSTEM",
+          "page_start": 2,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-003",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Decomposition Process in Ecosystems"
+      },
+      "hook": {
+        "en": "Ever wondered how fallen leaves turn into soil?"
+      },
+      "key_idea": {
+        "en": "Decomposition breaks down complex organic matter into simpler inorganic substances. It involves fragmentation by detritivores, leaching of soluble nutrients, catabolism by microbes, humification forming humus, and mineralisation releasing nutrients back to the soil."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which step involves earthworms breaking detritus into smaller particles?",
+          "options": [
+            "Fragmentation",
+            "Leaching",
+            "Catabolism",
+            "Humification"
+          ],
+          "correctIndex": 0,
+          "explanation": "Detritivores such as earthworms perform fragmentation."
+        },
+        {
+          "question": "What is the final product of humification?",
+          "options": [
+            "Humus",
+            "Minerals",
+            "Carbon dioxide",
+            "Water"
+          ],
+          "correctIndex": 0,
+          "explanation": "Humification leads to accumulation of humus."
+        },
+        {
+          "question": "Which process releases inorganic nutrients back into the soil?",
+          "options": [
+            "Leaching",
+            "Catabolism",
+            "Mineralisation",
+            "Fragmentation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mineralisation releases inorganic nutrients."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0008",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.3 DECOMPOSITION",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-004",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 4,
+      "title": {
+        "en": "Decomposition: Factors & Rate"
+      },
+      "hook": {
+        "en": "Why does some dead matter linger while others vanish quickly?"
+      },
+      "key_idea": {
+        "en": "Decomposition is an oxygen‑requiring process. Its rate depends on the chemical makeup of detritus and climatic conditions. Detritus rich in lignin or chitin decomposes slowly, whereas nitrogen‑rich or sugar‑rich material decomposes quickly. Temperature and soil moisture are the most important climatic factors; warm, moist conditions accelerate decomposition, while low temperature and anaerobic conditions inhibit it, leading to organic build‑up."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which detritus composition leads to slower decomposition?",
+          "options": [
+            "Rich in nitrogen",
+            "Rich in sugars",
+            "Rich in lignin",
+            "Rich in water"
+          ],
+          "correctIndex": 2,
+          "explanation": "Lignin and chitin are complex polymers that decompose slowly."
+        },
+        {
+          "question": "What climatic factor most strongly influences decomposition?",
+          "options": [
+            "Sunlight intensity",
+            "Wind speed",
+            "Temperature and soil moisture",
+            "Rainfall amount"
+          ],
+          "correctIndex": 2,
+          "explanation": "Temperature and soil moisture regulate microbial activity, controlling decomposition rate."
+        },
+        {
+          "question": "In a low‑temperature, anaerobic environment, what happens to organic matter?",
+          "options": [
+            "It decomposes faster",
+            "It decomposes slower",
+            "It remains unchanged",
+            "It becomes methane"
+          ],
+          "correctIndex": 1,
+          "explanation": "Low temperature and anaerobiosis inhibit decomposition, causing build‑up of organic materials."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0010",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.3 DECOMPOSITION",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-005",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 5,
+      "title": {
+        "en": "Trophic Levels in Food Chains"
+      },
+      "hook": {
+        "en": "Ever wondered who eats whom in nature?"
+      },
+      "key_idea": {
+        "en": "In a food chain, organisms are grouped by their source of nutrition. Producers form the first trophic level, primary consumers (herbivores) the second, and secondary consumers (carnivores) the third. Decomposers form a separate detritus chain that can connect with the grazing chain, creating a food web."
+      },
+      "local_example": {
+        "en": "In the grazing food chain, Grass (producer) → Goat (primary consumer) → Man (secondary consumer)."
+      },
+      "check": [
+        {
+          "question": "Which trophic level do herbivores belong to?",
+          "options": [
+            "First",
+            "Second",
+            "Third"
+          ],
+          "correctIndex": 1,
+          "explanation": "Herbivores feed on producers, placing them at the second trophic level."
+        },
+        {
+          "question": "What is the main energy conduit in an aquatic ecosystem?",
+          "options": [
+            "Detritus food chain",
+            "Grazing food chain",
+            "Both equally"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states that in aquatic ecosystems, the grazing food chain is the major conduit for energy flow."
+        },
+        {
+          "question": "Decomposers are also known as?",
+          "options": [
+            "Saprotrophs",
+            "Herbivores",
+            "Carnivores"
+          ],
+          "correctIndex": 0,
+          "explanation": "Decomposers are called saprotrophs, as they decompose dead organic matter."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0014",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.4 ENERGY FLOW",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0015",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.4 ENERGY FLOW",
+          "page_start": 5,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0016",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.4 ENERGY FLOW",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-006",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 6,
+      "title": {
+        "en": "10% Energy Transfer Law"
+      },
+      "hook": {
+        "en": "Why does energy dwindle up the food chain?"
+      },
+      "key_idea": {
+        "en": "In a food chain, only about 10 % of the energy from one trophic level is transferred to the next level. The rest is lost as heat or used for metabolism. This rule limits the number of trophic levels that can be sustained."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What percentage of energy is typically transferred from one trophic level to the next?",
+          "options": [
+            "10%",
+            "50%",
+            "90%"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states that only 10 % of the energy is transferred to each trophic level."
+        },
+        {
+          "question": "Which of the following is a consequence of the 10% law?",
+          "options": [
+            "More trophic levels can exist in a detritus chain",
+            "Fewer trophic levels can be sustained in a grazing chain",
+            "Energy increases at higher trophic levels"
+          ],
+          "correctIndex": 1,
+          "explanation": "The 10% law restricts the number of trophic levels in a grazing food chain."
+        },
+        {
+          "question": "Where does the energy that is not transferred go?",
+          "options": [
+            "Converted to detritus",
+            "Stored as fat in organisms",
+            "Lost as heat"
+          ],
+          "correctIndex": 2,
+          "explanation": "Untransferred energy is lost as heat or used for metabolism."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0017",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.4 ENERGY FLOW > ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.4 ENERGY FLOW > ECOSYSTEM",
+          "page_start": 6,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0018",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.4 ENERGY FLOW > ECOSYSTEM > ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.5 ECOLOGICAL PYRAMIDS",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-007",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 7,
+      "title": {
+        "en": "Ecological Pyramids"
+      },
+      "hook": {
+        "en": "Ever wondered why some food chains look upside‑down?"
+      },
+      "key_idea": {
+        "en": "Ecological pyramids graphically represent the number, biomass or energy at each trophic level. In most ecosystems the pyramid is upright: producers > herbivores > carnivores. Exceptions occur, e.g., in marine systems the biomass pyramid can be inverted because fish biomass exceeds that of phytoplankton."
+      },
+      "local_example": {
+        "en": "The biomass pyramid in the sea is inverted because the biomass of fishes far exceeds that of phytoplankton."
+      },
+      "check": [
+        {
+          "question": "Which trophic level usually has the most energy in a typical ecosystem?",
+          "options": [
+            "Producers",
+            "Herbivores",
+            "Carnivores"
+          ],
+          "correctIndex": 0,
+          "explanation": "Energy is highest at the lowest trophic level – producers."
+        },
+        {
+          "question": "What does an inverted biomass pyramid in the sea indicate?",
+          "options": [
+            "More phytoplankton than fish",
+            "More fish than phytoplankton",
+            "Equal biomass of fish and phytoplankton"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fish biomass exceeds phytoplankton, making the pyramid inverted."
+        },
+        {
+          "question": "Why must all organisms at a trophic level be included in calculations?",
+          "options": [
+            "To avoid bias",
+            "Because some organisms occupy multiple levels",
+            "Both A and B"
+          ],
+          "correctIndex": 2,
+          "explanation": "All organisms must be counted; species can occupy multiple trophic levels."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0020",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.5 ECOLOGICAL PYRAMIDS > ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.5 ECOLOGICAL PYRAMIDS > ECOSYSTEM",
+          "page_start": 8,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0021",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.5 ECOLOGICAL PYRAMIDS > ECOSYSTEM",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0022",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.5 ECOLOGICAL PYRAMIDS > ECOSYSTEM",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-008",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 8,
+      "title": {
+        "en": "Energy Flow in Ecological Pyramids"
+      },
+      "hook": {
+        "en": "Why can an ecological pyramid never tilt upside‑down?"
+      },
+      "key_idea": {
+        "en": "In an ecosystem, energy moves from one trophic level to the next. At each transfer, some energy is lost as heat, so the amount of usable energy decreases upward. This loss makes the pyramid always upright, never inverted."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What happens to energy as it moves up a trophic level?",
+          "options": [
+            "It increases",
+            "It stays the same",
+            "It decreases due to heat loss"
+          ],
+          "correctIndex": 2,
+          "explanation": "Each step loses energy as heat, so the amount of usable energy decreases."
+        },
+        {
+          "question": "Why can an ecological pyramid never be inverted?",
+          "options": [
+            "Because producers have more energy",
+            "Because consumers have more energy",
+            "Because energy is lost at each transfer"
+          ],
+          "correctIndex": 2,
+          "explanation": "Energy loss at each step prevents the pyramid from being inverted."
+        },
+        {
+          "question": "Which of the following best describes the shape of an ecological pyramid?",
+          "options": [
+            "Flat",
+            "Upright",
+            "Inverted"
+          ],
+          "correctIndex": 1,
+          "explanation": "The pyramid is upright because energy decreases upward."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0023",
+          "breadcrumb": "ECOSYSTEM > 12.1 ECOSYSTEM – STRUCTURE AND FUNCTION > 12.5 ECOLOGICAL PYRAMIDS > ECOSYSTEM",
+          "page_start": 9,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_12_ecosystem-009",
+      "chapter_id": "class_12_ecosystem",
+      "band": "achiever",
+      "order": 9,
+      "title": {
+        "en": "Ecological Pyramids"
+      },
+      "hook": {
+        "en": "Ever wondered why some ecosystems have more trees than animals?"
+      },
+      "key_idea": {
+        "en": "An ecological pyramid shows the distribution of organisms in an ecosystem. The base represents the largest group (often producers), and each higher level has fewer individuals or less biomass. In a tree‑dominated ecosystem the pyramid of numbers is inverted, meaning more animals than plants."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which pyramid type is seen in a tree‑dominated ecosystem?",
+          "options": [
+            "Inverted",
+            "Upright",
+            "Flat"
+          ],
+          "correctIndex": 0,
+          "explanation": "In a tree‑dominated ecosystem the pyramid of numbers is inverted."
+        },
+        {
+          "question": "What does the base of an ecological pyramid represent?",
+          "options": [
+            "Consumers",
+            "Producers",
+            "Decomposers"
+          ],
+          "correctIndex": 1,
+          "explanation": "The base of a pyramid represents the largest group, usually producers."
+        },
+        {
+          "question": "In an inverted pyramid, which level has the most individuals?",
+          "options": [
+            "Top level",
+            "Middle level",
+            "Base level"
+          ],
+          "correctIndex": 0,
+          "explanation": "An inverted pyramid has more individuals at the top level."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0027",
+          "breadcrumb": "EXERCISES > 1. Fill in the blanks. > EXERCISES > 1. Fill in the blanks. > ECOSYSTEM",
+          "page_start": 10,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_12_ecosystem_chunk_0028",
+          "breadcrumb": "EXERCISES > 1. Fill in the blanks. > ECOSYSTEM",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

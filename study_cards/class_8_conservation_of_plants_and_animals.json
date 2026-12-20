@@ -1,0 +1,245 @@
+{
+  "chapter_id": "class_8_conservation_of_plants_and_animals",
+  "chapter": "CONSERVATION OF PLANTS AND ANIMALS",
+  "class_level": 8,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:48:01.391396+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 28,
+  "total_batches": 9,
+  "completed_batches": 3,
+  "cards": [
+    {
+      "card_id": "class_8_conservation_of_plants_and_animals-001",
+      "chapter_id": "class_8_conservation_of_plants_and_animals",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Deforestation and Its Impact"
+      },
+      "hook": {
+        "en": "Why does cutting trees hurt our planet?"
+      },
+      "key_idea": {
+        "en": "Deforestation is the clearing of forests for farming, houses, factories, furniture, or fuel. It raises carbon dioxide, heats the Earth, lowers groundwater, reduces rainfall, and causes soil erosion and deserts."
+      },
+      "local_example": {
+        "en": "Paheli and Boojho saw that deforestation increases temperature and pollution."
+      },
+      "check": [
+        {
+          "question": "What is a main human reason for deforestation?",
+          "options": [
+            "Building houses",
+            "Planting trees",
+            "Cleaning rivers"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage lists building houses as a cause of deforestation."
+        },
+        {
+          "question": "What happens to groundwater when forests are cut?",
+          "options": [
+            "It rises",
+            "It lowers",
+            "It stays the same"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says deforestation lowers groundwater level."
+        },
+        {
+          "question": "Which natural event can also cause deforestation?",
+          "options": [
+            "Forest fires",
+            "Solar flares",
+            "Moon phases"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage mentions forest fires as a natural cause."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0001",
+          "breadcrumb": "5.1 Deforestation and Its Causes",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0002",
+          "breadcrumb": "5.1 Deforestation and Its Causes > Activit <mark>y</mark> 5.1 > 5.2 Consequences of Deforestation",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0003",
+          "breadcrumb": "5.2 Consequences of Deforestation",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_conservation_of_plants_and_animals-002",
+      "chapter_id": "class_8_conservation_of_plants_and_animals",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Types of Protected Areas"
+      },
+      "hook": {
+        "en": "Ever wondered how we keep animals safe?"
+      },
+      "key_idea": {
+        "en": "Protected areas like wildlife sanctuaries, national parks and biosphere reserves are special zones where plants and animals are kept safe. In these places, activities such as cutting trees, hunting or grazing are not allowed, so nature can thrive."
+      },
+      "local_example": {
+        "en": "Professor Ahmad takes the children to Pachmarhi Biosphere Reserve, where many unique plants and animals live."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT a protected area mentioned in the passage?",
+          "options": [
+            "Wildlife Sanctuary",
+            "National Park",
+            "Fishing Village",
+            "Biosphere Reserve"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists wildlife sanctuaries, national parks and biosphere reserves as protected areas. A fishing village is not mentioned."
+        },
+        {
+          "question": "What is the main rule in a wildlife sanctuary?",
+          "options": [
+            "No hunting or poaching",
+            "No planting of trees",
+            "No fishing",
+            "No building houses"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says hunting and poaching are prohibited in wildlife sanctuaries."
+        },
+        {
+          "question": "Why are biosphere reserves important?",
+          "options": [
+            "They protect plants and animals and also support tribal life",
+            "They are only for tourists",
+            "They are places for industrial development",
+            "They are used for farming"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage explains that biosphere reserves protect wildlife and also preserve traditional life of tribals."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0004",
+          "breadcrumb": "5.2 Consequences of Deforestation > Activit <mark>y</mark> 5.2 > 5.3 Conservation of Forest and Wildlife",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0005",
+          "breadcrumb": "5.3 Conservation of Forest and Wildlife",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0006",
+          "breadcrumb": "5.3 Conservation of Forest and Wildlife",
+          "page_start": 2,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_conservation_of_plants_and_animals-003",
+      "chapter_id": "class_8_conservation_of_plants_and_animals",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "Biosphere Reserve and Biodiversity"
+      },
+      "hook": {
+        "en": "Ever wondered why some places are protected for nature?"
+      },
+      "key_idea": {
+        "en": "A biosphere reserve is a special area set aside to protect the variety of plants, animals and microorganisms in that region. It often contains national parks and wildlife sanctuaries. The Pachmarhi Biosphere Reserve, for example, has Satpura National Park and Bori and Pachmarhi wildlife sanctuaries."
+      },
+      "local_example": {
+        "en": "The Pachmarhi Biosphere Reserve contains Satpura National Park and the Bori and Pachmarhi wildlife sanctuaries."
+      },
+      "check": [
+        {
+          "question": "What is the main purpose of a biosphere reserve?",
+          "options": [
+            "To build new cities",
+            "To protect biodiversity",
+            "To mine resources"
+          ],
+          "correctIndex": 1,
+          "explanation": "Biosphere reserves are set up to conserve the variety of life in an area."
+        },
+        {
+          "question": "Which of the following is part of the Pachmarhi Biosphere Reserve?",
+          "options": [
+            "Satpura National Park",
+            "A shopping mall",
+            "A railway station"
+          ],
+          "correctIndex": 0,
+          "explanation": "Satpura National Park is listed as part of the Pachmarhi Biosphere Reserve."
+        },
+        {
+          "question": "Biosphere reserves may contain which of these?",
+          "options": [
+            "National parks",
+            "Wildlife sanctuaries",
+            "Both"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage says a biosphere reserve may contain other protected areas such as national parks and wildlife sanctuaries."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0007",
+          "breadcrumb": "Activity 5.3 > 5.4 Biosphere Reserve",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0008",
+          "breadcrumb": "5.4 Biosphere Reserve",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0009",
+          "breadcrumb": "5.4 Biosphere Reserve > Activit <mark>y</mark> 5.4 > 5.5 Flora and Fauna",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_8_conservation_of_plants_and_animals_chunk_0010",
+          "breadcrumb": "5.5 Flora and Fauna > Activit <mark>y</mark> 5.5",
+          "page_start": 4,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

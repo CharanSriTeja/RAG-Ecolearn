@@ -1,0 +1,280 @@
+{
+  "chapter_id": "class_6_landforms_and_life",
+  "chapter": "Landforms and Life",
+  "class_level": 6,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-16T00:22:08.432063+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 34,
+  "total_batches": 9,
+  "completed_batches": 4,
+  "cards": [
+    {
+      "card_id": "class_6_landforms_and_life-001",
+      "chapter_id": "class_6_landforms_and_life",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Three Main Landforms"
+      },
+      "hook": {
+        "en": "Ever wondered why some places are flat while others rise high?"
+      },
+      "key_idea": {
+        "en": "Landforms are natural shapes on Earth’s surface. They are mainly mountains, plateaus, and plains. Mountains are tall with steep slopes, plateaus are high flat areas, and plains are low flat lands. These shapes form over millions of years and influence climate, plants, animals, and where people live."
+      },
+      "local_example": {
+        "en": "The drawing in Fig. 3.1 shows a mountain, a plateau, and a plain with a river coming from the mountain."
+      },
+      "check": [
+        {
+          "question": "Which landform has a broad base and steep slopes?",
+          "options": [
+            "Plain",
+            "Plateau",
+            "Mountain"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mountains are described as having a broad base and steep slopes."
+        },
+        {
+          "question": "What is a flat highland called?",
+          "options": [
+            "Hill",
+            "Plateau",
+            "Plain"
+          ],
+          "correctIndex": 1,
+          "explanation": "A high flat area is a plateau."
+        },
+        {
+          "question": "Which landform is low and flat?",
+          "options": [
+            "Mountain",
+            "Plateau",
+            "Plain"
+          ],
+          "correctIndex": 2,
+          "explanation": "Plains are low flat lands."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_landforms_and_life_chunk_0003",
+          "breadcrumb": "**3** > **The Big Questions** > **Introduction** > **<mark>LET’S EXPLORE</mark>** > **3** > **The Big Questions** > **Introduction** > **Mountains**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_6_landforms_and_life_chunk_0004",
+          "breadcrumb": "**3** > **The Big Questions** > **Introduction** > **Mountains**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_landforms_and_life-002",
+      "chapter_id": "class_6_landforms_and_life",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Types of Precipitation"
+      },
+      "hook": {
+        "en": "Ever wondered why we see snow in the mountains but not in cities?"
+      },
+      "key_idea": {
+        "en": "Precipitation is water that falls from the sky. It can be rain, snow or hail. Snow and hail are solid water, while rain is liquid. In high mountains, the cold makes water fall as snow, covering the land in white."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which form of precipitation is solid water?",
+          "options": [
+            "Rain",
+            "Snow",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "explanation": "Snow and hail are solid forms of precipitation."
+        },
+        {
+          "question": "What happens to water in the atmosphere when it reaches the ground?",
+          "options": [
+            "It evaporates",
+            "It condenses",
+            "It falls as precipitation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Precipitation is water from the atmosphere reaching the ground."
+        },
+        {
+          "question": "In most parts of India, which type of precipitation is most common?",
+          "options": [
+            "Snow",
+            "Hail",
+            "Rain"
+          ],
+          "correctIndex": 2,
+          "explanation": "Most precipitation in India is in the form of rain and hail."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_landforms_and_life_chunk_0005",
+          "breadcrumb": "**3** > **The Big Questions** > **Introduction** > **Mountains** > **<mark>THINK ABOUT IT</mark>**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_landforms_and_life-003",
+      "chapter_id": "class_6_landforms_and_life",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "Mountain Age and Erosion"
+      },
+      "hook": {
+        "en": "Why do some mountains look sharp while others are rounded?"
+      },
+      "key_idea": {
+        "en": "Mountains that are young, like the Himalayas, have sharp peaks because they were formed recently. Older mountains, such as the Aravalli Range, become rounded over time as wind and water wear them down. Some mountains keep growing and eroding at the same time."
+      },
+      "local_example": {
+        "en": "The Aravalli Range is older and has rounded hills, while the Himalayas are still growing."
+      },
+      "check": [
+        {
+          "question": "Which mountain range is described as having rounded hills?",
+          "options": [
+            "Himalayas",
+            "Aravalli Range",
+            "Karakoram"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Aravalli Range is older and has been rounded by erosion."
+        },
+        {
+          "question": "What keeps the Himalayas growing?",
+          "options": [
+            "Erosion only",
+            "Upliftment only",
+            "Both upliftment and erosion"
+          ],
+          "correctIndex": 2,
+          "explanation": "The Himalayas are still growing in height while also being eroded."
+        },
+        {
+          "question": "What does erosion do to mountains?",
+          "options": [
+            "Makes them taller",
+            "Makes them sharper",
+            "Makes them rounded"
+          ],
+          "correctIndex": 2,
+          "explanation": "Erosion wears down mountains, making them rounded."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_landforms_and_life_chunk_0009",
+          "breadcrumb": "**3** > **The Big Questions** > **Introduction** > **Mountains** > **<mark>THINK ABOUT IT</mark>** > **3** > **The Big Questions** > **Introduction** > **Mountains** > **Mountain environment**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_6_landforms_and_life_chunk_0010",
+          "breadcrumb": "**3** > **The Big Questions** > **Introduction** > **Mountains** > **Mountain environment**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_landforms_and_life-004",
+      "chapter_id": "class_6_landforms_and_life",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Terrace Farming in Mountains"
+      },
+      "hook": {
+        "en": "Why do farmers build steps on steep hills?"
+      },
+      "key_idea": {
+        "en": "In mountains, the land is steep and rough, so regular farming is hard. Farmers cut steps into the slope to create flat areas called terraces. This lets them grow crops on the mountain slopes and prevents soil loss."
+      },
+      "local_example": {
+        "en": "Fig. 3.5 shows terrace farming in north India."
+      },
+      "check": [
+        {
+          "question": "What is terrace farming?",
+          "options": [
+            "Building flat steps on a slope",
+            "Planting trees on hills",
+            "Fishing in mountain streams"
+          ],
+          "correctIndex": 0,
+          "explanation": "Terrace farming means cutting steps into a steep slope to grow crops."
+        },
+        {
+          "question": "Why is terrace farming useful in mountains?",
+          "options": [
+            "It makes the land look pretty",
+            "It helps grow crops on steep slopes",
+            "It creates more rivers"
+          ],
+          "correctIndex": 1,
+          "explanation": "It lets farmers grow crops where the land is steep."
+        },
+        {
+          "question": "Where is terrace farming mentioned in the passage?",
+          "options": [
+            "In the Ganga river description",
+            "In Fig. 3.5",
+            "In the valley definition"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fig. 3.5 shows terrace farming in north India."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_landforms_and_life_chunk_0013",
+          "breadcrumb": "**3** > **The Big Questions** > **Introduction** > **Mountains** > **Mountain environment** > **<mark>DON’T MISS OUT</mark>** > **3** > **The Big Questions** > **Introduction** > **Mountains** > **Life in the mountains**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_6_landforms_and_life_chunk_0014",
+          "breadcrumb": "**3** > **The Big Questions** > **Introduction** > **Mountains** > **Life in the mountains**",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

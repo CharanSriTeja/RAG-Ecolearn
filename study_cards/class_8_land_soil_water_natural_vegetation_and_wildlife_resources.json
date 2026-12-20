@@ -1,0 +1,13 @@
+{
+  "chapter_id": "class_8_land_soil_water_natural_vegetation_and_wildlife_resources",
+  "chapter": "Land, Soil, Water,Natural Vegetation and wildlife resources",
+  "class_level": 8,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:49:46.394095+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 33,
+  "total_batches": 10,
+  "completed_batches": 0,
+  "cards": []
+}

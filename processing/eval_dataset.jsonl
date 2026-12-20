@@ -1,0 +1,31 @@
+
+{"query":"What is soil erosion?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What are the major causes of soil erosion?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What is biodiversity?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What is an ecosystem?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What is meant by water conservation?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What are renewable resources?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What is deforestation?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What is Jhum cultivation?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What are the different forms of water available on Earth?","query_type":"FACTUAL","relevant_chunk_ids":[]}
+{"query":"What is the importance of forests?","query_type":"CONCEPTUAL","relevant_chunk_ids":[]}
+{"query":"How does the water cycle work?","query_type":"CONCEPTUAL","relevant_chunk_ids":[]}
+{"query":"Why is soil important for agriculture?","query_type":"CONCEPTUAL","relevant_chunk_ids":[]}
+{"query":"How does energy flow through an ecosystem?","query_type":"CONCEPTUAL","relevant_chunk_ids":[]}
+{"query":"Why should we conserve wildlife?","query_type":"CONCEPTUAL","relevant_chunk_ids":[]}
+{"query":"How does overgrazing affect land resources?","query_type":"CONCEPTUAL","relevant_chunk_ids":[]}
+{"query":"Differentiate renewable and non-renewable resources.","query_type":"COMPARISON","relevant_chunk_ids":[]}
+{"query":"What is the difference between weathering and soil erosion?","query_type":"COMPARISON","relevant_chunk_ids":[]}
+{"query":"Compare natural vegetation and cultivated crops.","query_type":"COMPARISON","relevant_chunk_ids":[]}
+{"query":"Differentiate between food chains and food webs.","query_type":"COMPARISON","relevant_chunk_ids":[]}
+{"query":"Compare coal and petroleum as energy resources.","query_type":"COMPARISON","relevant_chunk_ids":[]}
+{"query":"How can deforestation affect soil fertility and biodiversity?","query_type":"MULTI_HOP","relevant_chunk_ids":[]}
+{"query":"How are water resources connected to agriculture and human settlements?","query_type":"MULTI_HOP","relevant_chunk_ids":[]}
+{"query":"How can changes in an ecosystem affect organisms and their populations?","query_type":"MULTI_HOP","relevant_chunk_ids":[]}
+{"query":"How does excessive use of natural resources affect the environment and future generations?","query_type":"MULTI_HOP","relevant_chunk_ids":[]}
+{"query":"Explain the relationship between forests, rainfall and soil conservation.","query_type":"MULTI_HOP","relevant_chunk_ids":[]}
+{"query":"Explain the causes and effects of water pollution.","query_type":"MULTI_PART","relevant_chunk_ids":[]}
+{"query":"Describe the importance of forests and methods of conserving them.","query_type":"MULTI_PART","relevant_chunk_ids":[]}
+{"query":"Explain the different types of natural resources and their conservation methods.","query_type":"MULTI_PART","relevant_chunk_ids":[]}
+{"query":"What are the causes of biodiversity loss and how can it be prevented?","query_type":"MULTI_PART","relevant_chunk_ids":[]}
+{"query":"Explain how human activities influence the environment, with examples.","query_type":"MULTI_PART","relevant_chunk_ids":[]}

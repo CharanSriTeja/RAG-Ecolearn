@@ -1,0 +1,49 @@
+question,expected_phrase,expected_keywords,band,source_hint
+What is an ecosystem?,form an ecosystem,,explorer,Class 10 Science Ch 13 Our Environment (phrase checked against your sample)
+What are biotic and abiotic components of an ecosystem?,abiotic components comprising physical factors,,achiever,Class 10 Science Ch 13 (phrase checked against your sample)
+Is a garden a natural or an artificial ecosystem?,(artificial) ecosystems,,explorer,Class 10 Science Ch 13 (phrase checked against your sample)
+What do decomposers do?,break-down the dead remains,,explorer,Class 10 Science Ch 13 (phrase checked against your sample)
+What is a trophic level?,forms a trophic level,,achiever,Class 10 Science Ch 13 (phrase checked against your sample)
+How much energy is passed on to the next trophic level?,10% of the food eaten,,achiever,Class 10 Science Ch 13 (phrase checked against your sample)
+How much of the sunlight do green plants capture?,capture about 1% of the energy of sunlight,,achiever,Class 10 Science Ch 13 (phrase checked against your sample)
+What is the difference between a food chain and a food web?,,food chain|food web,explorer,Class 10 Science Ch 13
+Why do food chains have only a few trophic levels?,,trophic|energy|lost,achiever,Class 10 Science Ch 13
+What are producers consumers and decomposers?,,producers|consumers|decomposers,explorer,Class 10 Science Ch 13
+What is the difference between biodegradable and non-biodegradable waste?,,biodegradable|non-biodegradable,explorer,Class 10 Science Ch 13
+What causes the depletion of the ozone layer?,,ozone|chlorofluorocarbon,achiever,Class 10 Science Ch 13
+What is biological magnification?,,biological magnification,achiever,Class 10 Science Ch 13
+What are the three states of water?,,ice|water vapour,explorer,Class 6 Curiosity Ch 8 States of Water
+What is evaporation?,,evaporation|vapour,explorer,Class 6 Curiosity Ch 8
+What is condensation?,,condensation|water vapour,explorer,Class 6 Curiosity Ch 8
+What is the water cycle?,,water cycle,explorer,Class 6 Curiosity Ch 8
+Why are air and water called natural resources?,,natural resources|air|water,explorer,Class 6 Curiosity Ch 11 Nature's Treasures
+What are fossil fuels?,,fossil fuels|coal|petroleum,explorer,Class 8 Science Ch 3 Coal and Petroleum
+How is coal formed?,,coal|dead|millions of years,explorer,Class 8 Science Ch 3
+Why are coal and petroleum called exhaustible resources?,,exhaustible|coal|petroleum,explorer,Class 8 Science Ch 3
+What is deforestation and why is it harmful?,,deforestation|forest,explorer,Class 8 Science Ch 5 Conservation of Plants and Animals
+What is biodiversity?,,biodiversity,explorer,Class 8 Science Ch 5
+What is the difference between a wildlife sanctuary and a national park?,,sanctuary|national park,explorer,Class 8 Science Ch 5
+What is a biosphere reserve?,,biosphere reserve,explorer,Class 8 Science Ch 5
+What is an endangered species?,,endangered|species,explorer,Class 8 Science Ch 5
+What are the main causes of air pollution?,,air pollution|vehicles|smoke,explorer,Class 8 Science Ch 18 Pollution of Air and Water
+What causes water pollution?,,water pollution|sewage|industr,explorer,Class 8 Science Ch 18
+What is acid rain?,,acid rain,explorer,Class 8 Science Ch 18
+What is the greenhouse effect?,,greenhouse|global warming,explorer,Class 8 Science Ch 18
+How can polluted water be made safe to drink?,,water|purif|treatment,explorer,Class 8 Science Ch 18
+What is intensive subsistence farming?,,intensive subsistence,achiever,Class 10 Geography Ch 4 Agriculture
+What is shifting cultivation?,,shifting|slash,achiever,Class 10 Geography Ch 4 Agriculture
+What is the difference between rabi and kharif crops?,,rabi|kharif,achiever,Class 10 Geography Ch 4 Agriculture
+What is plantation agriculture?,,plantation|tea|coffee,achiever,Class 10 Geography Ch 4 Agriculture
+Which crops are grown in India as food crops?,,rice|wheat|millets,achiever,Class 10 Geography Ch 4 Agriculture
+What are conventional and non-conventional sources of energy?,,conventional|non-conventional,achiever,Class 10 Geography Ch 5 Minerals and Energy Resources
+How is solar energy used to produce electricity?,,solar|photovoltaic,achiever,Class 10 Geography Ch 5
+What is the difference between ferrous and non-ferrous minerals?,,non-ferrous|iron ore,achiever,Class 10 Geography Ch 5
+How are minerals conserved?,,conservation|minerals,achiever,Class 10 Geography Ch 5
+How is hydroelectricity generated?,,hydro|water|electricity,achiever,Class 10 Geography Ch 5
+Why do fish die when fertiliser runs into a river?,,fertili|water|oxygen,achiever,Class 8 Ch 18 or Class 10 (paraphrase test)
+Why is it important to protect forests?,,forest|conservation|biodiversity,explorer,Class 8 Ch 5 (paraphrase test)
+What is ecological succession?,,succession|pioneer,innovator,Class 12 Biology Ecosystem or Organisms chapters
+What is primary productivity?,,primary productivity|gross,innovator,Class 12 Biology Ecosystem
+What is the difference between in situ and ex situ conservation?,,in situ|ex situ,innovator,Class 12 Biology Biodiversity and Conservation
+What are the main causes of biodiversity loss?,,habitat loss|over-exploitation|alien species,innovator,Class 12 Biology Biodiversity and Conservation
+What is the species area relationship?,,species-area|area,innovator,Class 12 Biology Biodiversity and Conservation

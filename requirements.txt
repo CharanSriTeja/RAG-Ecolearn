@@ -1,0 +1,16 @@
+# PDF extraction
+pymupdf>=1.24
+
+# Indexing and search
+numpy>=1.26
+sentence-transformers>=3.0
+
+# Generation block (rag_chain.py) with Groq
+langchain==1.5.2
+langchain-core==1.9.2
+langchain-groq==1.2.1
+python-dotenv[cli]==1.2.4
+
+# FastAPI server (server.py)
+fastapi>=0.115
+uvicorn>=0.32

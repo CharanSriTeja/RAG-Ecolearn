@@ -1,0 +1,13 @@
+{
+  "chapter_id": "class_8_our_home_earth_a_unique_planet",
+  "chapter": "Our Home Earth A Unique Planet",
+  "class_level": 8,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:49:58.812862+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 73,
+  "total_batches": 23,
+  "completed_batches": 0,
+  "cards": []
+}

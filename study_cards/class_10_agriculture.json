@@ -1,0 +1,225 @@
+{
+  "chapter_id": "class_10_agriculture",
+  "chapter": "Agriculture",
+  "class_level": 10,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-15T23:34:42.937837+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 31,
+  "total_batches": 9,
+  "completed_batches": 3,
+  "cards": [
+    {
+      "card_id": "class_10_agriculture-001",
+      "chapter_id": "class_10_agriculture",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "Primitive Subsistence Farming"
+      },
+      "hook": {
+        "en": "Ever wondered how families grow food with just a hoe and the monsoon?"
+      },
+      "key_idea": {
+        "en": "Primitive subsistence farming uses simple tools like a hoe, dao, and digging sticks, relying on family labour and natural soil fertility. It is practiced on small plots, depends on monsoon rains, and often involves slash‑and‑burn (shifting cultivation) to restore soil fertility."
+      },
+      "local_example": {
+        "en": "In the Himalayan belt, this method is called ‘Khil’ and involves shifting cultivation to replenish soil."
+      },
+      "check": [
+        {
+          "question": "Which tool is NOT mentioned as used in primitive subsistence farming?",
+          "options": [
+            "hoe",
+            "dao",
+            "tractor",
+            "digging sticks"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists hoe, dao, and digging sticks; tractors are not used."
+        },
+        {
+          "question": "What is the main reason farmers shift to a new plot in this system?",
+          "options": [
+            "To avoid pests",
+            "To replenish soil fertility",
+            "To find better sunlight"
+          ],
+          "correctIndex": 1,
+          "explanation": "Shifting allows nature to replenish soil fertility after it decreases."
+        },
+        {
+          "question": "Which region uses the name ‘Khil’ for this farming type?",
+          "options": [
+            "North‑East",
+            "Himalayan belt",
+            "Andhra Pradesh"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states ‘Khil’ is used in the Himalayan belt."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_agriculture_chunk_0001",
+          "breadcrumb": "Agriculture",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_10_agriculture_chunk_0002",
+          "breadcrumb": "**TYPES OF FARMING** > **TYPES OF FARMING** > **Primitive Subsistence Farming**",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_10_agriculture_chunk_0003",
+          "breadcrumb": "**TYPES OF FARMING** > **Primitive Subsistence Farming**",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_agriculture-002",
+      "chapter_id": "class_10_agriculture",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Primitive Subsistence Farming"
+      },
+      "hook": {
+        "en": "Why does Rinjha’s family keep clearing new land every season?"
+      },
+      "key_idea": {
+        "en": "Primitive subsistence farming is a small‑holder practice where families grow food mainly for their own consumption. They use minimal technology, clear and burn land, and irrigate with simple methods, but soil fertility declines as land is repeatedly used."
+      },
+      "local_example": {
+        "en": "Rinjha’s family clears, slashes and burns a patch of land and irrigates it through a bamboo canal from a nearby spring."
+      },
+      "check": [
+        {
+          "question": "What is the main purpose of primitive subsistence farming?",
+          "options": [
+            "To produce food for the family",
+            "To generate high profits",
+            "To export crops"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states that families grow crops mainly for their own consumption."
+        },
+        {
+          "question": "Which of the following is a typical practice in this type of farming?",
+          "options": [
+            "Using high doses of chemical fertilizers",
+            "Clearing and burning land",
+            "Planting a single crop on a large area"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage describes clearing, slashing and burning as common practices."
+        },
+        {
+          "question": "Why does soil fertility decline in primitive subsistence farming?",
+          "options": [
+            "Because of overuse of chemical inputs",
+            "Because of continuous cultivation on the same land",
+            "Because of large-scale irrigation"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage mentions declining fertility due to repeated use of limited land."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_agriculture_chunk_0004",
+          "breadcrumb": "**TYPES OF FARMING** > **Primitive Subsistence Farming**",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_agriculture-003",
+      "chapter_id": "class_10_agriculture",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Three Cropping Seasons in India"
+      },
+      "hook": {
+        "en": "Ever wondered why India grows different crops at different times?"
+      },
+      "key_idea": {
+        "en": "India has three main cropping seasons: Rabi (winter, Oct–Dec sowing, Apr–Jun harvest), Kharif (monsoon, harvested Sep–Oct), and Zaid (summer, short season). Each season suits specific crops like wheat in Rabi, paddy in Kharif, and melons in Zaid."
+      },
+      "local_example": {
+        "en": "Punjab and Haryana are major wheat producers during the Rabi season."
+      },
+      "check": [
+        {
+          "question": "Which season is paddy mainly grown in?",
+          "options": [
+            "Rabi",
+            "Kharif",
+            "Zaid"
+          ],
+          "correctIndex": 1,
+          "explanation": "Paddy is a kharif crop harvested in September–October."
+        },
+        {
+          "question": "When are Rabi crops sown?",
+          "options": [
+            "Winter (Oct–Dec)",
+            "Monsoon",
+            "Summer"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rabi crops are sown in winter from October to December."
+        },
+        {
+          "question": "What crops are typical of the Zaid season?",
+          "options": [
+            "Wheat, barley",
+            "Paddy, maize",
+            "Watermelon, cucumber"
+          ],
+          "correctIndex": 2,
+          "explanation": "Zaid season crops include watermelon, muskmelon, cucumber, etc."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_agriculture_chunk_0007",
+          "breadcrumb": "**TYPES OF FARMING** > **Primitive Subsistence Farming** > CROPPING PATTERN",
+          "page_start": 2,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_agriculture_chunk_0008",
+          "breadcrumb": "CROPPING PATTERN",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_agriculture_chunk_0009",
+          "breadcrumb": "CROPPING PATTERN",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "chapter_id": "class_10_water_resources",
+  "chapter": "Water Resources",
+  "class_level": 10,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-15T23:55:27.427357+00:00",
+  "status": "completed",
+  "total_source_chunks": 30,
+  "total_batches": 9,
+  "completed_batches": 9,
+  "cards": [
+    {
+      "card_id": "class_10_water_resources-001",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "Causes of Water Scarcity"
+      },
+      "hook": {
+        "en": "Why does water scarcity exist despite abundant oceans?"
+      },
+      "key_idea": {
+        "en": "Water scarcity arises mainly from over‑exploitation, excessive use, and unequal access, not just low rainfall. Large populations increase demand for domestic use and food production, leading to over‑extraction of groundwater and surface water, which reduces availability and threatens food security."
+      },
+      "local_example": {
+        "en": "Women in Rajasthan balance many matkas to collect water and travel long distances for it."
+      },
+      "check": [
+        {
+          "question": "Which factor is NOT a primary cause of water scarcity mentioned in the passage?",
+          "options": [
+            "Over‑exploitation of water resources",
+            "Unequal access to water",
+            "Low rainfall in all regions",
+            "Excessive use of water"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage states scarcity is due to over‑exploitation, excessive use, and unequal access; low rainfall is not cited as a primary cause."
+        },
+        {
+          "question": "What is the largest consumer of water in agriculture?",
+          "options": [
+            "Dry‑season irrigation",
+            "Rainfed agriculture",
+            "Organic farming",
+            "Pesticide application"
+          ],
+          "correctIndex": 0,
+          "explanation": "The text says irrigated agriculture is the largest consumer of water."
+        },
+        {
+          "question": "Which example illustrates unequal access to water?",
+          "options": [
+            "Kolkata boy collecting water after a downpour",
+            "Women balancing many matkas in Rajasthan",
+            "A farmer using tube-wells for irrigation",
+            "A Kashmiri survivor carrying water in snow"
+          ],
+          "correctIndex": 1,
+          "explanation": "Balancing many matkas in Rajasthan shows unequal access to water."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0001",
+          "breadcrumb": "Water Resources",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0002",
+          "breadcrumb": "Water Resources",
+          "page_start": 1,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0003",
+          "breadcrumb": "Water Resources",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0004",
+          "breadcrumb": "Water Resources",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-002",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Water Scarcity from Pollution"
+      },
+      "hook": {
+        "en": "Why does clean water sometimes feel scarce?"
+      },
+      "key_idea": {
+        "en": "Even when water quantity is enough, pollution from domestic, industrial, and agricultural sources can make it unsafe for use, creating a hidden scarcity that affects health and livelihoods."
+      },
+      "local_example": {
+        "en": "The Jal Jeevan Mission aims to provide 55 lpcd of potable water to every rural household, addressing quality issues."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT mentioned as a source of water pollution in the passage?",
+          "options": [
+            "Domestic waste",
+            "Industrial chemicals",
+            "Natural mineral deposits",
+            "Pesticides"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists domestic and industrial wastes, chemicals, pesticides, and fertilizers, but not natural mineral deposits."
+        },
+        {
+          "question": "What is the main goal of the Jal Jeevan Mission?",
+          "options": [
+            "To build new dams",
+            "To provide potable piped water",
+            "To reduce industrial water use",
+            "To increase groundwater pumping"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states the mission’s goal is to enable every rural household to get assured supply of potable piped water."
+        },
+        {
+          "question": "Water scarcity due to pollution primarily affects which aspect of life?",
+          "options": [
+            "Fashion trends",
+            "Health and food security",
+            "Space travel",
+            "Automobile manufacturing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage links polluted water to health hazards and food security."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0005",
+          "breadcrumb": "Water Resources",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0006",
+          "breadcrumb": "Water Resources",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0007",
+          "breadcrumb": "Water Resources",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0008",
+          "breadcrumb": "Water Resources",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-003",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Multi‑Purpose Dams"
+      },
+      "hook": {
+        "en": "Why do modern dams serve so many roles?"
+      },
+      "key_idea": {
+        "en": "A dam is a barrier that blocks or controls water flow, creating a reservoir. Modern dams are designed as multi‑purpose projects: they supply irrigation, generate electricity, provide water for domestic and industrial use, control floods, and support recreation and fish breeding."
+      },
+      "local_example": {
+        "en": "The Bhakra–Nangal project in the Sutluj‑Beas basin uses its water for both hydel power production and irrigation."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT a typical purpose of a modern dam?",
+          "options": [
+            "Flood control",
+            "Electricity generation",
+            "Space exploration",
+            "Irrigation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Modern dams are built for flood control, electricity, irrigation, water supply, recreation, and fish breeding, not for space exploration."
+        },
+        {
+          "question": "What does the term ‘dam’ refer to in the passage?",
+          "options": [
+            "The concrete structure itself",
+            "The reservoir created by the dam",
+            "The spillway only",
+            "The surrounding area"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states that ‘Dam’ refers to the reservoir rather than the structure."
+        },
+        {
+          "question": "Which project integrates both hydel power and irrigation?",
+          "options": [
+            "Hirakud",
+            "Bhakra–Nangal",
+            "Sutluj–Beas",
+            "Mahanadi"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage mentions the Bhakra–Nangal project uses water for both hydel power and irrigation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0010",
+          "breadcrumb": "**Hydraulic Structures in Ancient India**",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0012",
+          "breadcrumb": "**Hydraulic Structures in Ancient India**",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-004",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 4,
+      "title": {
+        "en": "Dams and Flood Dynamics"
+      },
+      "hook": {
+        "en": "Why do some dams fail to stop floods?"
+      },
+      "key_idea": {
+        "en": "Dams alter river flow, causing sediment buildup in reservoirs. This reduces storage capacity and can trigger floods during heavy rains. They also fragment rivers, harming aquatic life and disrupting natural sediment transport, leading to poorer habitats and soil erosion."
+      },
+      "local_example": {
+        "en": "The Damodar river, known as the river of sorrow, has faced flooding problems due to sedimentation in its reservoirs."
+      },
+      "check": [
+        {
+          "question": "What is a major consequence of sedimentation in dam reservoirs?",
+          "options": [
+            "Increased water storage",
+            "Reduced storage capacity",
+            "Improved fish habitats",
+            "Enhanced irrigation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sedimentation fills the reservoir, decreasing its capacity to hold water."
+        },
+        {
+          "question": "How do dams affect aquatic fauna?",
+          "options": [
+            "They provide new habitats",
+            "They fragment rivers",
+            "They increase river flow",
+            "They reduce water temperature"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dams create barriers that hinder migration of aquatic species."
+        },
+        {
+          "question": "Which ecological issue arises from water‑intensive crops promoted by irrigation projects?",
+          "options": [
+            "Waterlogging",
+            "Salinisation of soil",
+            "Reduced rainfall",
+            "Lower fish populations"
+          ],
+          "correctIndex": 1,
+          "explanation": "Shifting to water‑intensive crops can lead to soil salinisation."
+        }
+      ],
+      "do_next": {
+        "game_id": "river-forensic"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0013",
+          "breadcrumb": "**Hydraulic Structures in Ancient India**",
+          "page_start": 4,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0015",
+          "breadcrumb": "**Hydraulic Structures in Ancient India** > **Hydraulic Structures in Ancient India** > Collect information about floods occurred in different parts of the country due to heavy rainfall in recent times.",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0016",
+          "breadcrumb": "**Hydraulic Structures in Ancient India** > Collect information about floods occurred in different parts of the country due to heavy rainfall in recent times.",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-005",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 5,
+      "title": {
+        "en": "Rainwater Harvesting in Ancient India"
+      },
+      "hook": {
+        "en": "How did ancient Indians turn rain into a resource?"
+      },
+      "key_idea": {
+        "en": "Ancient India had sophisticated water‑harvesting systems that matched local rainfall, soil and ecological conditions. Techniques included diversion channels (guls/kuls), rooftop harvesting, inundation channels in flood plains, and storage structures like khadins and johads."
+      },
+      "local_example": {
+        "en": "In Rajasthan, farmers used rooftop rainwater harvesting to store drinking water."
+      },
+      "check": [
+        {
+          "question": "Which structure was used in hill regions to divert rainwater for agriculture?",
+          "options": [
+            "Guls",
+            "Khadins",
+            "Johads"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states that in hill and mountainous regions, diversion channels called ‘guls’ or ‘kuls’ were built for agriculture."
+        },
+        {
+          "question": "What is a ‘khald’ used for in Rajasthan?",
+          "options": [
+            "Storing drinking water",
+            "Irrigating fields",
+            "Building houses"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage mentions ‘khadins’ in Jaisalmer as rain‑fed storage structures that irrigate fields."
+        },
+        {
+          "question": "Which method was common in Rajasthan for drinking water?",
+          "options": [
+            "Rooftop rainwater harvesting",
+            "Inundation channels",
+            "Flood‑plain irrigation"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says rooftop rainwater harvesting was commonly practised to store drinking water in Rajasthan."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0019",
+          "breadcrumb": "**RAINWATER HARVESTING**",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-006",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 6,
+      "title": {
+        "en": "Rooftop Rainwater Harvesting"
+      },
+      "hook": {
+        "en": "How do houses in Rajasthan store rainwater underground?"
+      },
+      "key_idea": {
+        "en": "Rooftop rainwater harvesting captures rain falling on sloping roofs, channels it through PVC pipes, filters it with sand and bricks, and stores it in underground tankas. The first rainfall is usually discarded to clean the system, while subsequent rains fill the tank, providing a reliable drinking water source during dry periods."
+      },
+      "local_example": {
+        "en": "In Phalodi, a household had a 6.1 m deep, 4.27 m long, 2.44 m wide tanka that stored rainwater for use during summer."
+      },
+      "check": [
+        {
+          "question": "What is the first step in collecting rooftop rainwater?",
+          "options": [
+            "Discarding the first rainfall",
+            "Storing rainwater immediately",
+            "Filtering with sand"
+          ],
+          "correctIndex": 0,
+          "explanation": "The first spell of rain is usually not collected to clean roofs and pipes."
+        },
+        {
+          "question": "How is the collected rainwater stored?",
+          "options": [
+            "In surface ponds",
+            "In underground tankas",
+            "In rooftop tanks"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rainwater is stored in underground tankas connected to the roof."
+        },
+        {
+          "question": "Why is rainwater considered pure in Rajasthan?",
+          "options": [
+            "It is filtered by sand",
+            "It is stored underground",
+            "It is called palar pani"
+          ],
+          "correctIndex": 2,
+          "explanation": "Rainwater, or palar pani, is considered the purest natural water."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0020",
+          "breadcrumb": "**RAINWATER HARVESTING**",
+          "page_start": 7,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0021",
+          "breadcrumb": "**RAINWATER HARVESTING**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0022",
+          "breadcrumb": "**RAINWATER HARVESTING**",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-007",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 7,
+      "title": {
+        "en": "Rooftop Rainwater Harvesting"
+      },
+      "hook": {
+        "en": "How can a simple roof save a village’s water supply?"
+      },
+      "key_idea": {
+        "en": "Rooftop rainwater harvesting captures rain falling on sloping roofs, channels it through pipes into underground tanks (tanka), and stores it for household use. In Gendathur, Karnataka, 200 households harvest about 50,000 L each, totaling 1,00,000 L annually with 80 % efficiency."
+      },
+      "local_example": {
+        "en": "In Gendathur, a village in Mysuru, 200 households use rooftop systems to collect 50,000 L of water each year."
+      },
+      "check": [
+        {
+          "question": "What is the primary purpose of a tanka in rooftop rainwater harvesting?",
+          "options": [
+            "To store collected rainwater",
+            "To filter rainwater",
+            "To distribute water to neighboring houses",
+            "All of the above"
+          ],
+          "correctIndex": 0,
+          "explanation": "A tanka is an underground tank that stores the rainwater collected from the roof."
+        },
+        {
+          "question": "In Gendathur, what is the approximate annual rainwater harvested per house?",
+          "options": [
+            "10,000 L",
+            "30,000 L",
+            "50,000 L",
+            "70,000 L"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage states each house can collect about 50,000 L annually."
+        },
+        {
+          "question": "Which factor contributes to the 80 % collection efficiency mentioned?",
+          "options": [
+            "Roof material",
+            "Pipe length",
+            "Rainfall intensity",
+            "All of the above"
+          ],
+          "correctIndex": 3,
+          "explanation": "Efficiency depends on roof material, pipe design, and rainfall intensity, all affecting collection."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0023",
+          "breadcrumb": "**RAINWATER HARVESTING** > room cool.",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_10_water_resources_chunk_0024",
+          "breadcrumb": "**RAINWATER HARVESTING** > room cool.",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-008",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 8,
+      "title": {
+        "en": "Bamboo Drip Irrigation System"
+      },
+      "hook": {
+        "en": "How does bamboo help farmers save water?"
+      },
+      "key_idea": {
+        "en": "Bamboo drip irrigation uses bamboo channels and pipes to divert water directly to plant roots. By controlling pipe positions, water flow is regulated, and reduced channel sections drop water near roots, ensuring efficient use of water."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What is the main purpose of the last channel section in bamboo drip irrigation?",
+          "options": [
+            "To store excess water",
+            "To drop water near plant roots",
+            "To divert water away from the field"
+          ],
+          "correctIndex": 1,
+          "explanation": "The last channel section enables water to be dropped near the roots of the plant."
+        },
+        {
+          "question": "How is water flow controlled in the bamboo drip system?",
+          "options": [
+            "By using pumps",
+            "By manipulating pipe positions",
+            "By adding chemicals"
+          ],
+          "correctIndex": 1,
+          "explanation": "The flow of water into the pipes is controlled by manipulating the pipe positions."
+        },
+        {
+          "question": "What happens if the bamboo pipes cross a road?",
+          "options": [
+            "They are buried underground",
+            "They are taken high above the land",
+            "They are removed"
+          ],
+          "correctIndex": 1,
+          "explanation": "If the pipes pass a road, they are taken high above the land."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0026",
+          "breadcrumb": "**BAMBOO DRIP IRRIGATION SYSTEM** > **BAMBOO DRIP IRRIGATION SYSTEM** > **Picture 5 and 6**",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_water_resources-009",
+      "chapter_id": "class_10_water_resources",
+      "band": "achiever",
+      "order": 9,
+      "title": {
+        "en": "Rainwater Harvesting in Rajasthan"
+      },
+      "hook": {
+        "en": "Why is rooftop rainwater harvesting popular in Rajasthan despite abundant canal water?"
+      },
+      "key_idea": {
+        "en": "Rooftop rainwater harvesting collects rainwater from roofs, storing it for irrigation and domestic use. In Rajasthan, this practice is gaining popularity even though the Indira Gandhi Canal provides ample water, because it helps conserve water, reduces dependence on canal supply, and supports local agriculture in semi‑arid areas."
+      },
+      "local_example": {
+        "en": "Today in Rajasthan, the practice of rooftop rainwater harvesting has gained popularity despite high water availability due to the Indira Gandhi Canal."
+      },
+      "check": [
+        {
+          "question": "What is the main benefit of rooftop rainwater harvesting in Rajasthan?",
+          "options": [
+            "It replaces the need for canal water",
+            "It reduces dependence on canal supply",
+            "It increases canal water availability"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states that rooftop rainwater harvesting is popular even though canal water is abundant, implying it reduces dependence on canal supply."
+        },
+        {
+          "question": "Which water source is mentioned as abundant in Rajasthan?",
+          "options": [
+            "Rivers",
+            "Indira Gandhi Canal",
+            "Rainfall"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage explicitly names the Indira Gandhi Canal as a source of high water availability."
+        },
+        {
+          "question": "Rooftop rainwater harvesting is mainly used for:",
+          "options": [
+            "Generating electricity",
+            "Irrigation and domestic use",
+            "Exporting water"
+          ],
+          "correctIndex": 1,
+          "explanation": "The concept of rainwater harvesting is to collect and store water for irrigation and domestic use."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_water_resources_chunk_0029",
+          "breadcrumb": "**BAMBOO DRIP IRRIGATION SYSTEM** > **Picture 5 and 6**",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

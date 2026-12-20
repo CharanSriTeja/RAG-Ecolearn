@@ -1,0 +1,1067 @@
+{
+  "chapter_id": "class_10_minerals_and_energy_resources",
+  "chapter": "Minerals and Energy Resources",
+  "class_level": 10,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-15T23:44:45.593109+00:00",
+  "status": "completed",
+  "total_source_chunks": 49,
+  "total_batches": 16,
+  "completed_batches": 16,
+  "cards": [
+    {
+      "card_id": "class_10_minerals_and_energy_resources-001",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "Minerals in Everyday Life"
+      },
+      "hook": {
+        "en": "Ever wondered why your toothbrush feels so smooth?"
+      },
+      "key_idea": {
+        "en": "Minerals are natural substances found in the earth’s crust. They are used to make everyday items like metal tools, cars, and even toothpaste. For example, silica and limestone act as abrasives in toothpaste, while titanium dioxide gives it a bright white color."
+      },
+      "local_example": {
+        "en": "Toothpaste contains silica, limestone, aluminium oxide, and titanium dioxide from minerals such as rutile, ilmenite, and anatase."
+      },
+      "check": [
+        {
+          "question": "Which mineral gives toothpaste its white color?",
+          "options": [
+            "Silica",
+            "Titanium dioxide",
+            "Fluoride"
+          ],
+          "correctIndex": 1,
+          "explanation": "Titanium dioxide, derived from minerals like rutile, ilmenite, and anatase, is used to make toothpaste white."
+        },
+        {
+          "question": "What role does silica play in toothpaste?",
+          "options": [
+            "It colors the paste",
+            "It acts as an abrasive",
+            "It reduces cavities"
+          ],
+          "correctIndex": 1,
+          "explanation": "Silica is an abrasive mineral that helps clean teeth in toothpaste."
+        },
+        {
+          "question": "Which of the following is NOT a mineral used in everyday items?",
+          "options": [
+            "Fluoride",
+            "Petroleum",
+            "Aluminium oxide"
+          ],
+          "correctIndex": 1,
+          "explanation": "Petroleum is a fossil fuel, not a mineral; the others are minerals used in items like toothpaste."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0001",
+          "breadcrumb": "Minerals and Energy Resources",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0002",
+          "breadcrumb": "**A bright smile from toothpaste and minerals**",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-002",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Minerals in Ores and Their Formation"
+      },
+      "hook": {
+        "en": "Ever wondered why some minerals are easier to mine than others?"
+      },
+      "key_idea": {
+        "en": "Minerals are typically found in ores, which are accumulations of minerals mixed with other elements. The concentration of the desired mineral must be high enough to make extraction commercially viable. The type of geological formation or structure in which the ore is found determines how easily it can be mined and the cost involved."
+      },
+      "local_example": {
+        "en": "Minerals are usually found in “ores”."
+      },
+      "check": [
+        {
+          "question": "What term describes an accumulation of minerals mixed with other elements?",
+          "options": [
+            "Ore",
+            "Deposit",
+            "Lode"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage defines ore as an accumulation of any mineral mixed with other elements."
+        },
+        {
+          "question": "Why must the mineral content in an ore be sufficient?",
+          "options": [
+            "To make extraction commercially viable",
+            "To increase its hardness",
+            "To change its color"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states that the mineral content must be sufficient to make extraction commercially viable."
+        },
+        {
+          "question": "Which factor determines the ease and cost of mining a mineral ore?",
+          "options": [
+            "The type of formation or structure",
+            "The mineral’s color",
+            "The mineral’s age"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says the type of formation or structure determines the relative ease and cost of mining."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0004",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0005",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > **Study of Minerals by Geographers and Geologists**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0006",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > **Study of Minerals by Geographers and Geologists**",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-003",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Minerals in Veins and Lodes"
+      },
+      "hook": {
+        "en": "Ever wondered how precious metals reach the surface?"
+      },
+      "key_idea": {
+        "en": "In igneous and metamorphic rocks, minerals form in cracks, faults or joints. Small pockets are called veins, larger ones lodes. These are created when molten or gaseous minerals rise, cool, and solidify near the earth’s surface, yielding major metals like tin, copper, zinc and lead."
+      },
+      "local_example": {
+        "en": "Major metallic minerals like tin, copper, zinc and lead are obtained from veins and lodes."
+      },
+      "check": [
+        {
+          "question": "What are the larger mineral deposits in igneous rocks called?",
+          "options": [
+            "Veins",
+            "Lodes",
+            "Faults"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lodes are the larger mineral deposits formed in cracks of igneous and metamorphic rocks."
+        },
+        {
+          "question": "How do minerals in veins and lodes form?",
+          "options": [
+            "By deposition in layers",
+            "By evaporation",
+            "By rising molten minerals that cool"
+          ],
+          "correctIndex": 2,
+          "explanation": "They form when molten or gaseous minerals rise, cool, and solidify in cavities."
+        },
+        {
+          "question": "Which metals are commonly extracted from veins and lodes?",
+          "options": [
+            "Gold and silver",
+            "Tin, copper, zinc and lead",
+            "Coal and iron ore"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage lists tin, copper, zinc and lead as major metallic minerals from veins and lodes."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0007",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > **Study of Minerals by Geographers and Geologists**",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-004",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 4,
+      "title": {
+        "en": "Economic Viability of Mineral Deposits"
+      },
+      "hook": {
+        "en": "Why does a mine open only when conditions are right?"
+      },
+      "key_idea": {
+        "en": "A mineral deposit becomes a mine when its concentration, ease of extraction and proximity to markets make it economically viable. These factors determine whether mining is profitable and sustainable."
+      },
+      "local_example": {
+        "en": "In India, the vast alluvial plains of north India are almost devoid of economic minerals due to low concentration and extraction difficulty."
+      },
+      "check": [
+        {
+          "question": "Which factor does NOT influence the economic viability of a mineral reserve?",
+          "options": [
+            "Concentration of mineral in ore",
+            "Ease of extraction",
+            "Proximity to market",
+            "Color of the mineral"
+          ],
+          "correctIndex": 3,
+          "explanation": "Color of the mineral is irrelevant to economic viability."
+        },
+        {
+          "question": "When does a mineral deposit turn into a mine?",
+          "options": [
+            "When it is discovered",
+            "When it is owned by the government",
+            "When it is economically viable",
+            "When it is mined by locals"
+          ],
+          "correctIndex": 2,
+          "explanation": "A deposit becomes a mine only after economic viability is established."
+        },
+        {
+          "question": "Which region in India has most petroleum deposits?",
+          "options": [
+            "Peninsular rocks",
+            "Western and eastern flanks of the peninsula",
+            "Rajasthan",
+            "Alluvial plains"
+          ],
+          "correctIndex": 1,
+          "explanation": "Petroleum deposits are mainly in the western and eastern flanks of the peninsula, Gujarat and Assam."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0010",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > **Study of Minerals by Geographers and Geologists**",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0012",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > Ferrous Minerals",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-005",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 5,
+      "title": {
+        "en": "Iron Ore Types and Distribution"
+      },
+      "hook": {
+        "en": "Why is iron ore so vital for India’s industry?"
+      },
+      "key_idea": {
+        "en": "Iron ore, the backbone of industrial development, comes mainly in two forms: magnetite (up to 70% iron, highly magnetic, used in electricity) and hematite (50‑60% iron, most widely used). India’s major belts—Odisha‑Jharkhand, Durg‑Bastar‑Chandrapur, Ballari‑Chitradurga, and Maharashtra‑Goa—harvest these ores, with Odisha producing 97% of the country’s output."
+      },
+      "local_example": {
+        "en": "Odisha’s Badampahar mines in Mayurbhanj yield high‑grade hematite iron ore."
+      },
+      "check": [
+        {
+          "question": "Which iron ore has the highest iron content?",
+          "options": [
+            "Magnetite",
+            "Hematite",
+            "Both equally"
+          ],
+          "correctIndex": 0,
+          "explanation": "Magnetite contains up to 70% iron, higher than hematite’s 50‑60%."
+        },
+        {
+          "question": "Which state contributed 97% of India’s iron ore production in 2018‑19?",
+          "options": [
+            "Karnataka",
+            "Odisha",
+            "Maharashtra"
+          ],
+          "correctIndex": 1,
+          "explanation": "Odisha, Chhattisgarh, Karnataka and Jharkhand together accounted for 97%."
+        },
+        {
+          "question": "What is a key use of magnetite ore?",
+          "options": [
+            "Steel making",
+            "Electrical industry",
+            "Export to Japan"
+          ],
+          "correctIndex": 1,
+          "explanation": "Its excellent magnetic qualities make it valuable in the electrical industry."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0013",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > _Iron Ore_",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0015",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > _Iron Ore_",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-006",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 6,
+      "title": {
+        "en": "Manganese Production Share"
+      },
+      "hook": {
+        "en": "Which state leads in manganese output?"
+      },
+      "key_idea": {
+        "en": "Manganese is crucial for steel and alloys; India’s production varies by state. Odisha contributes 16%, Maharashtra 27%, Karnataka 12%, Madhya Pradesh 33%, and Andhra Pradesh 10%."
+      },
+      "local_example": {
+        "en": "Odisha’s 16% share shows its significant role in national manganese supply."
+      },
+      "check": [
+        {
+          "question": "Which state has the highest share of manganese production?",
+          "options": [
+            "Odisha",
+            "Maharashtra",
+            "Karnataka"
+          ],
+          "correctIndex": 1,
+          "explanation": "Maharashtra’s 27% share is the largest among listed states."
+        },
+        {
+          "question": "Manganese is mainly used in:",
+          "options": [
+            "Manufacturing of steel",
+            "Production of plastics",
+            "Extraction of oil"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states manganese is mainly used in steel and ferro‑manganese alloy."
+        },
+        {
+          "question": "What percentage of manganese production comes from Odisha?",
+          "options": [
+            "10%",
+            "16%",
+            "27%"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage lists Odisha’s share as 16%."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0016",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **All living things need minerals** > _Iron Ore_ > **A bright smile from toothpaste and minerals** > **All living things need minerals** > _Manganese_",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-007",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 7,
+      "title": {
+        "en": "Bauxite: Source of Aluminium"
+      },
+      "hook": {
+        "en": "Why is bauxite the key to India’s aluminium supply?"
+      },
+      "key_idea": {
+        "en": "Bauxite is a clay‑like ore from which alumina and then aluminium are extracted. It forms by the weathering of rocks rich in aluminium silicates. Aluminium, derived from bauxite, is valued for its lightness, strength, conductivity and malleability."
+      },
+      "local_example": {
+        "en": "India’s bauxite deposits are mainly found in the Amarkantak plateau, Maikal hills and the plateau region of Bilaspur‑Katni."
+      },
+      "check": [
+        {
+          "question": "What property of aluminium makes it useful in construction?",
+          "options": [
+            "High density",
+            "Extreme lightness",
+            "Low conductivity"
+          ],
+          "correctIndex": 1,
+          "explanation": "Aluminium is valued for its extreme lightness and strength."
+        },
+        {
+          "question": "Bauxite is formed by the decomposition of which type of rocks?",
+          "options": [
+            "Iron‑rich rocks",
+            "Aluminium silicate rocks",
+            "Calcium carbonate rocks"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bauxite deposits are formed by the decomposition of rocks rich in aluminium silicates."
+        },
+        {
+          "question": "Which Indian plateau is NOT mentioned as a major bauxite source?",
+          "options": [
+            "Amarkantak",
+            "Maikal",
+            "Karnataka"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists Amarkantak, Maikal and Bilaspur‑Katni, not Karnataka."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0020",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-008",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 8,
+      "title": {
+        "en": "Finite Nature of Mineral Resources"
+      },
+      "hook": {
+        "en": "Why are minerals disappearing faster than they form?"
+      },
+      "key_idea": {
+        "en": "Minerals are formed by slow geological processes and take millions of years to concentrate. The rate of their replenishment is infinitesimally small compared to current consumption, making them finite and non‑renewable. Extracting deeper ores increases cost and reduces quality."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What makes mineral resources finite?",
+          "options": [
+            "They are formed quickly",
+            "They are replenished faster than used",
+            "They are formed slowly and replenished very slowly"
+          ],
+          "correctIndex": 2,
+          "explanation": "Geological processes are slow and replenishment is infinitesimally small."
+        },
+        {
+          "question": "Why does mining become more expensive over time?",
+          "options": [
+            "Because ore quality improves",
+            "Because ore is found at greater depths",
+            "Because mining technology is cheaper"
+          ],
+          "correctIndex": 1,
+          "explanation": "Deeper extraction increases cost and ore quality decreases."
+        },
+        {
+          "question": "Which statement is true about mineral resources?",
+          "options": [
+            "They are renewable",
+            "They are non-renewable",
+            "They are infinite"
+          ],
+          "correctIndex": 1,
+          "explanation": "Minerals are finite and non-renewable as per the passage."
+        }
+      ],
+      "do_next": null,
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0025",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > **Hazards of Mining**",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-009",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 9,
+      "title": {
+        "en": "Energy Resources: Conventional vs Non‑Conventional"
+      },
+      "hook": {
+        "en": "Why do we still burn firewood in villages?"
+      },
+      "key_idea": {
+        "en": "Energy resources are divided into conventional (firewood, cattle dung cake, coal, petroleum, natural gas, electricity) and non‑conventional (solar, wind, tidal, geothermal, biogas, atomic). Conventional sources are widely used, especially in rural India, but their availability is declining."
+      },
+      "local_example": {
+        "en": "Firewood and cattle dung cake are used by more than 70 % of rural households for cooking and heating."
+      },
+      "check": [
+        {
+          "question": "Which of the following is a conventional energy source?",
+          "options": [
+            "Solar",
+            "Wind",
+            "Coal"
+          ],
+          "correctIndex": 2,
+          "explanation": "Coal is listed as a conventional source in the passage."
+        },
+        {
+          "question": "What is a non‑conventional source of energy mentioned in the passage?",
+          "options": [
+            "Petroleum",
+            "Biogas",
+            "Cattle dung cake"
+          ],
+          "correctIndex": 1,
+          "explanation": "Biogas is classified as a non‑conventional source."
+        },
+        {
+          "question": "Why is the use of cattle dung cake being discouraged?",
+          "options": [
+            "It is expensive",
+            "It consumes valuable manure",
+            "It is not available"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dung cake consumes manure that could be used in agriculture."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0027",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > Energy Resources",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-010",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 10,
+      "title": {
+        "en": "Coal Types and Uses"
+      },
+      "hook": {
+        "en": "Ever wondered why some coals power cities while others melt steel?"
+      },
+      "key_idea": {
+        "en": "Coal varies in grade and use. Lignite is low‑grade, high‑moisture coal used mainly for electricity. Bituminous coal is the most common commercial coal. Metallurgical coal, a high‑grade bituminous coal, is essential for smelting iron in blast furnaces. Anthracite is the highest quality hard coal."
+      },
+      "local_example": {
+        "en": "Lignite reserves are in Neyveli, Tamil Nadu, and are used for electricity generation."
+      },
+      "check": [
+        {
+          "question": "Which coal type is primarily used for electricity generation in Neyveli?",
+          "options": [
+            "Anthracite",
+            "Metallurgical coal",
+            "Lignite"
+          ],
+          "correctIndex": 2,
+          "explanation": "Neyveli reserves are lignite, a low‑grade coal used for power."
+        },
+        {
+          "question": "Metallurgical coal is mainly used for:",
+          "options": [
+            "Power plants",
+            "Steel smelting",
+            "Oil refining"
+          ],
+          "correctIndex": 1,
+          "explanation": "Metallurgical coal is high‑grade bituminous coal used in blast furnaces for iron smelting."
+        },
+        {
+          "question": "Anthracite is known for being:",
+          "options": [
+            "Soft and high moisture",
+            "Hard and high quality",
+            "Used for lubricants"
+          ],
+          "correctIndex": 1,
+          "explanation": "Anthracite is the highest quality hard coal."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0029",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > Conventional Sources of Energy",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0030",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > Conventional Sources of Energy",
+          "page_start": 9,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0031",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > Conventional Sources of Energy > **A bright smile from toothpaste and minerals** > **Bauxite** > _Petroleum_",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-011",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 11,
+      "title": {
+        "en": "Petroleum in Anticlines and Fault Traps"
+      },
+      "hook": {
+        "en": "Ever wondered why oil gathers in certain rock folds?"
+      },
+      "key_idea": {
+        "en": "In India, most petroleum is trapped in anticlines (upward folds) or fault traps where porous limestone or sandstone layers are overlain by non‑porous rocks. Oil rises to the crest of the fold but is stopped by the impermeable layer, forming a reservoir. Gas, being lighter, usually sits above the oil."
+      },
+      "local_example": {
+        "en": "Mumbai High, Gujarat and Assam are major petroleum production areas in India."
+      },
+      "check": [
+        {
+          "question": "Where is petroleum most commonly found in India?",
+          "options": [
+            "In flat plains",
+            "In anticlines and fault traps",
+            "In volcanic craters"
+          ],
+          "correctIndex": 1,
+          "explanation": "Petroleum occurs where oil is trapped in the crest of upfolds or in fault traps between porous and non‑porous rocks."
+        },
+        {
+          "question": "What prevents oil from rising further in an anticline?",
+          "options": [
+            "A porous layer",
+            "A non‑porous layer",
+            "A fault line"
+          ],
+          "correctIndex": 1,
+          "explanation": "The oil is prevented from rising by intervening non‑porous layers."
+        },
+        {
+          "question": "Which state is the oldest oil producing state in India?",
+          "options": [
+            "Gujarat",
+            "Assam",
+            "Maharashtra"
+          ],
+          "correctIndex": 1,
+          "explanation": "Assam is the oldest oil producing state of India."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0032",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > _Petroleum_",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-012",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 12,
+      "title": {
+        "en": "Renewable vs Non‑Conventional Energy"
+      },
+      "hook": {
+        "en": "Why does India need new energy sources?"
+      },
+      "key_idea": {
+        "en": "India generates hydroelectric power from fast‑flowing water, a renewable resource, while thermal power uses non‑renewable fossil fuels. Rising fossil fuel costs and environmental issues push India to adopt non‑conventional renewable sources such as solar, wind, tide, biomass and waste energy."
+      },
+      "local_example": {
+        "en": "Hydro projects like Bhakra Nangal and Damodar Valley produce renewable electricity."
+      },
+      "check": [
+        {
+          "question": "Which type of power plant uses non‑renewable fossil fuels?",
+          "options": [
+            "Hydro",
+            "Thermal",
+            "Solar"
+          ],
+          "correctIndex": 1,
+          "explanation": "Thermal power stations use coal, petroleum and natural gas, which are non‑renewable."
+        },
+        {
+          "question": "What is a non‑conventional energy source?",
+          "options": [
+            "Coal",
+            "Oil",
+            "Solar"
+          ],
+          "correctIndex": 2,
+          "explanation": "Non‑conventional sources are renewable like solar, wind, tide, biomass and waste."
+        },
+        {
+          "question": "Which project is an example of hydroelectric power?",
+          "options": [
+            "Bhakra Nangal",
+            "Thermal Plant A",
+            "Solar Farm B"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bhakra Nangal is a hydroelectric project using fast‑flowing water."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0035",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > Name some river valley projects and write the names of the dams built on these rivers.",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0037",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > Non-Conventional Sources of Energy",
+          "page_start": 13,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-013",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 13,
+      "title": {
+        "en": "Nuclear Energy Basics"
+      },
+      "hook": {
+        "en": "Ever wondered how atoms power our homes?"
+      },
+      "key_idea": {
+        "en": "Nuclear energy is produced by altering the structure of atoms, releasing heat that generates electricity. In India, uranium and thorium—found in Jharkhand, Rajasthan, and Kerala—are used for nuclear power plants."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What happens when atoms are altered in nuclear energy production?",
+          "options": [
+            "They release heat",
+            "They absorb light",
+            "They change color"
+          ],
+          "correctIndex": 0,
+          "explanation": "Altering atoms releases heat used to generate electricity."
+        },
+        {
+          "question": "Which element is NOT mentioned as a source for Indian nuclear power?",
+          "options": [
+            "Uranium",
+            "Thorium",
+            "Oxygen"
+          ],
+          "correctIndex": 2,
+          "explanation": "Uranium and Thorium are mentioned; Oxygen is not."
+        },
+        {
+          "question": "Where can thorium be found in India?",
+          "options": [
+            "Jharkhand",
+            "Kerala",
+            "Gujarat"
+          ],
+          "correctIndex": 1,
+          "explanation": "Monazite sands of Kerala are rich in thorium."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0038",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Bauxite** > _Nuclear or Atomic Energy_",
+          "page_start": 13,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-014",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 14,
+      "title": {
+        "en": "Tidal Energy Generation"
+      },
+      "hook": {
+        "en": "Ever wondered how ocean tides power homes?"
+      },
+      "key_idea": {
+        "en": "Tidal energy uses the rise and fall of sea tides to generate electricity. Floodgate dams are built across inlets; during high tide water enters and is trapped. When the gate closes, the tide falls and the trapped water is released through a pipe, turning a turbine to produce power."
+      },
+      "local_example": {
+        "en": "Gulf of Khambhat, Gujarat, and the Sunderban delta in West Bengal are ideal sites for tidal energy in India."
+      },
+      "check": [
+        {
+          "question": "What happens when the floodgate is closed during high tide?",
+          "options": [
+            "Water flows out to the sea",
+            "Water is trapped inside the inlet",
+            "The gate opens automatically",
+            "The turbine stops"
+          ],
+          "correctIndex": 1,
+          "explanation": "Closing the gate traps the water inside the inlet."
+        },
+        {
+          "question": "Which Indian region is NOT mentioned as suitable for tidal energy?",
+          "options": [
+            "Gulf of Khambhat",
+            "Gulf of Kuchchh",
+            "Sunderban delta",
+            "Andaman Sea"
+          ],
+          "correctIndex": 3,
+          "explanation": "The passage lists Khambhat, Kuchchh, and Sunderban, not Andaman Sea."
+        },
+        {
+          "question": "How is electricity generated in a tidal power plant?",
+          "options": [
+            "By burning fossil fuels",
+            "By converting trapped water flow through a turbine",
+            "By solar panels on the dam",
+            "By wind turbines"
+          ],
+          "correctIndex": 1,
+          "explanation": "The trapped water flows back through a pipe that drives a turbine."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0042",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Tidal Energy** > **A bright smile from toothpaste and minerals** > **Geo Thermal Energy**",
+          "page_start": 14,
+          "page_end": 14
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-015",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 15,
+      "title": {
+        "en": "Minerals in Sedimentary Rocks"
+      },
+      "hook": {
+        "en": "Ever wondered where most minerals are found?"
+      },
+      "key_idea": {
+        "en": "Minerals are deposited and accumulated in the strata of sedimentary rocks, as the passage states that minerals are found in sedimentary layers."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "In which type of rock are minerals mainly deposited and accumulated?",
+          "options": [
+            "Sedimentary rocks",
+            "Metamorphic rocks",
+            "Igneous rocks",
+            "None of the above"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage explicitly says minerals are deposited in sedimentary rocks."
+        },
+        {
+          "question": "Which mineral is formed by decomposition of rocks, leaving a residual mass of weathered material?",
+          "options": [
+            "Coal",
+            "Bauxite",
+            "Gold",
+            "Zinc"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage lists bauxite as the mineral formed by decomposition of rocks."
+        },
+        {
+          "question": "Which mineral is contained in Monazite sand?",
+          "options": [
+            "Oil",
+            "Uranium",
+            "Thorium",
+            "Coal"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage states that thorium is found in Monazite sand."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0045",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Geo Thermal Energy** > **Conservation of Energy Resources**",
+          "page_start": 14,
+          "page_end": 14
+        },
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0046",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Geo Thermal Energy** > **Conservation of Energy Resources**",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_minerals_and_energy_resources-016",
+      "chapter_id": "class_10_minerals_and_energy_resources",
+      "band": "achiever",
+      "order": 16,
+      "title": {
+        "en": "Conserving Mineral Resources"
+      },
+      "hook": {
+        "en": "Why must we protect the earth’s mineral wealth?"
+      },
+      "key_idea": {
+        "en": "Mineral resources are finite and essential for industry, technology and daily life. Over‑exploitation depletes reserves, causes environmental damage and threatens future supply. Conservation means using minerals efficiently, recycling, and exploring alternatives to ensure long‑term availability."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which statement best explains why conserving mineral resources is important?",
+          "options": [
+            "Minerals are unlimited and can be mined forever",
+            "Conservation reduces environmental damage and preserves future supply",
+            "Mining minerals has no impact on the environment"
+          ],
+          "correctIndex": 1,
+          "explanation": "Minerals are finite; conserving them prevents depletion and environmental harm."
+        },
+        {
+          "question": "What is a key strategy for conserving mineral resources?",
+          "options": [
+            "Increasing mining speed",
+            "Recycling and efficient use",
+            "Disposing of waste minerals"
+          ],
+          "correctIndex": 1,
+          "explanation": "Recycling and efficient use reduce the need for new mining."
+        },
+        {
+          "question": "Why does over‑exploitation of minerals matter?",
+          "options": [
+            "It creates more jobs",
+            "It depletes reserves and harms ecosystems",
+            "It improves technology"
+          ],
+          "correctIndex": 1,
+          "explanation": "Over‑exploitation depletes reserves and harms ecosystems."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_minerals_and_energy_resources_chunk_0048",
+          "breadcrumb": "**A bright smile from toothpaste and minerals** > **Geo Thermal Energy** > **Conservation of Energy Resources** > **ACTIVITY** > **ACTIVITY** > ACROSS",
+          "page_start": 15,
+          "page_end": 16
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

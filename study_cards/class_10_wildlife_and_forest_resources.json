@@ -1,0 +1,360 @@
+{
+  "chapter_id": "class_10_wildlife_and_forest_resources",
+  "chapter": "Wildlife and Forest Resources",
+  "class_level": 10,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-15T23:58:01.814975+00:00",
+  "status": "completed",
+  "total_source_chunks": 17,
+  "total_batches": 5,
+  "completed_batches": 5,
+  "cards": [
+    {
+      "card_id": "class_10_wildlife_and_forest_resources-001",
+      "chapter_id": "class_10_wildlife_and_forest_resources",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "Why Conserve Forests and Wildlife"
+      },
+      "hook": {
+        "en": "Ever wondered why protecting forests matters?"
+      },
+      "key_idea": {
+        "en": "Conservation keeps ecological diversity alive, safeguarding water, air, soil and genetic variety of plants and animals. It supports agriculture, fisheries and overall life‑support systems, preventing rapid decline of wildlife and forests."
+      },
+      "local_example": {
+        "en": "Tribal girls use bamboo saplings in a nursery at Mukhali near Silent Valley, showing community involvement in forest conservation."
+      },
+      "check": [
+        {
+          "question": "What is a main benefit of conserving forests?",
+          "options": [
+            "Increasing tourism",
+            "Preserving ecological diversity",
+            "Reducing rainfall"
+          ],
+          "correctIndex": 1,
+          "explanation": "Conservation preserves ecological diversity and life‑support systems."
+        },
+        {
+          "question": "Which sector depends on aquatic biodiversity?",
+          "options": [
+            "Fisheries",
+            "Textiles",
+            "Mining"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fisheries depend on aquatic biodiversity."
+        },
+        {
+          "question": "What activity is mentioned in the passage as part of conservation?",
+          "options": [
+            "Building dams",
+            "Tribal girls using bamboo saplings",
+            "Planting wheat"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tribal girls use bamboo saplings in a nursery."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0004",
+          "breadcrumb": "**Flora and Fauna in India**",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_wildlife_and_forest_resources-002",
+      "chapter_id": "class_10_wildlife_and_forest_resources",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Project Tiger Conservation"
+      },
+      "hook": {
+        "en": "Why did India launch a tiger‑saving mission in 1973?"
+      },
+      "key_idea": {
+        "en": "Project Tiger was started in 1973 to halt the rapid decline of tiger numbers, which fell from about 55,000 to 1,827. The programme banned hunting, protected habitats, restricted trade, and established tiger reserves across India."
+      },
+      "local_example": {
+        "en": "The tiger population dropped to 1,827 in 1973 from an estimated 55,000 at the turn of the century."
+      },
+      "check": [
+        {
+          "question": "What was the main reason for launching Project Tiger?",
+          "options": [
+            "To increase tourism",
+            "To protect tiger populations",
+            "To promote hunting"
+          ],
+          "correctIndex": 1,
+          "explanation": "The project aimed to stop the decline of tiger numbers."
+        },
+        {
+          "question": "Which of the following was NOT a threat mentioned to tiger populations?",
+          "options": [
+            "Poaching",
+            "Habitat loss",
+            "Climate change"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists poaching, habitat loss, and prey depletion, but not climate change."
+        },
+        {
+          "question": "Which country hosts about two‑thirds of the world’s tigers?",
+          "options": [
+            "India",
+            "Russia",
+            "China"
+          ],
+          "correctIndex": 0,
+          "explanation": "India and Nepal together hold about two‑thirds of the surviving tiger population."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0005",
+          "breadcrumb": "**Flora and Fauna in India**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0006",
+          "breadcrumb": "**Project Tiger**",
+          "page_start": 2,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0007",
+          "breadcrumb": "**Project Tiger**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_wildlife_and_forest_resources-003",
+      "chapter_id": "class_10_wildlife_and_forest_resources",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Community‑Led Forest Conservation"
+      },
+      "hook": {
+        "en": "How can villagers protect forests without government help?"
+      },
+      "key_idea": {
+        "en": "In India, local communities often manage forests through joint forest management (JFM) or by declaring areas as protected, thereby preventing hunting and encroachment. Such community actions complement government efforts and secure livelihoods."
+      },
+      "local_example": {
+        "en": "In Alwar district, villagers declared 1,200 ha as Bhairodev Dakav ‘Sonchuri’, banning hunting and protecting wildlife."
+      },
+      "check": [
+        {
+          "question": "Which of the following best describes Joint Forest Management (JFM)?",
+          "options": [
+            "A government‑only forest policy",
+            "A community‑only forest policy",
+            "A partnership between government and local communities",
+            "A private company managing forests"
+          ],
+          "correctIndex": 2,
+          "explanation": "JFM involves both government and local communities in managing and restoring forests."
+        },
+        {
+          "question": "What action did villagers in Alwar district take to protect wildlife?",
+          "options": [
+            "They built a wildlife sanctuary",
+            "They declared a forest area and banned hunting",
+            "They sold forest land to developers",
+            "They planted non‑native trees"
+          ],
+          "correctIndex": 1,
+          "explanation": "They declared 1,200 ha as Bhairodev Dakav ‘Sonchuri’ and banned hunting."
+        },
+        {
+          "question": "The Chipko movement is an example of:",
+          "options": [
+            "Government‑led afforestation",
+            "Community‑led afforestation with indigenous species",
+            "Industrial afforestation",
+            "Commercial logging"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chipko showed successful community afforestation with indigenous species."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0008",
+          "breadcrumb": "**Project Tiger**",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0010",
+          "breadcrumb": "Community and Conservation",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0011",
+          "breadcrumb": "Community and Conservation",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_wildlife_and_forest_resources-004",
+      "chapter_id": "class_10_wildlife_and_forest_resources",
+      "band": "achiever",
+      "order": 4,
+      "title": {
+        "en": "Sacred Groves: Nature’s Protected Sanctuaries"
+      },
+      "hook": {
+        "en": "Why do some forests remain untouched by humans?"
+      },
+      "key_idea": {
+        "en": "Sacred groves are patches of forest preserved by local communities because they are considered holy. These areas are left untouched and protected, leading to the conservation of diverse and rare species."
+      },
+      "local_example": {
+        "en": "The Mundas and Santhal of Chota Nagpur worship and protect the mahua (Bassia latifolia) tree."
+      },
+      "check": [
+        {
+          "question": "What is the main reason sacred groves remain untouched?",
+          "options": [
+            "They are owned by the government",
+            "They are considered holy and protected",
+            "They are too difficult to access"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passages state that sacred groves are left untouched because they are considered sacred."
+        },
+        {
+          "question": "Which tree do the Mundas and Santhal worship?",
+          "options": [
+            "Peepal",
+            "Maha",
+            "Mahua"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage mentions the Mundas and Santhal worship mahua (Bassia latifolia)."
+        },
+        {
+          "question": "Which animals are protected around temples in India?",
+          "options": [
+            "Elephants",
+            "Macaques and langurs",
+            "Crocodiles"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage notes that macaques and langurs are fed and treated as part of temple devotees."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0012",
+          "breadcrumb": "**Sacred groves - a wealth of diverse and rare species**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0013",
+          "breadcrumb": "**Sacred groves - a wealth of diverse and rare species**",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_wildlife_and_forest_resources-005",
+      "chapter_id": "class_10_wildlife_and_forest_resources",
+      "band": "achiever",
+      "order": 5,
+      "title": {
+        "en": "Community Participation in Sacred Grove Conservation"
+      },
+      "hook": {
+        "en": "Why do local communities guard sacred groves?"
+      },
+      "key_idea": {
+        "en": "Sacred groves are protected patches of forest that are often managed by local communities. Conservation strategies such as Joint Forest Management, Beej Bachao Andolan, and the Chipko Movement directly involve community participation, whereas demarcation of wildlife sanctuaries is a top‑down approach."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which strategy does NOT directly involve community participation?",
+          "options": [
+            "Joint Forest Management",
+            "Beej Bachao Andolan",
+            "Chipko Movement",
+            "Demarcation of Wildlife sanctuaries"
+          ],
+          "correctIndex": 3,
+          "explanation": "Demarcation of wildlife sanctuaries is a government action without direct community involvement."
+        },
+        {
+          "question": "Which movement is known for protecting trees by holding them?",
+          "options": [
+            "Beej Bachao Andolan",
+            "Chipko Movement",
+            "Joint Forest Management",
+            "Demarcation of Wildlife sanctuaries"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Chipko Movement involved people hugging trees to prevent felling."
+        },
+        {
+          "question": "What is a primary goal of Joint Forest Management?",
+          "options": [
+            "Community participation in forest use",
+            "Government control of forests",
+            "Private ownership of forests",
+            "Demarcation of wildlife sanctuaries"
+          ],
+          "correctIndex": 0,
+          "explanation": "Joint Forest Management is a collaborative approach between communities and government."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_wildlife_and_forest_resources_chunk_0016",
+          "breadcrumb": "**Sacred groves - a wealth of diverse and rare species**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

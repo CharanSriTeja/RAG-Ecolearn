@@ -1,0 +1,1204 @@
+{
+  "chapter_id": "class_6_nature_s_treasures",
+  "chapter": "Nature’s Treasures",
+  "class_level": 6,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:20:58.009667+00:00",
+  "status": "completed",
+  "total_source_chunks": 52,
+  "total_batches": 17,
+  "completed_batches": 17,
+  "cards": [
+    {
+      "card_id": "class_6_nature_s_treasures-001",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Fresh Air and Breathing"
+      },
+      "hook": {
+        "en": "Why does deep breathing feel so good?"
+      },
+      "key_idea": {
+        "en": "Fresh air is essential for life. When we breathe deeply, we bring more oxygen into our lungs, which keeps us healthy and strong. Ajji shows us how to do this by taking slow, deep breaths and then exhaling slowly."
+      },
+      "local_example": {
+        "en": "Ajji performs breathing exercises with Bhoomi and Surya, taking deep breaths in and letting them out slowly."
+      },
+      "check": [
+        {
+          "question": "What happens when we take a deep breath?",
+          "options": [
+            "We get more fresh air in our lungs",
+            "We feel sleepy",
+            "We lose oxygen"
+          ],
+          "correctIndex": 0,
+          "explanation": "Deep breathing brings more fresh air into the lungs."
+        },
+        {
+          "question": "Why does Ajji ask Bhoomi and Surya to breathe deeply?",
+          "options": [
+            "To make them feel tired",
+            "To get more fresh air in the lungs",
+            "To make them run faster"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ajji says deep breaths help get more fresh air in the lungs to stay healthy."
+        },
+        {
+          "question": "What should we avoid while holding our breath?",
+          "options": [
+            "Breathing slowly",
+            "Breathing quickly",
+            "Feeling uncomfortable"
+          ],
+          "correctIndex": 2,
+          "explanation": "The activity warns not to hold breath until feeling uncomfortable."
+        }
+      ],
+      "do_next": null,
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0001",
+          "breadcrumb": "**Nature’s Treasures**",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0002",
+          "breadcrumb": "**Nature’s Treasures** > **Nature’s Treasures** > **11.1 Air** > **Nature’s Treasures** > **11.1 Air** > **Activity 11.1: Let us experience**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0003",
+          "breadcrumb": "**Nature’s Treasures** > **11.1 Air** > **Activity 11.1: Let us experience**",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-002",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Air: What It Contains"
+      },
+      "hook": {
+        "en": "Ever wondered what makes up the air we breathe?"
+      },
+      "key_idea": {
+        "en": "Air is a mix of gases. About 78% is nitrogen, 21% is oxygen, and 1% is argon, carbon dioxide and other gases. Oxygen is essential for life; without it we cannot survive even a few minutes."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which gas makes up the largest part of air?",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Argon"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nitrogen occupies 78% of the air."
+        },
+        {
+          "question": "What is the percentage of oxygen in air?",
+          "options": [
+            "78%",
+            "21%",
+            "1%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Oxygen makes up 21% of the air."
+        },
+        {
+          "question": "How long can we survive without oxygen?",
+          "options": [
+            "A few minutes",
+            "A few days",
+            "A few hours"
+          ],
+          "correctIndex": 0,
+          "explanation": "We cannot survive without oxygen for even a few minutes."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0004",
+          "breadcrumb": "**Nature’s Treasures** > **11.1 Air** > **Activity 11.1: Let us experience**",
+          "page_start": 2,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0005",
+          "breadcrumb": "**Nature’s Treasures** > **11.1 Air** > **Activity 11.1: Let us experience**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-003",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "How Wind Turns a Firki"
+      },
+      "hook": {
+        "en": "Ever wondered why a small kite spins when you blow on it?"
+      },
+      "key_idea": {
+        "en": "A firki is a small kite that spins because wind pushes its wings. When you move it back and forth, the wind makes it rotate. This is the same principle that makes a windmill turn its blades to produce power."
+      },
+      "local_example": {
+        "en": "Muppandal Wind Farm in Tamil Nadu uses many windmills that rotate to generate electricity."
+      },
+      "check": [
+        {
+          "question": "What makes a firki rotate?",
+          "options": [
+            "Gravity",
+            "Wind",
+            "Sunlight"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wind pushes the wings of the firki, causing it to spin."
+        },
+        {
+          "question": "Which of these is a real windmill farm in India?",
+          "options": [
+            "Muppandal Wind Farm",
+            "Sahara Desert Wind Farm",
+            "Amazon Rainforest Wind Farm"
+          ],
+          "correctIndex": 0,
+          "explanation": "Muppandal Wind Farm is mentioned as a leading windmill farm in India."
+        },
+        {
+          "question": "What can windmills be used for?",
+          "options": [
+            "Cooking food",
+            "Pulling up water",
+            "Playing music"
+          ],
+          "correctIndex": 1,
+          "explanation": "Windmills can pull up water from a well, run flour mills, or generate electricity."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0007",
+          "breadcrumb": "**Nature’s Treasures** > **11.1 Air** > **Activity 11.1: Let us experience** > **Activity 11.2: Let us make and decorate**",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0008",
+          "breadcrumb": "**Nature’s Treasures** > **11.1 Air** > **Activity 11.1: Let us experience** > **Activity 11.2: Let us make and decorate**",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0009",
+          "breadcrumb": "**Nature’s Treasures** > **11.1 Air** > **Activity 11.1: Let us experience** > **Activity 11.2: Let us make and decorate**",
+          "page_start": 4,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-004",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Freshwater Conservation"
+      },
+      "hook": {
+        "en": "Why is freshwater so precious and how can we save it?"
+      },
+      "key_idea": {
+        "en": "Only a small part of Earth’s water is fresh and usable. It is found in ice, rivers, lakes and underground. Freshwater is hard to reach and is often wasted. We must use it carefully, fix leaks, turn off taps, and recycle water to keep it clean and available for everyone."
+      },
+      "local_example": {
+        "en": "Turning off taps when not in use and fixing water leakages help reduce wastage."
+      },
+      "check": [
+        {
+          "question": "Which of these is a way to reduce water wastage?",
+          "options": [
+            "Leaving taps running",
+            "Turning off taps when not in use",
+            "Using more water for washing"
+          ],
+          "correctIndex": 1,
+          "explanation": "Turning off taps saves water."
+        },
+        {
+          "question": "Why is freshwater important?",
+          "options": [
+            "It is salty",
+            "It is found only in oceans",
+            "It is needed for drinking and farming"
+          ],
+          "correctIndex": 2,
+          "explanation": "Freshwater is needed for drinking and farming."
+        },
+        {
+          "question": "What happens if we waste freshwater?",
+          "options": [
+            "It becomes more available",
+            "It becomes polluted",
+            "It is lost for future use"
+          ],
+          "correctIndex": 2,
+          "explanation": "Wasting freshwater reduces its availability."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0011",
+          "breadcrumb": "**Nature’s Treasures** > **11.2 Water**",
+          "page_start": 5,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0013",
+          "breadcrumb": "**Nature’s Treasures** > **11.2 Water** > **Table 11.1: Wastage of water in your daily activities**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0014",
+          "breadcrumb": "**Nature’s Treasures** > **11.2 Water** > **Table 11.1: Wastage of water in your daily activities**",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-005",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 5,
+      "title": {
+        "en": "Water Harvesting Basics"
+      },
+      "hook": {
+        "en": "Ever wondered how homes save rainwater? Let’s uncover the secret of water harvesting!"
+      },
+      "key_idea": {
+        "en": "Water harvesting means collecting rainwater for later use. In many buildings and homes, rainwater is stored in large tanks. Stepwells, called Bawadi or Vav, also harvest rainwater and seepage from nearby lakes and rivers. This helps save water when it is scarce."
+      },
+      "local_example": {
+        "en": "Stepwells in Rajasthan, called Bawadi, store rainwater and seepage from nearby lakes and rivers."
+      },
+      "check": [
+        {
+          "question": "What is the main purpose of water harvesting?",
+          "options": [
+            "To store rainwater for later use",
+            "To create new rivers",
+            "To increase rainfall",
+            "To build houses"
+          ],
+          "correctIndex": 0,
+          "explanation": "Water harvesting collects rainwater so it can be used later."
+        },
+        {
+          "question": "Which traditional structure is used for water harvesting in Rajasthan?",
+          "options": [
+            "Bawadi",
+            "Mango tree",
+            "Solar panel",
+            "Windmill"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bawadi is a stepwell used for harvesting water."
+        },
+        {
+          "question": "Why are stepwells lined with stone blocks?",
+          "options": [
+            "To keep water from leaking",
+            "To make them look nice",
+            "To attract birds",
+            "To store food"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stone blocks allow seepage of water into the trench."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0015",
+          "breadcrumb": "**Nature’s Treasures** > **11.2 Water** > **Table 11.1: Wastage of water in your daily activities**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0016",
+          "breadcrumb": "**Nature’s Treasures** > **11.2 Water** > **Table 11.1: Wastage of water in your daily activities**",
+          "page_start": 7,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-006",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 6,
+      "title": {
+        "en": "Solar Energy in Daily Life"
+      },
+      "hook": {
+        "en": "Ever wondered how the Sun powers your home?"
+      },
+      "key_idea": {
+        "en": "The Sun gives heat and light that we use for many things. Plants use sunlight to make food. Solar panels on roofs and street lights capture sunlight and turn it into electricity. Solar cookers and water heaters use the Sun’s heat directly."
+      },
+      "local_example": {
+        "en": "Solar panels on rooftops and street lights capture sunlight to produce electricity."
+      },
+      "check": [
+        {
+          "question": "What is one way the Sun’s energy is used in homes?",
+          "options": [
+            "Solar panels on roofs",
+            "Wind turbines",
+            "Geothermal heaters"
+          ],
+          "correctIndex": 0,
+          "explanation": "Solar panels on rooftops capture sunlight to produce electricity."
+        },
+        {
+          "question": "Which device uses the Sun’s heat directly for cooking?",
+          "options": [
+            "Solar cooker",
+            "Windmill",
+            "Electric stove"
+          ],
+          "correctIndex": 0,
+          "explanation": "A solar cooker uses the Sun’s heat directly for cooking."
+        },
+        {
+          "question": "Plants need sunlight to do what?",
+          "options": [
+            "Make food",
+            "Produce electricity",
+            "Heat the soil"
+          ],
+          "correctIndex": 0,
+          "explanation": "Plants use sunlight to make food."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0018",
+          "breadcrumb": "**Nature’s Treasures** > **11.3 Energy from the Sun**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0020",
+          "breadcrumb": "**Nature’s Treasures** > **11.3 Energy from the Sun**",
+          "page_start": 9,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-007",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 7,
+      "title": {
+        "en": "Forests: Our Green Homes"
+      },
+      "hook": {
+        "en": "Why do forests matter for animals and us?"
+      },
+      "key_idea": {
+        "en": "Forests are large areas with many plants. They give food and shelter to animals, birds, and insects. When trees are cut, the forest loses its diversity and the animals lose their homes. Protecting forests lets nature grow again."
+      },
+      "local_example": {
+        "en": "Ajji and her children collect fallen nellikai in the forest and leave fruits on trees for animals to eat."
+      },
+      "check": [
+        {
+          "question": "What is the main benefit of forests for animals?",
+          "options": [
+            "They give food and shelter",
+            "They provide shade for humans",
+            "They produce electricity"
+          ],
+          "correctIndex": 0,
+          "explanation": "Forests give food and shelter to many animals."
+        },
+        {
+          "question": "What happens when many trees are cut?",
+          "options": [
+            "Forest diversity decreases",
+            "More animals appear",
+            "The forest grows faster"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cutting trees reduces forest diversity."
+        },
+        {
+          "question": "Which tradition is mentioned in the passage?",
+          "options": [
+            "Plucking fruits from trees",
+            "Leaving fruits for animals",
+            "Planting trees in July"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ajji says not to pluck fruits; they are left for animals."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0021",
+          "breadcrumb": "**Nature’s Treasures** > **11.3 Energy from the Sun** > **Nature’s Treasures** > **11.4 Forests**",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0022",
+          "breadcrumb": "**Nature’s Treasures** > **11.4 Forests**",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-008",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 8,
+      "title": {
+        "en": "Soil Preparation and Natural Recycling"
+      },
+      "hook": {
+        "en": "Why do leaves and worms help new plants grow?"
+      },
+      "key_idea": {
+        "en": "Leaves that fall from trees break down and add nutrients to the soil. Roots hold soil together so it doesn’t wash away. Earthworms mix and loosen the soil, giving air and space for roots to grow. This natural recycling keeps the soil healthy for new plants."
+      },
+      "local_example": {
+        "en": "Bhoomi and Surya saw small pebbles, plant roots and earthworms in the garden soil while Ajji was preparing it for vegetables."
+      },
+      "check": [
+        {
+          "question": "What happens to leaves that fall from trees?",
+          "options": [
+            "They become new trees",
+            "They decay and enrich soil",
+            "They turn into rocks"
+          ],
+          "correctIndex": 1,
+          "explanation": "Leaves break down and add nutrients to the soil."
+        },
+        {
+          "question": "Why do roots help the soil?",
+          "options": [
+            "They make the soil dry",
+            "They hold soil together",
+            "They make soil hard"
+          ],
+          "correctIndex": 1,
+          "explanation": "Roots keep soil from being washed away."
+        },
+        {
+          "question": "What role do earthworms play in soil?",
+          "options": [
+            "They eat plants",
+            "They loosen soil and give air",
+            "They make soil sticky"
+          ],
+          "correctIndex": 1,
+          "explanation": "Earthworms turn and loosen soil, providing air and space for roots."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0024",
+          "breadcrumb": "**Nature’s Treasures** > **11.4 Forests** > **Nature’s Treasures** > **11.5 Soil, Rocks and Minerals**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0025",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals**",
+          "page_start": 12,
+          "page_end": 12
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-009",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 9,
+      "title": {
+        "en": "How Soil is Made"
+      },
+      "hook": {
+        "en": "Ever wondered why the ground under your feet is so special?"
+      },
+      "key_idea": {
+        "en": "Soil is formed when rocks break apart over thousands of years by the Sun, water and living things. The broken pieces mix with tiny organisms, plants and animals that decompose, giving soil its colour and nutrients."
+      },
+      "local_example": {
+        "en": "The soil samples in the book show different colours because they contain different materials."
+      },
+      "check": [
+        {
+          "question": "What helps break rocks into soil?",
+          "options": [
+            "Sun, water and living organisms",
+            "Only the Sun",
+            "Only water"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says soil is formed by the disintegration of rocks by the Sun, water and living organisms."
+        },
+        {
+          "question": "Why do soil samples look different?",
+          "options": [
+            "Different colours show different materials",
+            "All soil is the same colour",
+            "Colour depends on the time of day"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says soil samples may be of different colours because they contain different materials."
+        },
+        {
+          "question": "Which of these is NOT mentioned as part of soil?",
+          "options": [
+            "Sand",
+            "Insects",
+            "Cars"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists sand, insects and worms, but not cars."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0028",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples**",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0029",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples**",
+          "page_start": 14,
+          "page_end": 14
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0030",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples**",
+          "page_start": 14,
+          "page_end": 15
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-010",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 10,
+      "title": {
+        "en": "Fossil Fuels and Vehicles"
+      },
+      "hook": {
+        "en": "Why do cars run on petrol and diesel?"
+      },
+      "key_idea": {
+        "en": "Petrol, diesel and kerosene come from petroleum, which is a fossil fuel. Fossil fuels are made from old plants and animals buried deep in the earth and take millions of years to form. Vehicles use these fuels because they are energy‑dense and easy to transport."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which fuels are most common for vehicles?",
+          "options": [
+            "Petrol and diesel",
+            "Electric and hydrogen",
+            "Solar and wind"
+          ],
+          "correctIndex": 0,
+          "explanation": "Petrol and diesel are the two most widely used fuels for vehicles."
+        },
+        {
+          "question": "What are fossil fuels made from?",
+          "options": [
+            "New plants",
+            "Minerals",
+            "Remains of microorganisms and plants"
+          ],
+          "correctIndex": 2,
+          "explanation": "Fossil fuels are formed from the remains of microorganisms and plants that got buried deep inside the earth."
+        },
+        {
+          "question": "How long does it take for fossil fuels to form?",
+          "options": [
+            "A few years",
+            "A few decades",
+            "Millions of years"
+          ],
+          "correctIndex": 2,
+          "explanation": "It takes millions of years for these fuels to form."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0031",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples**",
+          "page_start": 15,
+          "page_end": 15
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0033",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples** > **Activity 11.5: Let us conduct a survey** > **Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples** > **Activity 11.5: Let us conduct a survey** > **Table 11.3: Types of vehicles and fuels used**",
+          "page_start": 16,
+          "page_end": 16
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-011",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 11,
+      "title": {
+        "en": "Fossil Fuels and Pollution"
+      },
+      "hook": {
+        "en": "Why should we care about the fuels we use every day?"
+      },
+      "key_idea": {
+        "en": "Fossil fuels like coal, petrol and natural gas are found in limited amounts. When they are burnt, they release smoke and carbon dioxide, which pollutes the air. Because of this, we may run out of them soon and the air will become very dirty."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which of the following fuels is NOT mentioned as a fossil fuel in the passage?",
+          "options": [
+            "Coal",
+            "Natural gas",
+            "Solar energy",
+            "Petrol"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists coal, natural gas and petrol as fossil fuels. Solar energy is not a fossil fuel."
+        },
+        {
+          "question": "What happens when fossil fuels are burnt?",
+          "options": [
+            "They produce clean water",
+            "They release smoke and carbon dioxide",
+            "They create electricity instantly"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says burning fossil fuels produces smoke and carbon dioxide, which pollutes the air."
+        },
+        {
+          "question": "Why should we look for other energy sources?",
+          "options": [
+            "Because fossil fuels are unlimited",
+            "Because burning them causes air pollution",
+            "Because they are very cheap"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says fossil fuels are limited and burning them causes pollution, so we need other sources."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0034",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples** > **Activity 11.5: Let us conduct a survey** > **Table 11.3: Types of vehicles and fuels used**",
+          "page_start": 16,
+          "page_end": 16
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0036",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples** > **Activity 11.5: Let us conduct a survey** > **Table 11.3: Types of vehicles and fuels used**",
+          "page_start": 17,
+          "page_end": 17
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-012",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 12,
+      "title": {
+        "en": "Renewable vs Non‑Renewable Resources"
+      },
+      "hook": {
+        "en": "Why do some resources last forever while others run out?"
+      },
+      "key_idea": {
+        "en": "Resources that can be replaced by nature in a short time are called renewable, like air, water and forests. Resources that take millions of years to form and are used up quickly are non‑renewable, such as coal, oil and minerals."
+      },
+      "local_example": {
+        "en": "Ajji told Bhoomi and Surya to collect only fallen nellikai so that other animals could eat them and new trees could grow later."
+      },
+      "check": [
+        {
+          "question": "Which of these is a renewable resource?",
+          "options": [
+            "Coal",
+            "Oil",
+            "Water"
+          ],
+          "correctIndex": 2,
+          "explanation": "Water is replenished by rain and rivers, so it is renewable."
+        },
+        {
+          "question": "Fossil fuels are examples of which type of resource?",
+          "options": [
+            "Renewable",
+            "Non‑renewable",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fossil fuels take millions of years to form and are exhausted once used."
+        },
+        {
+          "question": "Why should we use natural resources wisely?",
+          "options": [
+            "They are unlimited",
+            "They are expensive",
+            "They can be depleted or damaged"
+          ],
+          "correctIndex": 2,
+          "explanation": "Using them carefully helps keep them for future generations."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0037",
+          "breadcrumb": "**Nature’s Treasures** > **11.5 Soil, Rocks and Minerals** > **Table 11.2: Soil samples** > **Activity 11.5: Let us conduct a survey** > **Table 11.3: Types of vehicles and fuels used** > **Nature’s Treasures** > **11.7 Natural Resources: Renewable and Non-renewable**",
+          "page_start": 17,
+          "page_end": 17
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0038",
+          "breadcrumb": "**Nature’s Treasures** > **11.7 Natural Resources: Renewable and Non-renewable**",
+          "page_start": 17,
+          "page_end": 18
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0039",
+          "breadcrumb": "**Nature’s Treasures** > **11.7 Natural Resources: Renewable and Non-renewable** > **Nature’s Treasures** > **11.8 Resources We use**",
+          "page_start": 18,
+          "page_end": 18
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-013",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 13,
+      "title": {
+        "en": "Reducing Air Pollution"
+      },
+      "hook": {
+        "en": "Why do electric cars help the city air?"
+      },
+      "key_idea": {
+        "en": "Electric vehicles do not release smoke, so they reduce air pollution caused by fossil fuels in cars. Using cleaner cars helps keep the air cleaner and healthier for everyone."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What is one way electric vehicles help reduce air pollution?",
+          "options": [
+            "They use more fuel",
+            "They release no smoke",
+            "They increase traffic"
+          ],
+          "correctIndex": 1,
+          "explanation": "Electric vehicles do not release smoke, unlike cars that use fossil fuels."
+        },
+        {
+          "question": "Why does the air smell bad in the city?",
+          "options": [
+            "Because of trees",
+            "Because of smoke from vehicles",
+            "Because of clean air"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says the air smells bad due to smoke from vehicles."
+        },
+        {
+          "question": "What is a benefit of using electric vehicles?",
+          "options": [
+            "They use fossil fuels",
+            "They produce smoke",
+            "They produce less pollution"
+          ],
+          "correctIndex": 2,
+          "explanation": "Electric vehicles produce less pollution as mentioned in the passage."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0040",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use**",
+          "page_start": 18,
+          "page_end": 19
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-014",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 14,
+      "title": {
+        "en": "Renewable vs Non‑Renewable Resources"
+      },
+      "hook": {
+        "en": "Why do some resources keep coming back while others run out?"
+      },
+      "key_idea": {
+        "en": "Natural resources are split into two groups. Renewable resources are those that nature can replace in a reasonable time, like forests, water, and sunlight. Non‑renewable resources are limited and do not replenish quickly, such as coal, oil, and natural gas."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which of the following is a renewable resource?",
+          "options": [
+            "Coal",
+            "Sunlight",
+            "Petroleum"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sunlight is produced by the Sun and is always available, so it is renewable."
+        },
+        {
+          "question": "Non‑renewable resources are:",
+          "options": [
+            "Replenished quickly",
+            "Limited in quantity",
+            "Made by humans"
+          ],
+          "correctIndex": 1,
+          "explanation": "Non‑renewable resources are limited and do not get replenished within a reasonable period."
+        },
+        {
+          "question": "Why should we use natural resources wisely?",
+          "options": [
+            "They are unlimited",
+            "They are all renewable",
+            "They are essential for survival"
+          ],
+          "correctIndex": 2,
+          "explanation": "All living beings depend on natural resources for survival, so we must use them judiciously."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0043",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Activity 11.6: Let us make a list of natural resources used** > **Table 11.4: Natural resources used**",
+          "page_start": 19,
+          "page_end": 20
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0045",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Activity 11.6: Let us make a list of natural resources used** > **Table 11.4: Natural resources used** > **Nature’s Treasures** > **11.8 Resources We use** > **Let us enhance our learning**",
+          "page_start": 20,
+          "page_end": 21
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-015",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 15,
+      "title": {
+        "en": "Renewable vs Non‑Renewable Resources"
+      },
+      "hook": {
+        "en": "Do you know which resources can refill themselves?"
+      },
+      "key_idea": {
+        "en": "Resources that can be replenished in a short time are called renewable (e.g., water, forests). Resources that take millions of years to form and are used faster than they renew are non‑renewable (e.g., coal, natural gas, petroleum)."
+      },
+      "local_example": {
+        "en": "The passage says water is a renewable resource and coal is non‑renewable."
+      },
+      "check": [
+        {
+          "question": "Which of these is a renewable resource?",
+          "options": [
+            "Coal",
+            "Natural gas",
+            "Water"
+          ],
+          "correctIndex": 2,
+          "explanation": "Water can be replenished by rain and rivers, so it is renewable."
+        },
+        {
+          "question": "Petroleum is considered non‑renewable because",
+          "options": [
+            "It is found in water",
+            "It is used faster than it is formed",
+            "It can be made by plants",
+            "It is a gas"
+          ],
+          "correctIndex": 1,
+          "explanation": "Petroleum takes millions of years to form, so it is non‑renewable."
+        },
+        {
+          "question": "Why is it difficult to regrow forests?",
+          "options": [
+            "They grow very fast",
+            "They need special soil",
+            "They take many years to mature",
+            "They are not needed"
+          ],
+          "correctIndex": 2,
+          "explanation": "Forests take many years to mature, making regrowth slow."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0046",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Let us enhance our learning**",
+          "page_start": 21,
+          "page_end": 21
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0047",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Let us enhance our learning**",
+          "page_start": 21,
+          "page_end": 22
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-016",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 16,
+      "title": {
+        "en": "Renewable Energy in Daily Life"
+      },
+      "hook": {
+        "en": "Ever wondered what happens if the sun takes a break?"
+      },
+      "key_idea": {
+        "en": "Renewable energy comes from natural sources that keep replenishing, like the sun and wind. Using solar panels, windmills, and gas stoves helps us use clean power. If the sun is gone for a week, solar panels stop working, but windmills and gas stoves can still help."
+      },
+      "local_example": {
+        "en": "If there were no sunlight for a week, the family’s solar panels would not generate electricity, but the windmill could still pump water and the gas stove could cook food."
+      },
+      "check": [
+        {
+          "question": "Which energy source would still work if the sun is absent for a week?",
+          "options": [
+            "Solar",
+            "Wind",
+            "Both",
+            "None"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wind energy does not depend on sunlight."
+        },
+        {
+          "question": "What is a benefit of using renewable energy?",
+          "options": [
+            "Reduces pollution",
+            "Uses nonrenewable resources",
+            "Increases fossil fuel use",
+            "None"
+          ],
+          "correctIndex": 0,
+          "explanation": "Renewable energy reduces pollution."
+        },
+        {
+          "question": "Which of the following is NOT a renewable resource?",
+          "options": [
+            "Solar",
+            "Wind",
+            "Coal",
+            "Water"
+          ],
+          "correctIndex": 2,
+          "explanation": "Coal is a nonrenewable resource."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0049",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Let us enhance our learning**",
+          "page_start": 22,
+          "page_end": 22
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0050",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Let us enhance our learning**",
+          "page_start": 22,
+          "page_end": 23
+        },
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0051",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Let us enhance our learning** > **Nature’s Treasures** > **11.8 Resources We use** > **Learning further**",
+          "page_start": 23,
+          "page_end": 23
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_nature_s_treasures-017",
+      "chapter_id": "class_6_nature_s_treasures",
+      "band": "explorer",
+      "order": 17,
+      "title": {
+        "en": "Investigating Air Pollution"
+      },
+      "hook": {
+        "en": "Want to find out how air pollution hurts us?"
+      },
+      "key_idea": {
+        "en": "Students can learn about air pollution by talking to elders or community members, noting main local sources, and then suggesting practical steps to reduce it."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What is the first step in learning about air pollution?",
+          "options": [
+            "Talking to elders",
+            "Buying a mask",
+            "Reading a book",
+            "Planting trees"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says to investigate by interacting with elders or community members."
+        },
+        {
+          "question": "Which activity helps reduce air pollution?",
+          "options": [
+            "Using more cars",
+            "Burning wood",
+            "Suggesting practical steps",
+            "Ignoring the problem"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage asks to suggest practical steps to reduce pollution."
+        },
+        {
+          "question": "Why talk to community members?",
+          "options": [
+            "To get their opinions",
+            "To find pollution sources",
+            "To get a job",
+            "To learn cooking"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says to identify main sources of air pollution in the local area."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_nature_s_treasures_chunk_0052",
+          "breadcrumb": "**Nature’s Treasures** > **11.8 Resources We use** > **Learning further**",
+          "page_start": 24,
+          "page_end": 24
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

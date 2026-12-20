@@ -1,0 +1,564 @@
+{
+  "chapter_id": "class_8_agriculture",
+  "chapter": "Agriculture",
+  "class_level": 8,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:45:21.670351+00:00",
+  "status": "completed",
+  "total_source_chunks": 26,
+  "total_batches": 8,
+  "completed_batches": 8,
+  "cards": [
+    {
+      "card_id": "class_8_agriculture-001",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Primary, Secondary, Tertiary Activities"
+      },
+      "hook": {
+        "en": "Ever wondered how wheat turns into bread?"
+      },
+      "key_idea": {
+        "en": "Agriculture is a primary activity that produces raw crops. Secondary activities process these crops into products like bread. Tertiary activities support them with services such as transport, trade, and banking."
+      },
+      "local_example": {
+        "en": "The farmer added manure to grow wheat, which later becomes bread in factories."
+      },
+      "check": [
+        {
+          "question": "Which activity involves growing wheat?",
+          "options": [
+            "Primary",
+            "Secondary",
+            "Tertiary"
+          ],
+          "correctIndex": 0,
+          "explanation": "Growing wheat is a primary activity."
+        },
+        {
+          "question": "What does a secondary activity do?",
+          "options": [
+            "Process raw materials",
+            "Provide services",
+            "Extract resources"
+          ],
+          "correctIndex": 0,
+          "explanation": "Secondary activities process raw materials into finished goods."
+        },
+        {
+          "question": "Which activity supports others with services?",
+          "options": [
+            "Primary",
+            "Secondary",
+            "Tertiary"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tertiary activities provide support services."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0001",
+          "breadcrumb": "**Agriculture**",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0002",
+          "breadcrumb": "**Agriculture**",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_agriculture-002",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Types of Subsistence Farming"
+      },
+      "hook": {
+        "en": "Ever wondered how families grow their own food in different parts of the world?"
+      },
+      "key_idea": {
+        "en": "Subsistence farming is done to feed the farmer’s family. It has two kinds: intensive subsistence, where a small plot is worked hard and many crops are grown each year, and primitive subsistence, which includes shifting cultivation and nomadic herding."
+      },
+      "local_example": {
+        "en": "Shifting cultivation is practiced in Northeast India where trees are cut, burned, and the ash is mixed with soil to grow crops like maize and yam before the land is abandoned."
+      },
+      "check": [
+        {
+          "question": "Which crop is mainly grown in intensive subsistence agriculture?",
+          "options": [
+            "Rice",
+            "Wheat",
+            "Maize"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rice is the main crop in intensive subsistence agriculture."
+        },
+        {
+          "question": "What happens to the land after it loses fertility in shifting cultivation?",
+          "options": [
+            "It is replanted immediately",
+            "It is abandoned and moved to a new plot",
+            "It is used for grazing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The land is abandoned and the cultivator moves to a new plot."
+        },
+        {
+          "question": "Where is nomadic herding commonly practiced?",
+          "options": [
+            "Amazon basin",
+            "Sahara",
+            "Rajasthan"
+          ],
+          "correctIndex": 2,
+          "explanation": "Nomadic herding is practiced in Rajasthan and Jammu & Kashmir."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0005",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > **Agriculture** > typeS oF Farming > Subsistence Farming",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0007",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > Subsistence Farming",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_agriculture-003",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "Types of Commercial Farming"
+      },
+      "hook": {
+        "en": "Ever wondered how big farms grow crops for sale?"
+      },
+      "key_idea": {
+        "en": "Commercial farming grows crops and raises animals for market sale. It uses large land, much capital, and machines. Types include commercial grain farming, mixed farming, and plantation agriculture, each with its own focus and methods."
+      },
+      "local_example": {
+        "en": "A sugarcane plantation shown in Fig 3.5 is an example of plantation agriculture."
+      },
+      "check": [
+        {
+          "question": "Which type of farming uses machines and large land for selling crops?",
+          "options": [
+            "Subsistence farming",
+            "Commercial farming",
+            "Nomadic herding"
+          ],
+          "correctIndex": 1,
+          "explanation": "Commercial farming uses machines and large land to grow crops for sale."
+        },
+        {
+          "question": "What is mixed farming?",
+          "options": [
+            "Growing only grains",
+            "Raising only livestock",
+            "Growing food, fodder crops and rearing livestock"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mixed farming combines crop growing and livestock rearing."
+        },
+        {
+          "question": "Which crop is mentioned as a plantation example?",
+          "options": [
+            "Wheat",
+            "Rice",
+            "Sugarcane"
+          ],
+          "correctIndex": 2,
+          "explanation": "Fig 3.5 shows a sugarcane plantation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0008",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > Subsistence Farming > **Agriculture** > typeS oF Farming > Subsistence Farming > Commercial Farming",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0009",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > Subsistence Farming > Commercial Farming",
+          "page_start": 4,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0010",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > Subsistence Farming > Commercial Farming > **Agriculture** > typeS oF Farming > Subsistence Farming > Major Crops",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_agriculture-004",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Growing Conditions of Major Crops"
+      },
+      "hook": {
+        "en": "Why do some crops grow only in certain places?"
+      },
+      "key_idea": {
+        "en": "Major crops like rice, wheat, millets, maize, cotton and jute need specific weather and soil. Rice likes hot, humid, alluvial clayey soil; wheat needs moderate weather and loamy soil; millets grow on sandy soils with low rain; maize needs sunshine and fertile soil; cotton needs long warm days and black soil; jute needs hot, rainy alluvial soil."
+      },
+      "local_example": {
+        "en": "In West Bengal and Bangladesh two to three crops are grown in a year."
+      },
+      "check": [
+        {
+          "question": "Which crop needs high temperature, high humidity and alluvial clayey soil?",
+          "options": [
+            "Rice",
+            "Wheat",
+            "Cotton"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rice grows best in hot, humid conditions and alluvial clayey soil."
+        },
+        {
+          "question": "Which crop thrives in well‑drained loamy soil and is grown in winter in India?",
+          "options": [
+            "Wheat",
+            "Maize",
+            "Jute"
+          ],
+          "correctIndex": 0,
+          "explanation": "Wheat needs loamy soil and is grown in winter in India."
+        },
+        {
+          "question": "Which crop is known as the ‘Golden Fibre’ and grows in hot, rainy alluvial soil?",
+          "options": [
+            "Jute",
+            "Cotton",
+            "Rice"
+          ],
+          "correctIndex": 0,
+          "explanation": "Jute is called the ‘Golden Fibre’ and grows in hot, rainy alluvial soil."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0011",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > Subsistence Farming > Major Crops",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0012",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > Subsistence Farming > Major Crops",
+          "page_start": 5,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0013",
+          "breadcrumb": "**Agriculture** > typeS oF Farming > Subsistence Farming > Major Crops",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_agriculture-005",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 5,
+      "title": {
+        "en": "What is Agricultural Development?"
+      },
+      "hook": {
+        "en": "Ever wondered how farms grow more food?"
+      },
+      "key_idea": {
+        "en": "Agricultural development means improving farm production to meet people’s food needs. It can be done by increasing the area planted, growing more crops, using better irrigation, fertilizers, high‑yield seeds, and machines. The goal is food security for everyone."
+      },
+      "local_example": {
+        "en": "India uses intensive farming on small plots to grow food for its large population."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT a way to achieve agricultural development?",
+          "options": [
+            "Increasing cropped area",
+            "Using high‑yield seeds",
+            "Reducing irrigation facilities",
+            "Mechanisation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Reducing irrigation would lower production, not improve it."
+        },
+        {
+          "question": "What is the ultimate aim of agricultural development?",
+          "options": [
+            "Increasing profit",
+            "Expanding farm size",
+            "Increasing food security",
+            "Reducing labor"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage states the aim is to increase food security."
+        },
+        {
+          "question": "Intensive agriculture is common in developing countries because:",
+          "options": [
+            "They have large farms",
+            "They grow only cash crops",
+            "They use small holdings for subsistence",
+            "They avoid mechanisation"
+          ],
+          "correctIndex": 2,
+          "explanation": "Developing countries use small holdings for subsistence, as mentioned."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0016",
+          "breadcrumb": "**Agriculture** > agricultural Development",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0017",
+          "breadcrumb": "**Agriculture** > agricultural Development",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_agriculture-006",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 6,
+      "title": {
+        "en": "Cooperative Society Helps Farmers"
+      },
+      "hook": {
+        "en": "How does a farmer get help from his neighbors?"
+      },
+      "key_idea": {
+        "en": "A cooperative society is a group of farmers who share information, buy seeds together, and give advice on animal care. They also help each other with credit and selling produce. This support makes farming easier and more profitable."
+      },
+      "local_example": {
+        "en": "Munna Lal is a member of the co‑operative society which advises him on fodder, safety for livestock and artificial insemination."
+      },
+      "check": [
+        {
+          "question": "What is one benefit of a cooperative society for farmers?",
+          "options": [
+            "They own all the land",
+            "They share information and help each other",
+            "They replace tractors with bullocks"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says the society advises on fodder, safety and insemination, showing shared help."
+        },
+        {
+          "question": "How does the cooperative society help Munna Lal with his animals?",
+          "options": [
+            "By selling them animals",
+            "By giving advice on fodder and safety",
+            "By building a barn"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states the society advises on fodder and safety measures."
+        },
+        {
+          "question": "What does the cooperative society do for farmers’ credit?",
+          "options": [
+            "It gives free money",
+            "It provides credit from a bank",
+            "It sells seeds at a discount"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage mentions farmers take credit from a bank or the agricultural co‑operative society."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0018",
+          "breadcrumb": "**Agriculture** > agricultural Development > A Farm in India",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_8_agriculture_chunk_0019",
+          "breadcrumb": "**Agriculture** > agricultural Development > A Farm in India",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_agriculture-007",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 7,
+      "title": {
+        "en": "Mechanised Farming in the USA"
+      },
+      "hook": {
+        "en": "Why do US farms use tractors and machines?"
+      },
+      "key_idea": {
+        "en": "US farmers use tractors, seed drills, levellers, combined harvesters and threshers to plant, level and harvest crops efficiently. They store grains automatically or send them to market agencies, acting more like businessmen than peasant farmers."
+      },
+      "local_example": {
+        "en": "The passage shows a US farmer using a tractor and a combined harvester to harvest crops."
+      },
+      "check": [
+        {
+          "question": "Which machine is NOT mentioned in the passage?",
+          "options": [
+            "Tractor",
+            "Seed drill",
+            "Water pump",
+            "Combined harvester"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists tractor, seed drill, leveller, combined harvester and thresher, but not a water pump."
+        },
+        {
+          "question": "What role does a US farmer play according to the passage?",
+          "options": [
+            "Peasant farmer",
+            "Businessman",
+            "Teacher",
+            "Artist"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says the farmer works like a businessman."
+        },
+        {
+          "question": "Which activity is performed by a leveller?",
+          "options": [
+            "Planting seeds",
+            "Leveling the field",
+            "Harvesting crops",
+            "Storing grains"
+          ],
+          "correctIndex": 1,
+          "explanation": "A leveller is used to level the field."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0021",
+          "breadcrumb": "**Agriculture** > agricultural Development > A Farm in India > A Farm in the USA > **Agriculture** > agricultural Development > **Exercises**",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_agriculture-008",
+      "chapter_id": "class_8_agriculture",
+      "band": "explorer",
+      "order": 8,
+      "title": {
+        "en": "Boosting Crop Yield"
+      },
+      "hook": {
+        "en": "How do farmers grow more food in the same land?"
+      },
+      "key_idea": {
+        "en": "Farmers use high‑yield variety (HYV) seeds, chemical fertilizers and pesticides to increase crop production. HYV seeds grow bigger and faster, while fertilizers give plants needed nutrients and pesticides protect them from pests."
+      },
+      "local_example": {
+        "en": "Using HYV seeds and fertilizers helps farmers grow more wheat on the same plot."
+      },
+      "check": [
+        {
+          "question": "What helps farmers grow more food on the same land?",
+          "options": [
+            "Using HYV seeds, fertilizers and pesticides",
+            "Planting only one crop",
+            "Reducing water use"
+          ],
+          "correctIndex": 0,
+          "explanation": "HYV seeds, fertilizers and pesticides increase yield."
+        },
+        {
+          "question": "What is the role of pesticides in farming?",
+          "options": [
+            "They help plants grow faster",
+            "They protect crops from pests",
+            "They replace fertilizers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pesticides keep pests away from crops."
+        },
+        {
+          "question": "Which of these is NOT a method mentioned to increase production?",
+          "options": [
+            "Using HYV seeds",
+            "Planting trees",
+            "Using chemical fertilizers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Planting trees is not listed for increasing crop production."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_agriculture_chunk_0026",
+          "breadcrumb": "**Agriculture** > agricultural Development > **Exercises**",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

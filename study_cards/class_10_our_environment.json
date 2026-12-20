@@ -1,0 +1,697 @@
+{
+  "chapter_id": "class_10_our_environment",
+  "chapter": "Our Environment",
+  "class_level": 10,
+  "band": "achiever",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-15T23:45:15.650470+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 35,
+  "total_batches": 12,
+  "completed_batches": 10,
+  "cards": [
+    {
+      "card_id": "class_10_our_environment-001",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 1,
+      "title": {
+        "en": "Ecosystem Components"
+      },
+      "hook": {
+        "en": "Ever wondered what makes a garden thrive?"
+      },
+      "key_idea": {
+        "en": "An ecosystem is a community of living organisms (biotic) and non‑living factors (abiotic) that interact and maintain balance. In a garden, plants, animals, soil, water, and sunlight together form such an ecosystem."
+      },
+      "local_example": {
+        "en": "A garden with grasses, trees, roses, frogs, insects, and birds is an example of an ecosystem."
+      },
+      "check": [
+        {
+          "question": "Which of the following is an abiotic component of an ecosystem?",
+          "options": [
+            "Frogs",
+            "Soil",
+            "Roses",
+            "Insects"
+          ],
+          "correctIndex": 1,
+          "explanation": "Soil is a non‑living physical factor, hence abiotic."
+        },
+        {
+          "question": "What term describes organisms that produce food using sunlight?",
+          "options": [
+            "Consumers",
+            "Decomposers",
+            "Producers"
+          ],
+          "correctIndex": 2,
+          "explanation": "Producers make organic compounds via photosynthesis."
+        },
+        {
+          "question": "Which type of ecosystem is a garden?",
+          "options": [
+            "Natural",
+            "Artificial",
+            "Both",
+            "None"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gardens are human‑made (artificial) ecosystems."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0001",
+          "breadcrumb": "CHAPTER13 Our Environment",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0002",
+          "breadcrumb": "CHAPTER13 Our Environment > CHAPTER13 Our Environment > **Activity 13.1**",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0004",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1**",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-002",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 2,
+      "title": {
+        "en": "Trophic Levels in Food Chains"
+      },
+      "hook": {
+        "en": "Ever wondered who feeds whom in nature?"
+      },
+      "key_idea": {
+        "en": "A food chain is a series of organisms feeding on each other. Each step is a trophic level: producers (autotrophs) at level 1, primary consumers (herbivores) at level 2, secondary consumers (small carnivores) at level 3, and tertiary consumers (large carnivores) at level 4. Energy flows from producers to higher levels, losing some energy at each transfer."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which trophic level contains herbivores?",
+          "options": [
+            "First",
+            "Second",
+            "Third"
+          ],
+          "correctIndex": 1,
+          "explanation": "Herbivores are primary consumers, the second trophic level."
+        },
+        {
+          "question": "What happens to energy as it moves up the food chain?",
+          "options": [
+            "It increases",
+            "It remains the same",
+            "It decreases"
+          ],
+          "correctIndex": 2,
+          "explanation": "Energy is lost as it is converted, so it decreases."
+        },
+        {
+          "question": "Which organisms are at the first trophic level?",
+          "options": [
+            "Carnivores",
+            "Herbivores",
+            "Producers"
+          ],
+          "correctIndex": 2,
+          "explanation": "Producers (autotrophs) are at the first level."
+        }
+      ],
+      "do_next": {
+        "game_id": "trophic-domino"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0007",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0008",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-003",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 3,
+      "title": {
+        "en": "Energy Transfer in Food Chains"
+      },
+      "hook": {
+        "en": "Why does a rabbit have so little energy compared to a plant?"
+      },
+      "key_idea": {
+        "en": "In a terrestrial ecosystem, green plants capture about 1% of sunlight energy. When primary consumers eat plants, only about 10% of that food becomes their body and is available to the next level. Thus each trophic level retains only ~10% of the energy from the previous one."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What percentage of sunlight energy is captured by green plants?",
+          "options": [
+            "1%",
+            "10%",
+            "90%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Plants capture about 1% of sunlight energy."
+        },
+        {
+          "question": "What is the average energy transfer efficiency between trophic levels?",
+          "options": [
+            "1%",
+            "10%",
+            "50%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Only about 10% of the food eaten is converted into body mass for the next level."
+        },
+        {
+          "question": "Why do food chains usually have only 3-4 trophic levels?",
+          "options": [
+            "Energy is abundant at higher levels",
+            "Energy loss is minimal",
+            "Energy loss is great at each step"
+          ],
+          "correctIndex": 2,
+          "explanation": "Great energy loss at each step leaves little usable energy after four levels."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0009",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0010",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0011",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-004",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 4,
+      "title": {
+        "en": "Energy Flow in Food Chains"
+      },
+      "hook": {
+        "en": "Why does energy dwindle as it climbs the food chain?"
+      },
+      "key_idea": {
+        "en": "Energy captured by autotrophs moves only forward to herbivores and higher trophic levels; it never returns to the sun or earlier levels. At each step, a large part is lost as heat or waste, so less energy is available to the next level."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which statement best describes energy flow in a food chain?",
+          "options": [
+            "It is bidirectional, moving back and forth between levels",
+            "It is unidirectional, moving only from lower to higher levels",
+            "It is random, with no clear direction",
+            "It is cyclical, returning to the autotrophs"
+          ],
+          "correctIndex": 1,
+          "explanation": "Energy moves only from lower to higher trophic levels and does not revert to earlier levels."
+        },
+        {
+          "question": "What happens to energy as it passes through trophic levels?",
+          "options": [
+            "It increases at each level",
+            "It remains constant",
+            "It diminishes due to losses",
+            "It is stored completely in organisms"
+          ],
+          "correctIndex": 2,
+          "explanation": "Energy diminishes progressively because of losses at each level."
+        },
+        {
+          "question": "Which of the following is NOT a reason for energy loss in a food chain?",
+          "options": [
+            "Heat loss",
+            "Metabolic waste",
+            "Energy conversion to biomass",
+            "Energy returning to the sun"
+          ],
+          "correctIndex": 3,
+          "explanation": "Energy does not return to the sun; it is lost as heat or waste."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0012",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0014",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.3**",
+          "page_start": 4,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-005",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 5,
+      "title": {
+        "en": "Trophic Levels in Food Chains"
+      },
+      "hook": {
+        "en": "Ever wondered how energy moves from plants to humans?"
+      },
+      "key_idea": {
+        "en": "Trophic levels are successive stages in a food chain. Level 1 is the producer (e.g., plants). Level 2 is the primary consumer (herbivore). Level 3 is the secondary consumer (carnivore). Decomposers at the bottom recycle nutrients back to the soil."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which trophic level is a herbivore?",
+          "options": [
+            "Producer",
+            "Primary consumer",
+            "Secondary consumer"
+          ],
+          "correctIndex": 1,
+          "explanation": "Herbivores eat plants, so they are primary consumers."
+        },
+        {
+          "question": "What role do decomposers play?",
+          "options": [
+            "They produce food",
+            "They transfer energy",
+            "They recycle nutrients"
+          ],
+          "correctIndex": 2,
+          "explanation": "Decomposers break down dead matter, returning nutrients to the ecosystem."
+        },
+        {
+          "question": "In a simple food chain, what comes after the secondary consumer?",
+          "options": [
+            "Tertiary consumer",
+            "Decomposer",
+            "Producer"
+          ],
+          "correctIndex": 0,
+          "explanation": "After secondary consumers, tertiary consumers (top predators) may appear."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0015",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.3**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0016",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.3** > CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > 13.2.1 Ozone Layer and How it is Getting Depleted",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-006",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 6,
+      "title": {
+        "en": "Ozone Layer Depletion"
+      },
+      "hook": {
+        "en": "Why does the sky’s protective shield shrink?"
+      },
+      "key_idea": {
+        "en": "Ozone (O3) forms when UV radiation splits O2 into O atoms, which then combine with O2. In the 1980s, synthetic chemicals like chlorofluorocarbons (CFCs) started breaking down ozone, causing a sharp decline in its atmospheric amount."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What process creates ozone in the upper atmosphere?",
+          "options": [
+            "O2 + UV → O + O2",
+            "O2 + UV → O + O",
+            "O2 + UV → O3",
+            "O2 + UV → O2"
+          ],
+          "correctIndex": 1,
+          "explanation": "UV splits O2 into O atoms, which then combine with O2 to form O3."
+        },
+        {
+          "question": "Which synthetic chemical was linked to ozone depletion?",
+          "options": [
+            "CFCs",
+            "CO2",
+            "SO2",
+            "NOx"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chlorofluorocarbons (CFCs) used in refrigerants and fire extinguishers caused ozone loss."
+        },
+        {
+          "question": "What action did UNEP take in 1987?",
+          "options": [
+            "Banned all chemicals",
+            "Frozen CFC production at 1986 levels",
+            "Reduced CO2 emissions",
+            "Introduced new refrigerants"
+          ],
+          "correctIndex": 1,
+          "explanation": "UNEP froze CFC production at 1986 levels, making CFC‑free refrigerators mandatory."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0018",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > 13.2.1 Ozone Layer and How it is Getting Depleted",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0019",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > 13.2.1 Ozone Layer and How it is Getting Depleted > CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.4**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-007",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 7,
+      "title": {
+        "en": "Biodegradable vs Non‑Biodegradable"
+      },
+      "hook": {
+        "en": "Why does plastic linger while food decomposes?"
+      },
+      "key_idea": {
+        "en": "Substances that are broken down by biological processes are called biodegradable. Those that are not broken down biologically are non‑biodegradable; they may persist or harm the ecosystem."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which of the following is an example of a biodegradable substance?",
+          "options": [
+            "Plastic bottle",
+            "Wooden stick",
+            "Steel rod"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wood is broken down by microorganisms, making it biodegradable."
+        },
+        {
+          "question": "Non‑biodegradable substances are likely to:",
+          "options": [
+            "Disintegrate quickly",
+            "Persist for long periods",
+            "Convert into food"
+          ],
+          "correctIndex": 1,
+          "explanation": "They do not break down biologically and can remain in the environment for a long time."
+        },
+        {
+          "question": "Enzymes in our body can digest which type of material?",
+          "options": [
+            "Coal",
+            "Plastic",
+            "Both"
+          ],
+          "correctIndex": 0,
+          "explanation": "Enzymes are specific and cannot break down coal, a non‑biodegradable material."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0021",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.5**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_10_our_environment_chunk_0024",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.5** > CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.6**",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-008",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 8,
+      "title": {
+        "en": "Biodegradable vs Non‑Biodegradable"
+      },
+      "hook": {
+        "en": "Why do some plastics break down while others linger forever?"
+      },
+      "key_idea": {
+        "en": "Biodegradable substances can be decomposed by microorganisms into harmless products, whereas non‑biodegradable substances resist such natural processes and persist in the environment, causing pollution."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which of the following best describes a biodegradable substance?",
+          "options": [
+            "It can be broken down by microorganisms",
+            "It remains unchanged for centuries",
+            "It is made of metal"
+          ],
+          "correctIndex": 0,
+          "explanation": "Biodegradable substances are decomposed by microorganisms."
+        },
+        {
+          "question": "What is a likely effect of non‑biodegradable waste?",
+          "options": [
+            "It enriches soil",
+            "It accumulates in landfills",
+            "It dissolves in water"
+          ],
+          "correctIndex": 1,
+          "explanation": "Non‑biodegradable waste accumulates in landfills."
+        },
+        {
+          "question": "Which statement is true about biodegradable plastics?",
+          "options": [
+            "They always harm the environment",
+            "They can be broken down by natural processes",
+            "They are made of glass"
+          ],
+          "correctIndex": 1,
+          "explanation": "Biodegradable plastics can be broken down by natural processes."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0025",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > **Activity 13.2** > 13.1.1 Food Chains and Webs > **Activity 13.6** > CHAPTER13 Our Environment > **Activity 13.1** > Q U E S T I O N S",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-009",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 9,
+      "title": {
+        "en": "Disposable Cups: Paper vs Plastic"
+      },
+      "hook": {
+        "en": "Why are paper cups considered better than plastic ones?"
+      },
+      "key_idea": {
+        "en": "Paper cups are biodegradable and can be composted, unlike plastic cups which persist in the environment for centuries. Paper cups also reduce the need for plastic production, lowering fossil fuel use and pollution."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which material is more biodegradable, paper or plastic cups?",
+          "options": [
+            "Paper",
+            "Plastic",
+            "Both equally",
+            "Neither"
+          ],
+          "correctIndex": 0,
+          "explanation": "Paper cups can be composted and break down faster than plastic cups."
+        },
+        {
+          "question": "What is a major environmental benefit of using paper cups over plastic cups?",
+          "options": [
+            "Lower cost",
+            "Less waste",
+            "Reduced fossil fuel use",
+            "All of the above"
+          ],
+          "correctIndex": 2,
+          "explanation": "Paper cups reduce the need for plastic production, thus lowering fossil fuel consumption."
+        },
+        {
+          "question": "Which of the following is a drawback of using paper cups?",
+          "options": [
+            "They are not recyclable",
+            "They require more water to produce",
+            "They are heavier",
+            "None of the above"
+          ],
+          "correctIndex": 1,
+          "explanation": "Paper cups need more water for production compared to plastic cups."
+        }
+      ],
+      "do_next": null,
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0029",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > Q U E S T I O N S > **Activity 13.7** > **Activity 13.8** > Disposable cups in trains",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_10_our_environment-010",
+      "chapter_id": "class_10_our_environment",
+      "band": "achiever",
+      "order": 10,
+      "title": {
+        "en": "Energy Loss in Food Chains"
+      },
+      "hook": {
+        "en": "Why do food chains stop after a few steps?"
+      },
+      "key_idea": {
+        "en": "In a food chain, each trophic level loses energy as heat when organisms convert food into body mass. This energy loss limits the number of trophic levels that can exist in an ecosystem."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which statement best explains why a food chain cannot have many levels?",
+          "options": [
+            "Energy is conserved at each level.",
+            "Energy is lost as heat at each level.",
+            "Energy increases at each level."
+          ],
+          "correctIndex": 1,
+          "explanation": "Energy loss as heat limits the number of trophic levels."
+        },
+        {
+          "question": "What happens to energy as it moves from producers to consumers?",
+          "options": [
+            "It is fully transferred.",
+            "It is partially lost as heat.",
+            "It is stored unchanged."
+          ],
+          "correctIndex": 1,
+          "explanation": "Energy is partially lost as heat at each transfer."
+        },
+        {
+          "question": "Which factor restricts the length of a food chain?",
+          "options": [
+            "Number of species.",
+            "Energy loss between levels.",
+            "Availability of water."
+          ],
+          "correctIndex": 1,
+          "explanation": "Energy loss between levels limits the chain length."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_10_our_environment_chunk_0031",
+          "breadcrumb": "CHAPTER13 Our Environment > **Activity 13.1** > Q U E S T I O N S > What you have learnt",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

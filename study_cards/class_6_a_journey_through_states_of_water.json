@@ -1,0 +1,1369 @@
+{
+  "chapter_id": "class_6_a_journey_through_states_of_water",
+  "chapter": "A Journey through states of water",
+  "class_level": 6,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-16T00:21:38.345768+00:00",
+  "status": "completed",
+  "total_source_chunks": 58,
+  "total_batches": 19,
+  "completed_batches": 19,
+  "cards": [
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-001",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Water Exists in Different States"
+      },
+      "hook": {
+        "en": "Ever wondered why ice melts into water?"
+      },
+      "key_idea": {
+        "en": "Water can be in solid, liquid, or gas form. Ice is solid water, water is liquid, and steam is gas. These are called states of the same substance. They behave differently: ice does not flow, water does, and steam rises."
+      },
+      "local_example": {
+        "en": "Ice cube in a cup melts into water, showing ice and water are the same substance in different states."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT a state of water?",
+          "options": [
+            "Ice",
+            "Water",
+            "Steam",
+            "Rock"
+          ],
+          "correctIndex": 3,
+          "explanation": "Rock is not a state of water."
+        },
+        {
+          "question": "What happens when ice melts?",
+          "options": [
+            "It turns into steam",
+            "It turns into water",
+            "It turns into rock",
+            "It disappears"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ice melts into liquid water."
+        },
+        {
+          "question": "Which state of water can flow?",
+          "options": [
+            "Ice",
+            "Water",
+            "Steam",
+            "All of the above"
+          ],
+          "correctIndex": 1,
+          "explanation": "Only liquid water flows."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0001",
+          "breadcrumb": "**A Journey through 8 States of Water**",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0002",
+          "breadcrumb": "**A Journey through 8 States of Water** > **Activity 8.1: Let us observe** > **A Journey through 8 States of Water** > **8.1 Investigating Water’s Disappearing Act**",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0003",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.1 Investigating Water’s Disappearing Act**",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-002",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Water Turns into Vapour"
+      },
+      "hook": {
+        "en": "Ever seen water vanish? Find out where it goes!"
+      },
+      "key_idea": {
+        "en": "When water touches a hot surface, it changes into a gas called water vapour. This gas is invisible, but tiny droplets can make it look like steam. The water doesn’t disappear; it just changes form."
+      },
+      "local_example": {
+        "en": "Sprinkling water on a hot pan makes it vanish, turning into steam."
+      },
+      "check": [
+        {
+          "question": "What happens to water when it touches a hot pan?",
+          "options": [
+            "It melts",
+            "It turns into vapour",
+            "It freezes"
+          ],
+          "correctIndex": 1,
+          "explanation": "The water changes into a gas called vapour."
+        },
+        {
+          "question": "Why is water vapour invisible?",
+          "options": [
+            "It is a solid",
+            "It is a liquid",
+            "It is a gas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Vapour is a gas, which we cannot see."
+        },
+        {
+          "question": "What can make water vapour visible?",
+          "options": [
+            "Tiny droplets",
+            "Large droplets",
+            "No droplets"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tiny droplets in the vapour make it look like steam."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0004",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.1 Investigating Water’s Disappearing Act** > **Activity 8.2: Let us investigate**",
+          "page_start": 2,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0005",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.1 Investigating Water’s Disappearing Act** > **Activity 8.2: Let us investigate**",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0006",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.1 Investigating Water’s Disappearing Act** > **Activity 8.2: Let us investigate** > **A Journey through 8 States of Water** > **8.1 Investigating Water’s Disappearing Act** > **Activity 8.2: Let us investigate** > **Let us draw**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-003",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "Evaporation: Water’s Vanishing Trick"
+      },
+      "hook": {
+        "en": "Ever wondered why puddles shrink? Let’s uncover the secret behind water’s disappearance!"
+      },
+      "key_idea": {
+        "en": "Evaporation is the process where liquid water turns into vapor. It happens all the time, even at room temperature. Examples include drying wet clothes, mopped floors, and sweat on our bodies. Puddles shrink because water evaporates and sometimes also seeps into the ground."
+      },
+      "local_example": {
+        "en": "Drying of wet clothes, mopped floor, and sweat on our body are some examples of it."
+      },
+      "check": [
+        {
+          "question": "Which of the following is an example of evaporation?",
+          "options": [
+            "A puddle drying on a sunny day",
+            "A plant absorbing water",
+            "A river flowing downstream"
+          ],
+          "correctIndex": 0,
+          "explanation": "Drying of wet clothes, mopped floor, and sweat on our body are examples of evaporation."
+        },
+        {
+          "question": "Evaporation can occur at what temperature?",
+          "options": [
+            "Only at boiling point",
+            "Only at freezing point",
+            "Even at room temperature"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage states evaporation takes place continuously, even at room temperature."
+        },
+        {
+          "question": "What happens to water in a puddle?",
+          "options": [
+            "It turns into ice",
+            "It evaporates and may seep into ground",
+            "It turns into a solid"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage asks if disappearance is due to seeping, evaporation, or both."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0007",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.1 Investigating Water’s Disappearing Act** > **Activity 8.2: Let us investigate** > **Let us draw**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-004",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Condensation on Glass"
+      },
+      "hook": {
+        "en": "Why do tiny drops appear on a cold glass?"
+      },
+      "key_idea": {
+        "en": "When warm air touches a cold surface, water vapour in the air cools and turns into liquid droplets. These droplets gather on the glass and merge into larger drops, a process called condensation."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What causes water droplets on a cold glass?",
+          "options": [
+            "The glass is dirty",
+            "The air is cold",
+            "Water vapour cools and turns liquid"
+          ],
+          "correctIndex": 2,
+          "explanation": "Condensation happens when vapour cools on a cold surface."
+        },
+        {
+          "question": "What happens to the droplets after they form?",
+          "options": [
+            "They evaporate",
+            "They stay separate",
+            "They combine into larger drops"
+          ],
+          "correctIndex": 2,
+          "explanation": "Droplets merge to form bigger drops."
+        },
+        {
+          "question": "Which of the following can also show condensation?",
+          "options": [
+            "A hot metal spoon",
+            "A cold metal container",
+            "A warm wooden box"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cold metal surfaces also cause condensation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0010",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment**",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0011",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment**",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0012",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment**",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-005",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 5,
+      "title": {
+        "en": "Condensation of Water"
+      },
+      "hook": {
+        "en": "Why do dew drops appear on plants in the morning?"
+      },
+      "key_idea": {
+        "en": "Condensation is the change of water vapour in the air into liquid water when it touches a cold surface. Dew drops on plants and water on a steel plate are formed by this process."
+      },
+      "local_example": {
+        "en": "Dew drops on plants appear more in the morning because the air is cooler and the plant surface is cold, so vapour condenses into liquid."
+      },
+      "check": [
+        {
+          "question": "What is condensation?",
+          "options": [
+            "Change of liquid to gas",
+            "Change of gas to liquid",
+            "Change of solid to liquid"
+          ],
+          "correctIndex": 1,
+          "explanation": "Condensation is the change of water vapour (gas) into liquid water."
+        },
+        {
+          "question": "Where do dew drops form?",
+          "options": [
+            "On hot surfaces",
+            "On cold surfaces",
+            "In the sky"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dew drops form when vapour touches a cold surface."
+        },
+        {
+          "question": "Why are dew drops more in the morning?",
+          "options": [
+            "Air is warmer",
+            "Plants are hotter",
+            "Air is cooler"
+          ],
+          "correctIndex": 2,
+          "explanation": "In the morning the air is cooler, so vapour condenses more easily."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0013",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0014",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.4: Let us measure**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0015",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.4: Let us measure**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-006",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 6,
+      "title": {
+        "en": "Condensation and Mass Change"
+      },
+      "hook": {
+        "en": "Why does the balance go up when the glass is cold?"
+      },
+      "key_idea": {
+        "en": "When warm air touches a cold glass, water vapour turns into liquid droplets on the glass surface. These droplets add weight, so the digital balance shows an increase in mass. The water stays on the glass, not leaking through it."
+      },
+      "local_example": {
+        "en": "The experiment shows droplets forming on the outer surface of a glass tumbler while the water level inside stays the same."
+      },
+      "check": [
+        {
+          "question": "What happens to the mass reading on the balance during condensation?",
+          "options": [
+            "It decreases",
+            "It stays the same",
+            "It increases"
+          ],
+          "correctIndex": 2,
+          "explanation": "Condensation adds liquid water to the glass, increasing its weight."
+        },
+        {
+          "question": "Where does the condensed water appear?",
+          "options": [
+            "Inside the glass",
+            "On the outer surface of the glass",
+            "Both inside and outside"
+          ],
+          "correctIndex": 1,
+          "explanation": "The droplets form on the cold outer surface of the glass."
+        },
+        {
+          "question": "Can we say water is leaking through the glass from the experiment?",
+          "options": [
+            "Yes, because the mass increases",
+            "No, because the water level inside does not drop",
+            "Yes, because condensation occurs"
+          ],
+          "correctIndex": 1,
+          "explanation": "The unchanged water level inside shows no leakage; the mass increase is due to condensation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0016",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.4: Let us measure** > **Table 8.2: Measurement of mass in condensation experiment using a digital weighing balance**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0017",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.4: Let us measure** > **Table 8.2: Measurement of mass in condensation experiment using a digital weighing balance**",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0018",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.4: Let us measure** > **Table 8.2: Measurement of mass in condensation experiment using a digital weighing balance**",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-007",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 7,
+      "title": {
+        "en": "Water in Three States"
+      },
+      "hook": {
+        "en": "Ever wondered why ice keeps its shape but water flows?"
+      },
+      "key_idea": {
+        "en": "Water can be solid (ice), liquid (water), or gas (vapour). Ice keeps its shape, water flows and spreads, and vapour spreads without a shape. These differences show how water behaves in each state."
+      },
+      "local_example": {
+        "en": "Put an ice cube in one container and transfer it to another container of different shape. What changes do you notice in the shape of the ice cube?"
+      },
+      "check": [
+        {
+          "question": "Which state of water keeps its shape?",
+          "options": [
+            "Solid",
+            "Liquid",
+            "Gas"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ice (solid) keeps its shape."
+        },
+        {
+          "question": "Which state of water can flow from one container to another?",
+          "options": [
+            "Solid",
+            "Liquid",
+            "Gas"
+          ],
+          "correctIndex": 1,
+          "explanation": "Liquid water flows."
+        },
+        {
+          "question": "Which state of water spreads without a shape?",
+          "options": [
+            "Solid",
+            "Liquid",
+            "Gas"
+          ],
+          "correctIndex": 2,
+          "explanation": "Vapour (gas) spreads without a shape."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0019",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.4: Let us measure** > **Table 8.2: Measurement of mass in condensation experiment using a digital weighing balance**",
+          "page_start": 7,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0020",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.4: Let us measure** > **Table 8.2: Measurement of mass in condensation experiment using a digital weighing balance** > **A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0021",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0022",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-008",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 8,
+      "title": {
+        "en": "How Things Spread"
+      },
+      "hook": {
+        "en": "Ever wondered why water or smells reach everywhere?"
+      },
+      "key_idea": {
+        "en": "In the solid state, ice keeps its shape and does not spread. Liquid water flows, takes the shape of its container, and can spread while keeping its volume constant. Gaseous water vapour spreads out to fill all available space and is invisible. All three states show different spreading behaviours."
+      },
+      "local_example": {
+        "en": "Water vapour from drying clothes spreads into the air around us."
+      },
+      "check": [
+        {
+          "question": "Which state of water does NOT spread?",
+          "options": [
+            "Solid",
+            "Liquid",
+            "Gas"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ice (solid) keeps its shape and does not spread."
+        },
+        {
+          "question": "What happens to liquid water when poured into a cup?",
+          "options": [
+            "It keeps its shape",
+            "It spreads and keeps volume constant",
+            "It turns into gas"
+          ],
+          "correctIndex": 1,
+          "explanation": "Liquid water flows, takes the cup’s shape, and spreads while keeping its volume constant."
+        },
+        {
+          "question": "Where can we find water vapour?",
+          "options": [
+            "Only in boiling water",
+            "In the air around us",
+            "Only in ice"
+          ],
+          "correctIndex": 1,
+          "explanation": "Water vapour is present in the air, e.g., from drying clothes."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0023",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0024",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-009",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 9,
+      "title": {
+        "en": "Changing Water’s State"
+      },
+      "hook": {
+        "en": "Want to melt ice fast or freeze water?"
+      },
+      "key_idea": {
+        "en": "Water changes from solid to liquid when heat is added, and from liquid to solid when heat is removed. To melt ice, give it heat; to freeze water, cool it, e.g., by putting it in a freezer."
+      },
+      "local_example": {
+        "en": "Putting ice in a freezer makes it stay solid, while taking it out lets it melt into water."
+      },
+      "check": [
+        {
+          "question": "What happens when heat is added to ice?",
+          "options": [
+            "It turns into water",
+            "It turns into vapor",
+            "It stays ice"
+          ],
+          "correctIndex": 0,
+          "explanation": "Adding heat melts ice into liquid water."
+        },
+        {
+          "question": "How do you freeze water?",
+          "options": [
+            "Heat it",
+            "Cool it",
+            "Shake it"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cooling removes heat, causing water to become ice."
+        },
+        {
+          "question": "Which process turns liquid wax into solid?",
+          "options": [
+            "Heating",
+            "Cooling",
+            "Boiling"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cooling liquid wax makes it solid, as with coconut oil in winter."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0026",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 9,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0027",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0028",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.5: Let us identify**",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-010",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 10,
+      "title": {
+        "en": "How Fast Water Evaporates"
+      },
+      "hook": {
+        "en": "Ever wondered why a wet cloth dries faster on a windy day?"
+      },
+      "key_idea": {
+        "en": "Evaporation is the change of water from liquid to gas. It happens faster when the air is warm, dry, and moving, like on a hot, windy day. A fan or a drying cloth can also speed up evaporation."
+      },
+      "local_example": {
+        "en": "Using a fan makes the water on the cloth evaporate faster."
+      },
+      "check": [
+        {
+          "question": "Which condition speeds up evaporation?",
+          "options": [
+            "Cold and still air",
+            "Hot and windy air",
+            "Rainy day",
+            "Wet cloth"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hot and windy air moves water molecules away, so evaporation is faster."
+        },
+        {
+          "question": "What does a fan do to evaporation?",
+          "options": [
+            "It cools the water",
+            "It slows evaporation",
+            "It speeds up evaporation",
+            "It turns water into ice"
+          ],
+          "correctIndex": 2,
+          "explanation": "A fan moves air over the water, helping water molecules escape."
+        },
+        {
+          "question": "Which of these is NOT a factor that affects evaporation?",
+          "options": [
+            "Temperature",
+            "Humidity",
+            "Wind",
+            "Color of the water"
+          ],
+          "correctIndex": 3,
+          "explanation": "Color does not influence how fast water evaporates."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0031",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.6: Let us complete the diagram** > **A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.7: Let us investigate**",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-011",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 11,
+      "title": {
+        "en": "Evaporation Speed and Surface Area"
+      },
+      "hook": {
+        "en": "Why does water disappear faster on a plate than in a bottle cap?"
+      },
+      "key_idea": {
+        "en": "When water is spread out, its exposed area to air increases. A larger exposed area lets more water molecules escape into the air, so evaporation happens faster."
+      },
+      "local_example": {
+        "en": "In the experiment, water in a bottle cap evaporated slower than water spread on a plate because the plate had a larger exposed area."
+      },
+      "check": [
+        {
+          "question": "Which factor makes water evaporate faster?",
+          "options": [
+            "Less exposed area",
+            "More exposed area",
+            "Same exposed area"
+          ],
+          "correctIndex": 1,
+          "explanation": "A larger exposed area lets more water molecules escape, speeding up evaporation."
+        },
+        {
+          "question": "In the experiment, which container had a larger exposed area?",
+          "options": [
+            "Bottle cap",
+            "Plate",
+            "Both the same"
+          ],
+          "correctIndex": 1,
+          "explanation": "The plate spread the water over a larger surface than the bottle cap."
+        },
+        {
+          "question": "What would happen if the water was kept in a small cup with a small surface?",
+          "options": [
+            "Evaporation would be faster",
+            "Evaporation would be slower",
+            "No change"
+          ],
+          "correctIndex": 1,
+          "explanation": "A smaller surface means less exposed area, so evaporation is slower."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0032",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.7: Let us investigate**",
+          "page_start": 11,
+          "page_end": 11
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0034",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.7: Let us investigate** > **Table 8.4: Findings of the investigation**",
+          "page_start": 12,
+          "page_end": 12
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-012",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 12,
+      "title": {
+        "en": "Evaporation Speed in Sunlight"
+      },
+      "hook": {
+        "en": "Why does water dry faster under the sun?"
+      },
+      "key_idea": {
+        "en": "Water evaporates faster when it is exposed to sunlight because the sun’s heat gives the water molecules more energy to move and escape as vapor. In the experiment, the bottle in sunlight lost water quicker than the one in shade."
+      },
+      "local_example": {
+        "en": "In Activity 8.8, one bottle was placed in sunlight and the other in shade; the sunlit bottle’s water evaporated faster."
+      },
+      "check": [
+        {
+          "question": "Which factor made water evaporate faster in the experiment?",
+          "options": [
+            "More water in the bottle",
+            "Sunlight",
+            "Shade",
+            "Same temperature"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sunlight increased the water’s temperature, speeding up evaporation."
+        },
+        {
+          "question": "What did the students record every 15 minutes?",
+          "options": [
+            "Water level",
+            "Temperature",
+            "Time for complete evaporation",
+            "Color of water"
+          ],
+          "correctIndex": 2,
+          "explanation": "They noted the time taken for the water to evaporate completely."
+        },
+        {
+          "question": "If the experiment is repeated on a windy day, what is likely to happen?",
+          "options": [
+            "Evaporation slows down",
+            "Evaporation speeds up",
+            "No change",
+            "Water freezes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wind increases evaporation by moving air over the surface."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0035",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.7: Let us investigate** > **Table 8.4: Findings of the investigation**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0036",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.7: Let us investigate** > **Table 8.4: Findings of the investigation** > **A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.8: Let us explore**",
+          "page_start": 12,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0037",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.8: Let us explore**",
+          "page_start": 13,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-013",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 13,
+      "title": {
+        "en": "How Evaporation Makes Things Dry"
+      },
+      "hook": {
+        "en": "Ever wonder why clothes dry faster on a sunny day?"
+      },
+      "key_idea": {
+        "en": "Evaporation is the change of water from liquid to vapor. It happens faster when the air is warm, dry, or moving. Warm air can hold more water vapor, and moving air removes the vapor, letting more water evaporate."
+      },
+      "local_example": {
+        "en": "Clothes dry faster on a hot sunny day because the warm air holds more water vapor and the sun heats the clothes."
+      },
+      "check": [
+        {
+          "question": "Which factor speeds up evaporation?",
+          "options": [
+            "Cold air",
+            "High humidity",
+            "Warm, dry air"
+          ],
+          "correctIndex": 2,
+          "explanation": "Warm, dry air can hold more water vapor, so evaporation is faster."
+        },
+        {
+          "question": "Why do clothes dry slower on a rainy day?",
+          "options": [
+            "Air is dry",
+            "Air is warm",
+            "Air has high humidity"
+          ],
+          "correctIndex": 2,
+          "explanation": "Rainy days have high humidity, so water evaporates slowly."
+        },
+        {
+          "question": "What happens when water seeps through an earthen pot?",
+          "options": [
+            "It freezes",
+            "It evaporates",
+            "It boils"
+          ],
+          "correctIndex": 1,
+          "explanation": "Water seeps and evaporates, cooling the pot."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0038",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.2 Another Mystery** > **Activity 8.3: Let us experiment** > **Activity 8.8: Let us explore**",
+          "page_start": 13,
+          "page_end": 13
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0040",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect**",
+          "page_start": 14,
+          "page_end": 14
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-014",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 14,
+      "title": {
+        "en": "Pot‑in‑Pot Cooler"
+      },
+      "hook": {
+        "en": "How can two pots keep food cool without electricity?"
+      },
+      "key_idea": {
+        "en": "A pot‑in‑pot cooler uses evaporation. Water in the sand around the inner pot evaporates, taking heat from the inner pot and keeping its contents cool."
+      },
+      "local_example": {
+        "en": "The book shows a surahi, a clay pot that keeps water cold in summer."
+      },
+      "check": [
+        {
+          "question": "What is the main cooling mechanism in a pot‑in‑Pot cooler?",
+          "options": [
+            "Heat conduction",
+            "Evaporation",
+            "Radiation",
+            "Insulation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Evaporation of water from the sand removes heat from the inner pot."
+        },
+        {
+          "question": "Which material is used for the outer pot in the model?",
+          "options": [
+            "Plastic",
+            "Wood",
+            "Earthen",
+            "Metal"
+          ],
+          "correctIndex": 2,
+          "explanation": "The activity uses two earthen pots."
+        },
+        {
+          "question": "How long does it usually take for the cooler to reach a cool temperature?",
+          "options": [
+            "1–2 hours",
+            "4–5 hours",
+            "12 hours",
+            "24 hours"
+          ],
+          "correctIndex": 1,
+          "explanation": "The text says allow 4–5 hours for cooling."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0041",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model**",
+          "page_start": 14,
+          "page_end": 14
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0042",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model**",
+          "page_start": 14,
+          "page_end": 15
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0043",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model**",
+          "page_start": 15,
+          "page_end": 15
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-015",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 15,
+      "title": {
+        "en": "Water Vapour Rises"
+      },
+      "hook": {
+        "en": "Why does water rise like a balloon?"
+      },
+      "key_idea": {
+        "en": "Water vapour is lighter than air. When it is in the atmosphere, it rises just like a gas balloon. As it rises, it cools, turns into tiny droplets, and forms clouds."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What makes water vapour rise in the air?",
+          "options": [
+            "It is heavier than air",
+            "It is lighter than air",
+            "It is the same weight as air"
+          ],
+          "correctIndex": 1,
+          "explanation": "Water vapour is lighter than air, so it rises."
+        },
+        {
+          "question": "What happens to water vapour when it rises and cools?",
+          "options": [
+            "It turns into ice",
+            "It turns into droplets",
+            "It disappears"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cooling makes vapour condense into tiny droplets."
+        },
+        {
+          "question": "What do the tiny droplets form?",
+          "options": [
+            "Dust",
+            "Clouds",
+            "Rain"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tiny droplets gather to form clouds."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0044",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model**",
+          "page_start": 15,
+          "page_end": 15
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0045",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model**",
+          "page_start": 15,
+          "page_end": 16
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0046",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model** > **A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model** > **Activity 8.10: Let us engage in a group activity**",
+          "page_start": 16,
+          "page_end": 16
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-016",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 16,
+      "title": {
+        "en": "Condensation Forms Clouds"
+      },
+      "hook": {
+        "en": "Why does a bottle look cloudy after squeezing?"
+      },
+      "key_idea": {
+        "en": "When a bottle is squeezed, water vapour rises and cools. It meets tiny dust particles from a burnt newspaper. The vapour condenses around these particles, forming tiny water droplets that look like clouds inside the bottle."
+      },
+      "local_example": {
+        "en": "Adding a small burnt piece of newspaper creates invisible dust particles that attract water vapour, making clouds appear above the water."
+      },
+      "check": [
+        {
+          "question": "What happens when the bottle is squeezed?",
+          "options": [
+            "Water boils",
+            "Water vapour rises",
+            "Water freezes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Squeezing the bottle makes water vapour rise."
+        },
+        {
+          "question": "What role do the burnt newspaper particles play?",
+          "options": [
+            "They heat the water",
+            "They attract vapour",
+            "They dissolve in water"
+          ],
+          "correctIndex": 1,
+          "explanation": "The dust particles act as nuclei for condensation."
+        },
+        {
+          "question": "What do we see above the water after adding newspaper?",
+          "options": [
+            "Clear air",
+            "Clouds",
+            "Ice crystals"
+          ],
+          "correctIndex": 0,
+          "explanation": "The vapour condenses into tiny droplets, forming clouds."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0047",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model** > **Activity 8.10: Let us engage in a group activity**",
+          "page_start": 16,
+          "page_end": 16
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0048",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model** > **Activity 8.10: Let us engage in a group activity**",
+          "page_start": 16,
+          "page_end": 16
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-017",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 17,
+      "title": {
+        "en": "Water Cycle Basics"
+      },
+      "hook": {
+        "en": "Ever wondered how rain comes from the sky?"
+      },
+      "key_idea": {
+        "en": "Water moves from oceans to the air as vapour (evaporation) and falls back as rain, hail or snow (condensation). This round‑trip is called the water cycle."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What is the process of water turning into vapour called?",
+          "options": [
+            "Condensation",
+            "Evaporation",
+            "Freezing"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says evaporation is the conversion of water into vapour."
+        },
+        {
+          "question": "Which process brings water vapour back to liquid form?",
+          "options": [
+            "Melting",
+            "Condensation",
+            "Evaporation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Condensation is the conversion of vapour into liquid."
+        },
+        {
+          "question": "What is the main cycle that moves water from oceans to the sky and back?",
+          "options": [
+            "Water cycle",
+            "Solar cycle",
+            "Atmospheric cycle"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage defines the water cycle as the circulation of water."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0050",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model** > **Activity 8.11: Let us understand the process**",
+          "page_start": 17,
+          "page_end": 17
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0052",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model** > **Activity 8.11: Let us understand the process**",
+          "page_start": 18,
+          "page_end": 18
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-018",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 18,
+      "title": {
+        "en": "What is Condensation?"
+      },
+      "hook": {
+        "en": "Ever wondered how clouds form?"
+      },
+      "key_idea": {
+        "en": "Condensation is when water vapour in the air turns into liquid droplets. These tiny droplets gather to make clouds, and later fall as rain, hail or snow. It is the opposite of evaporation."
+      },
+      "local_example": {
+        "en": "The water vapour in the air condenses to form tiny droplets of water, which appear as clouds."
+      },
+      "check": [
+        {
+          "question": "Which option best describes condensation?",
+          "options": [
+            "The conversion of water into its vapour state.",
+            "The process of water changing from a liquid into gaseous state.",
+            "The formation of clouds from tiny water droplets.",
+            "The conversion of water vapour into its liquid state."
+          ],
+          "correctIndex": 3,
+          "explanation": "Condensation is the change of water vapour into liquid droplets."
+        },
+        {
+          "question": "What happens after condensation in the atmosphere?",
+          "options": [
+            "Water turns into ice directly.",
+            "Water droplets form clouds and may fall as rain.",
+            "Water evaporates into the sky.",
+            "Water becomes steam."
+          ],
+          "correctIndex": 1,
+          "explanation": "Condensed droplets gather to form clouds and can fall as rain, hail or snow."
+        },
+        {
+          "question": "Which process is the opposite of condensation?",
+          "options": [
+            "Evaporation",
+            "Precipitation",
+            "Condensation",
+            "Sublimation"
+          ],
+          "correctIndex": 0,
+          "explanation": "Evaporation is the change from liquid to vapour, opposite of condensation."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0053",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Activity 8.9: Let us make a model** > **Activity 8.11: Let us understand the process** > **A Journey through 8 States of Water** > **8.6 cooling Effect** > **Let us enhance our learning**",
+          "page_start": 19,
+          "page_end": 19
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_a_journey_through_states_of_water-019",
+      "chapter_id": "class_6_a_journey_through_states_of_water",
+      "band": "explorer",
+      "order": 19,
+      "title": {
+        "en": "Cooling by Evaporation"
+      },
+      "hook": {
+        "en": "Ever feel cool after a shower? Find out why!"
+      },
+      "key_idea": {
+        "en": "When water turns into vapor, it takes heat from the surface it leaves. This is called evaporation. The heat comes from the object (like skin or a seat), so that object becomes cooler."
+      },
+      "local_example": {
+        "en": "Wet one hand with water, blow air over it, and feel the cooling effect."
+      },
+      "check": [
+        {
+          "question": "What happens to heat when water evaporates?",
+          "options": [
+            "It stays in the water",
+            "It moves to the air",
+            "It disappears"
+          ],
+          "correctIndex": 1,
+          "explanation": "Evaporation takes heat from the surface and gives it to the air."
+        },
+        {
+          "question": "Why does a hot seat feel cooler after rain?",
+          "options": [
+            "Water adds heat",
+            "Water removes heat",
+            "Water changes color"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rainwater evaporates, taking heat from the seat and cooling it."
+        },
+        {
+          "question": "Which activity shows evaporation cooling?",
+          "options": [
+            "Boiling water",
+            "Drying clothes in sun",
+            "Washing hands with water"
+          ],
+          "correctIndex": 2,
+          "explanation": "Washing hands uses water that evaporates and cools the skin."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0056",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Let us enhance our learning**",
+          "page_start": 19,
+          "page_end": 20
+        },
+        {
+          "chunk_id": "class_6_a_journey_through_states_of_water_chunk_0057",
+          "breadcrumb": "**A Journey through 8 States of Water** > **8.6 cooling Effect** > **Let us enhance our learning** > **A Journey through 8 States of Water** > **8.6 cooling Effect** > **Learning further**",
+          "page_start": 20,
+          "page_end": 20
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

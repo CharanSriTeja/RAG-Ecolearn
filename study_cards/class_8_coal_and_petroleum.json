@@ -1,0 +1,429 @@
+{
+  "chapter_id": "class_8_coal_and_petroleum",
+  "chapter": "COAL AND PETROLEUM",
+  "class_level": 8,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T03:47:59.464795+00:00",
+  "status": "completed",
+  "total_source_chunks": 16,
+  "total_batches": 6,
+  "completed_batches": 6,
+  "cards": [
+    {
+      "card_id": "class_8_coal_and_petroleum-001",
+      "chapter_id": "class_8_coal_and_petroleum",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "Inexhaustible vs Exhaustible Resources"
+      },
+      "hook": {
+        "en": "Why can we keep using sunlight but not all coal?"
+      },
+      "key_idea": {
+        "en": "Natural resources are split into two types. Inexhaustible resources, like sunlight and air, are available in unlimited amounts and won’t run out. Exhaustible resources, such as forests, minerals, coal, and petroleum, are limited and can be used up by human activities."
+      },
+      "local_example": {
+        "en": "Coal and petroleum are examples of exhaustible natural resources mentioned in the passage."
+      },
+      "check": [
+        {
+          "question": "Which of the following is an inexhaustible natural resource?",
+          "options": [
+            "Coal",
+            "Petroleum",
+            "Sunlight",
+            "Minerals"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sunlight is listed as an inexhaustible resource in the passage."
+        },
+        {
+          "question": "What happens to exhaustible resources when they are overused?",
+          "options": [
+            "They become inexhaustible",
+            "They are replaced by new resources",
+            "They can be exhausted",
+            "They become renewable"
+          ],
+          "correctIndex": 2,
+          "explanation": "Exhaustible resources can be exhausted by human activities, as stated in the passage."
+        },
+        {
+          "question": "Which resource is NOT mentioned as exhaustible in the passage?",
+          "options": [
+            "Forests",
+            "Air",
+            "Minerals",
+            "Petroleum"
+          ],
+          "correctIndex": 1,
+          "explanation": "Air is listed as inexhaustible, not exhaustible."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0001",
+          "breadcrumb": "Activit <mark>y</mark> 3.1",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0002",
+          "breadcrumb": "Activit <mark>y</mark> 3.1 > Activit <mark>y</mark> 3.2 > _(It is a group activity)_",
+          "page_start": 1,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_coal_and_petroleum-002",
+      "chapter_id": "class_8_coal_and_petroleum",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "How Coal Forms and Is Used"
+      },
+      "hook": {
+        "en": "Ever wondered how the black rock that powers our cities came to be?"
+      },
+      "key_idea": {
+        "en": "Coal is made from dead plants buried in wetland forests. Over millions of years, pressure and heat turn them into carbon‑rich coal. It is used to cook food, run trains, generate electricity, and make products like coke, coal tar and coal gas."
+      },
+      "local_example": {
+        "en": "Coal was used in railway engines to produce steam."
+      },
+      "check": [
+        {
+          "question": "What process turns buried plants into coal?",
+          "options": [
+            "Carbonisation",
+            "Photosynthesis",
+            "Oxidation",
+            "Combustion"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says the slow conversion of dead vegetation into coal is called carbonisation."
+        },
+        {
+          "question": "Which of these is NOT a use of coal mentioned in the passage?",
+          "options": [
+            "Cooking food",
+            "Generating electricity",
+            "Making plastic directly"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists cooking, railway engines, electricity, and industry uses, but not making plastic directly."
+        },
+        {
+          "question": "What is coal tar used for?",
+          "options": [
+            "Making synthetic dyes",
+            "Fuel for cars",
+            "Cleaning clothes"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states coal tar is used to make dyes, drugs, explosives, perfumes, plastics, paints, etc."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0004",
+          "breadcrumb": "Activit <mark>y</mark> 3.2 > _(It is a group activity)_ > 3.1 Coal > 3.1 Coal > Story of Coal",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0005",
+          "breadcrumb": "3.1 Coal > Story of Coal",
+          "page_start": 2,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0006",
+          "breadcrumb": "3.1 Coal > Coke > 3.1 Coal > Coal Tar > 3.1 Coal > Coal Gas",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_coal_and_petroleum-003",
+      "chapter_id": "class_8_coal_and_petroleum",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "How Petroleum Forms"
+      },
+      "hook": {
+        "en": "Ever wondered how oil comes from the sea?"
+      },
+      "key_idea": {
+        "en": "Petroleum is made from dead sea organisms that settled on the sea floor. Covered by sand and clay, over millions of years, without air, high heat and pressure, they turned into oil and natural gas."
+      },
+      "local_example": {
+        "en": "Oil is found in Assam, Gujarat, Mumbai High and in the river basins of Godavari and Krishna."
+      },
+      "check": [
+        {
+          "question": "What helps turn dead sea organisms into petroleum?",
+          "options": [
+            "Sunlight",
+            "Air",
+            "Heat and pressure",
+            "Wind"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heat and pressure over millions of years transform the organisms into petroleum."
+        },
+        {
+          "question": "Where is petroleum found in India?",
+          "options": [
+            "Only in Assam",
+            "Only in Gujarat",
+            "In Assam, Gujarat, Mumbai High and river basins of Godavari and Krishna",
+            "Only in the Himalayas"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists these locations as places where oil is found."
+        },
+        {
+          "question": "Why does oil stay above water in deposits?",
+          "options": [
+            "Oil is heavier than water",
+            "Oil is lighter than water",
+            "Oil mixes with water",
+            "Oil is the same density as water"
+          ],
+          "correctIndex": 1,
+          "explanation": "Oil and gas are lighter than water and do not mix with it."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0007",
+          "breadcrumb": "3.1 Coal > Coal Gas > 3.2 Petroleum",
+          "page_start": 3,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0008",
+          "breadcrumb": "3.2 Petroleum > 3.2 Petroleum > Refining of Petroleum",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_coal_and_petroleum-004",
+      "chapter_id": "class_8_coal_and_petroleum",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Fossil Fuels: Limited Resources"
+      },
+      "hook": {
+        "en": "Why should we use coal, oil and gas carefully?"
+      },
+      "key_idea": {
+        "en": "Coal, petroleum and natural gas are made from dead organisms over millions of years. Their reserves are small and will last only a few hundred years. Burning them causes air pollution and global warming, so we must use them sparingly."
+      },
+      "local_example": {
+        "en": "PCRA advises people to drive at a constant speed, turn off the engine at traffic lights, and keep tyres properly inflated to save petrol/diesel."
+      },
+      "check": [
+        {
+          "question": "What makes coal, oil and gas limited resources?",
+          "options": [
+            "They are made from dead organisms over millions of years",
+            "They are found everywhere",
+            "They can be produced in labs"
+          ],
+          "correctIndex": 0,
+          "explanation": "They form slowly from dead organisms, so their reserves are small."
+        },
+        {
+          "question": "How long will the known reserves of these fuels last?",
+          "options": [
+            "A few hundred years",
+            "A few thousand years",
+            "Forever"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage says the reserves will last only a few hundred years."
+        },
+        {
+          "question": "Which practice helps reduce petrol/diesel use?",
+          "options": [
+            "Driving at high speed",
+            "Turning off the engine at traffic lights",
+            "Driving with flat tyres"
+          ],
+          "correctIndex": 1,
+          "explanation": "PCRA recommends turning off the engine at traffic lights to save fuel."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0010",
+          "breadcrumb": "3.3 Natural Gas",
+          "page_start": 5,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0011",
+          "breadcrumb": "3.3 Natural Gas > 3.4 Some Natural Resources are Limited",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0012",
+          "breadcrumb": "3.4 Some Natural Resources are Limited",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_coal_and_petroleum-005",
+      "chapter_id": "class_8_coal_and_petroleum",
+      "band": "explorer",
+      "order": 5,
+      "title": {
+        "en": "Fossil Fuels Are Exhaustible"
+      },
+      "hook": {
+        "en": "Why can we not keep using coal forever?"
+      },
+      "key_idea": {
+        "en": "Fossil fuels like coal, petroleum and natural gas were formed from dead organisms millions of years ago. Because they were created over such a long time, the amount we have now is limited. Once we use them, they cannot be replaced quickly, so they are exhaustible resources."
+      },
+      "local_example": {
+        "en": "Coal and petroleum resources are limited. We should use them judiciously."
+      },
+      "check": [
+        {
+          "question": "Which of the following is true about fossil fuels?",
+          "options": [
+            "They are renewable",
+            "They are exhaustible",
+            "They are made in laboratories"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states that fossil fuels are exhaustible resources."
+        },
+        {
+          "question": "What formed fossil fuels?",
+          "options": [
+            "Living plants today",
+            "Dead organisms millions of years ago",
+            "Artificial chemicals"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says fossil fuels were formed from the dead remains of living organisms millions of years ago."
+        },
+        {
+          "question": "Why should we use coal and petroleum carefully?",
+          "options": [
+            "They are abundant",
+            "They are exhaustible",
+            "They are clean"
+          ],
+          "correctIndex": 1,
+          "explanation": "Because they are exhaustible, we must use them wisely."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0013",
+          "breadcrumb": "3.4 Some Natural Resources are Limited > 3.4 Some Natural Resources are Limited > **<mark>KEYWORDS</mark>** > 3.4 Some Natural Resources are Limited > **<mark>KEYWORDS</mark>** > **WHAT YOU HAVE LEARNT**",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_8_coal_and_petroleum-006",
+      "chapter_id": "class_8_coal_and_petroleum",
+      "band": "explorer",
+      "order": 6,
+      "title": {
+        "en": "Mapping India’s Energy Resources"
+      },
+      "hook": {
+        "en": "Ever wondered where India’s coal and oil are hidden? Let’s find out together!"
+      },
+      "key_idea": {
+        "en": "India has many coal, petroleum, and natural gas deposits. By looking at an outline map, you can mark where these resources are found and also see where petroleum refineries are built. This helps us understand why certain places are chosen for energy production."
+      },
+      "local_example": {
+        "en": "Mark the places on a map where coal, petroleum, and natural gas are found and show where petroleum refineries are situated."
+      },
+      "check": [
+        {
+          "question": "Which activity helps identify where coal is found in India?",
+          "options": [
+            "Drawing a map",
+            "Reading a book",
+            "Watching a movie"
+          ],
+          "correctIndex": 0,
+          "explanation": "Drawing a map lets you mark coal locations."
+        },
+        {
+          "question": "What should you mark on the map besides coal?",
+          "options": [
+            "Cities",
+            "Petroleum refineries",
+            "Schools"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says to show where petroleum refineries are situated."
+        },
+        {
+          "question": "Why is it useful to map energy resources?",
+          "options": [
+            "To know where to build factories",
+            "To find new sports venues",
+            "To learn about history"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mapping helps decide where to build power plants and refineries."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_8_coal_and_petroleum_chunk_0016",
+          "breadcrumb": "Extended Learning — Activities and Projects",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}

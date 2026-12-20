@@ -1,0 +1,817 @@
+{
+  "chapter_id": "class_6_materials_around_us",
+  "chapter": "Materials Around Us",
+  "class_level": 6,
+  "band": "explorer",
+  "model": "openai/gpt-oss-20b",
+  "generated_at": "2026-12-17T02:18:52.544927+00:00",
+  "status": "in_progress",
+  "total_source_chunks": 59,
+  "total_batches": 18,
+  "completed_batches": 12,
+  "cards": [
+    {
+      "card_id": "class_6_materials_around_us-001",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 1,
+      "title": {
+        "en": "What Are Materials?"
+      },
+      "hook": {
+        "en": "Ever wondered what your pencil or chair is made of?"
+      },
+      "key_idea": {
+        "en": "A material is any substance used to make an object. Common materials include paper, wood, cloth, glass, metal, plastic, and clay. All objects around us are made from one or more of these materials."
+      },
+      "local_example": {
+        "en": "Objects are made of paper, wood, cloth, glass, metal, plastic, clay, and so on."
+      },
+      "check": [
+        {
+          "question": "Which of the following is NOT mentioned as a material in the passage?",
+          "options": [
+            "Paper",
+            "Wood",
+            "Stone",
+            "Plastic"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists paper, wood, cloth, glass, metal, plastic, clay, but not stone."
+        },
+        {
+          "question": "What term is used for the substance that creates an object?",
+          "options": [
+            "Element",
+            "Compound",
+            "Material",
+            "Product"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage defines any substance used to create an object as a material."
+        },
+        {
+          "question": "Which material is used to make a crucible according to the passage?",
+          "options": [
+            "Clay and iron",
+            "Wood and glass",
+            "Plastic and metal",
+            "Paper and cloth"
+          ],
+          "correctIndex": 0,
+          "explanation": "The passage states that a crucible is made of clay and iron."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0001",
+          "breadcrumb": "**6.1 Observing Objects Around Us**",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0002",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials**",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-002",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 2,
+      "title": {
+        "en": "Classifying Objects and Materials"
+      },
+      "hook": {
+        "en": "Why do we group things together?"
+      },
+      "key_idea": {
+        "en": "Classification is the method of arranging objects or materials into groups based on a common property such as shape, colour, hardness, softness, shine, dullness or the material they are made of. This helps us understand and organize the world around us."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What is the main idea of classification?",
+          "options": [
+            "Sorting by colour",
+            "Sorting by size",
+            "Sorting by a common property",
+            "Sorting by taste"
+          ],
+          "correctIndex": 2,
+          "explanation": "Classification groups items that share a common property."
+        },
+        {
+          "question": "Which property can be used to group objects in Activity 6.2?",
+          "options": [
+            "Weight",
+            "Temperature",
+            "Colour",
+            "Sound"
+          ],
+          "correctIndex": 2,
+          "explanation": "The activity asks to group by any common property, e.g., colour."
+        },
+        {
+          "question": "Why can an object be made from different materials?",
+          "options": [
+            "Because materials are interchangeable",
+            "Because objects can be made from multiple materials",
+            "Because classification is wrong",
+            "Because objects are always single material"
+          ],
+          "correctIndex": 1,
+          "explanation": "An object can be made from different materials and some materials can make more than one object."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0004",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > Let us explore materials further. > **Activity 6.2: Let us group**",
+          "page_start": 2,
+          "page_end": 3
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0005",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > Let us explore materials further. > **Activity 6.2: Let us group**",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-003",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 3,
+      "title": {
+        "en": "Choosing Materials for Objects"
+      },
+      "hook": {
+        "en": "Why does a tumbler need special material?"
+      },
+      "key_idea": {
+        "en": "We pick a material for an object by looking at its properties and the object’s purpose. For example, a tumbler must hold water, so it needs a material that is water‑tight and safe for food."
+      },
+      "local_example": {
+        "en": "A tumbler is made of a material that can hold water without leaking, as shown in Fig. 6.2."
+      },
+      "check": [
+        {
+          "question": "What decides which material is used for an object?",
+          "options": [
+            "Its color",
+            "Its properties and purpose",
+            "Its weight"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says we choose a material depending on its properties and the purpose."
+        },
+        {
+          "question": "Why can’t a paper‑like cloth tumbler store water?",
+          "options": [
+            "It is too heavy",
+            "It is not water‑tight",
+            "It is too expensive"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage states that the material must be capable of holding water."
+        },
+        {
+          "question": "Which part of a pen can be made of different materials?",
+          "options": [
+            "Ink",
+            "Plastic body",
+            "All parts"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage gives the example that a pen may have plastic, metal and ink parts."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0007",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > Let us explore materials further. > **Activity 6.3: Let us think**",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0008",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > Let us explore materials further. > **Activity 6.3: Let us think**",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-004",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 4,
+      "title": {
+        "en": "Classifying Materials by Properties"
+      },
+      "hook": {
+        "en": "Why do we group kitchen items together?"
+      },
+      "key_idea": {
+        "en": "Materials can be grouped by their properties such as shape, colour, texture, or how they behave. In the passage, objects are grouped by shape, colour, or material, showing that similar properties bring items together."
+      },
+      "local_example": {
+        "en": "In a kitchen, similar utensils are placed together, and a grocer keeps spices, pulses, and grains in separate corners."
+      },
+      "check": [
+        {
+          "question": "Which property is NOT mentioned for grouping objects in the passage?",
+          "options": [
+            "Shape",
+            "Colour",
+            "Weight",
+            "Material"
+          ],
+          "correctIndex": 2,
+          "explanation": "The passage lists shape, colour, and material, but not weight."
+        },
+        {
+          "question": "Why do sports balls have different materials?",
+          "options": [
+            "To look colourful",
+            "To fit the sport’s needs",
+            "To be heavier",
+            "To be cheaper"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage says balls are made of specific materials for specific sports."
+        },
+        {
+          "question": "What is an example of grouping by material?",
+          "options": [
+            "All red items together",
+            "All round items together",
+            "All plastic items together",
+            "All heavy items together"
+          ],
+          "correctIndex": 2,
+          "explanation": "Grouping by material means putting all plastic items together."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0012",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > Let us explore materials further. > **Activity 6.4: Let us explore**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0013",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > Let us explore materials further. > **Activity 6.4: Let us explore**",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-005",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 5,
+      "title": {
+        "en": "Lustrous vs Non‑Lustrous"
+      },
+      "hook": {
+        "en": "Why does a metal shine while wood does not?"
+      },
+      "key_idea": {
+        "en": "Materials that shine when light falls on them are called lustrous. Most lustrous materials are metals like iron, copper, aluminium, but some non‑metals can be made shiny by polishing or coating. When a material loses its shine, it becomes non‑lustrous."
+      },
+      "local_example": {
+        "en": "Freshly cut iron shows a bright shine, but after exposure to air it becomes dull."
+      },
+      "check": [
+        {
+          "question": "Which of the following is a lustrous material?",
+          "options": [
+            "Wood",
+            "Paper",
+            "Copper"
+          ],
+          "correctIndex": 2,
+          "explanation": "Copper is a metal that naturally shines."
+        },
+        {
+          "question": "A material that has lost its shine after exposure to air is called?",
+          "options": [
+            "Lustrous",
+            "Non‑lustrous",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "explanation": "It has become non‑lustrous."
+        },
+        {
+          "question": "Which statement is true?",
+          "options": [
+            "All shiny materials are metals.",
+            "All metals are shiny.",
+            "Some shiny materials are not metals."
+          ],
+          "correctIndex": 2,
+          "explanation": "Some non‑metals can be made shiny by polishing."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0014",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.1 Observe and identify appearance of materials**",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0016",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.1 Observe and identify appearance of materials**",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-006",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 6,
+      "title": {
+        "en": "Transparent Materials"
+      },
+      "hook": {
+        "en": "Can you see through them? Find out which materials let light pass!"
+      },
+      "key_idea": {
+        "en": "Transparent materials allow light to pass through so we can see objects on the other side. Examples are glass, water, air, and cellophane paper. They are used in windows, bottles, and clear sheets."
+      },
+      "local_example": {
+        "en": "Glass, water, air, cellophane paper are transparent."
+      },
+      "check": [
+        {
+          "question": "Which material is NOT transparent?",
+          "options": [
+            "Glass",
+            "Wood",
+            "Water",
+            "Cellophane"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wood blocks light, so it is not transparent."
+        },
+        {
+          "question": "What can you see through a glass window?",
+          "options": [
+            "The wall behind it",
+            "The sky",
+            "Both",
+            "Neither"
+          ],
+          "correctIndex": 2,
+          "explanation": "Glass lets light pass, so you can see both the sky and the wall."
+        },
+        {
+          "question": "Which of these is a transparent material?",
+          "options": [
+            "Brick",
+            "Plastic",
+            "Air",
+            "Stone"
+          ],
+          "correctIndex": 2,
+          "explanation": "Air lets light pass, making it transparent."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0021",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.3 Explore materials through which one can see or cannot see**",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-007",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 7,
+      "title": {
+        "en": "Types of Materials by Light"
+      },
+      "hook": {
+        "en": "Can you guess which material hides objects and which lets light pass?"
+      },
+      "key_idea": {
+        "en": "Materials are classified by how they let light pass. Opaque materials block light (e.g., wood, cardboard, metals). Translucent materials let some light through but blur images (e.g., butter paper, frosted glass). Transparent materials let light pass clearly (e.g., window glass)."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which material is opaque?",
+          "options": [
+            "Butter paper",
+            "Wood",
+            "Frosted glass"
+          ],
+          "correctIndex": 1,
+          "explanation": "Wood is an example of an opaque material that does not let light pass."
+        },
+        {
+          "question": "Which material is translucent?",
+          "options": [
+            "Window glass",
+            "Butter paper",
+            "Metal"
+          ],
+          "correctIndex": 1,
+          "explanation": "Butter paper is a translucent material that lets light through but not clearly."
+        },
+        {
+          "question": "Which material is transparent?",
+          "options": [
+            "Wood",
+            "Frosted glass",
+            "Window glass"
+          ],
+          "correctIndex": 2,
+          "explanation": "Window glass is a transparent material that lets light pass clearly."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0022",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.3 Explore materials through which one can see or cannot see**",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-008",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 8,
+      "title": {
+        "en": "How Things Dissolve in Water"
+      },
+      "hook": {
+        "en": "Ever wonder why sugar vanishes in a glass?"
+      },
+      "key_idea": {
+        "en": "When a substance like sugar or salt is added to water, its tiny particles spread out and mix with the water molecules. This process is called dissolving. The substance becomes invisible because its particles are now evenly distributed in the liquid."
+      },
+      "local_example": {
+        "en": "Ghulan’s mother mixed sugar and salt in water and they disappeared after a while."
+      },
+      "check": [
+        {
+          "question": "What happens to sugar when it is added to water?",
+          "options": [
+            "It floats on top",
+            "It dissolves",
+            "It turns into a solid"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sugar spreads out in water and becomes invisible, meaning it dissolves."
+        },
+        {
+          "question": "Which of these is NOT a reason sugar disappears in water?",
+          "options": [
+            "It dissolves",
+            "It reacts with water",
+            "It spreads out"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sugar does not chemically react with water; it simply dissolves."
+        },
+        {
+          "question": "What is the main process when salt is added to water?",
+          "options": [
+            "Melting",
+            "Dissolving",
+            "Burning"
+          ],
+          "correctIndex": 1,
+          "explanation": "Salt spreads into the water, a process called dissolving."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0025",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.3 Explore materials through which one can see or cannot see** > **Table 6.4: Classification of objects** > **Translucent**",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0026",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.3 Explore materials through which one can see or cannot see** > **Table 6.4: Classification of objects** > **Translucent** > **6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.3 Explore materials through which one can see or cannot see** > **Activity 6.7: Let us explore**",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-009",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 9,
+      "title": {
+        "en": "Soluble and Insoluble Materials"
+      },
+      "hook": {
+        "en": "Why does sugar vanish in water but sand stays?"
+      },
+      "key_idea": {
+        "en": "When a material dissolves in water, it is called soluble. If it does not mix and stays visible, it is insoluble. The passage shows sugar dissolving while sand does not."
+      },
+      "local_example": {
+        "en": "Sugar disappears in water, showing it is soluble."
+      },
+      "check": [
+        {
+          "question": "Which material is soluble in water?",
+          "options": [
+            "Sand",
+            "Sugar",
+            "Sawdust"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sugar dissolves in water as shown in the passage."
+        },
+        {
+          "question": "What happens to sand when mixed with water?",
+          "options": [
+            "It dissolves",
+            "It stays visible",
+            "It turns into dust"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sand does not disappear, so it is insoluble."
+        },
+        {
+          "question": "If a material does not disappear after stirring, it is",
+          "options": [
+            "Soluble",
+            "Insoluble",
+            "Both"
+          ],
+          "correctIndex": 1,
+          "explanation": "The passage defines insoluble as not mixing with water."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0030",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Table 6.1: Identify materials** > **6.3.3 Explore materials through which one can see or cannot see** > **Activity 6.7: Let us explore** > **Table 6.5: Mixing different materials in water**",
+          "page_start": 11,
+          "page_end": 11
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-010",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 10,
+      "title": {
+        "en": "Measuring Mass with Simple Weights"
+      },
+      "hook": {
+        "en": "Ever wondered how we know which cup is heavier?"
+      },
+      "key_idea": {
+        "en": "Mass is the amount of matter in an object. By putting cups on a balance, we can compare their masses and see which one is heavier or lighter."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which cup would be heaviest based on the activity?",
+          "options": [
+            "Cup A (water)",
+            "Cup B (sand)",
+            "Cup C (pebbles)"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pebbles are denser than sand, so the cup with pebbles will weigh more."
+        },
+        {
+          "question": "What property helps us compare the cups?",
+          "options": [
+            "Color",
+            "Size",
+            "Mass"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mass is the property measured by the balance."
+        },
+        {
+          "question": "If two cups have the same mass, what will the balance show?",
+          "options": [
+            "One side goes down",
+            "Both sides stay level",
+            "The balance breaks"
+          ],
+          "correctIndex": 1,
+          "explanation": "Equal masses keep the balance level."
+        }
+      ],
+      "do_next": null,
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0033",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Make your own ORS!** > **6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Make your own ORS!** > **Activity 6.8: Let us measure**",
+          "page_start": 12,
+          "page_end": 12
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0034",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Make your own ORS!** > **Activity 6.8: Let us measure**",
+          "page_start": 12,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-011",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 11,
+      "title": {
+        "en": "Mass vs Weight"
+      },
+      "hook": {
+        "en": "Why does a heavier object feel heavier?"
+      },
+      "key_idea": {
+        "en": "Mass is the amount of matter in an object. Weight is the force that gravity pulls on that mass. A heavier object has more mass, so its weight is larger. In everyday language we often use weight to mean mass, but they are different."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "Which statement is true about mass and weight?",
+          "options": [
+            "Mass is the same everywhere, weight changes with gravity.",
+            "Weight is the same everywhere, mass changes with gravity.",
+            "Mass and weight are always the same.",
+            "Neither mass nor weight depends on gravity."
+          ],
+          "correctIndex": 0,
+          "explanation": "Mass is constant; weight varies with gravity."
+        },
+        {
+          "question": "If two objects have the same mass, what can we say about their weights on Earth?",
+          "options": [
+            "They have different weights.",
+            "They have the same weight.",
+            "Weight depends on color.",
+            "Weight depends on shape."
+          ],
+          "correctIndex": 1,
+          "explanation": "On the same planet, equal masses give equal weights."
+        },
+        {
+          "question": "In the passage, what is used to show the difference between mass and weight?",
+          "options": [
+            "A paper cup with water.",
+            "Two glass tumblers.",
+            "A bag on a seat.",
+            "A classroom bell."
+          ],
+          "correctIndex": 0,
+          "explanation": "The paper cup with water is weighed to illustrate mass and weight."
+        }
+      ],
+      "do_next": {
+        "game_id": "eco-quiz"
+      },
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0035",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Make your own ORS!** > **Activity 6.8: Let us measure**",
+          "page_start": 13,
+          "page_end": 13
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "card_id": "class_6_materials_around_us-012",
+      "chapter_id": "class_6_materials_around_us",
+      "band": "explorer",
+      "order": 12,
+      "title": {
+        "en": "Matter, Mass and Volume"
+      },
+      "hook": {
+        "en": "Ever wondered what makes up everything around you?"
+      },
+      "key_idea": {
+        "en": "Anything that takes up space and has weight is called matter. Its weight is measured in grams (g) or kilograms (kg), and the space it occupies is called volume, measured in litres (L) or millilitres (mL)."
+      },
+      "local_example": {
+        "en": ""
+      },
+      "check": [
+        {
+          "question": "What is the unit of mass in the International System of Units?",
+          "options": [
+            "kg",
+            "g",
+            "L"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kilogram (kg) is the SI unit of mass."
+        },
+        {
+          "question": "Which unit measures the space occupied by matter?",
+          "options": [
+            "kg",
+            "g",
+            "L"
+          ],
+          "correctIndex": 2,
+          "explanation": "Volume is measured in litres (L) or millilitres (mL)."
+        },
+        {
+          "question": "If an object has mass 7 kg, how should it be written?",
+          "options": [
+            "7kg",
+            "7 kg",
+            "7kgs"
+          ],
+          "correctIndex": 1,
+          "explanation": "Write a space between number and unit: 7 kg."
+        }
+      ],
+      "do_next": null,
+      "sources": [
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0040",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Make your own ORS!** > **6.3.6 Space and volume**",
+          "page_start": 15,
+          "page_end": 15
+        },
+        {
+          "chunk_id": "class_6_materials_around_us_chunk_0041",
+          "breadcrumb": "**6.1 Observing Objects Around Us** > **Activity 6.1: Let us identify** > **Make your own ORS!** > **6.3.6 Space and volume**",
+          "page_start": 15,
+          "page_end": 15
+        }
+      ],
+      "reviewed": true
+    }
+  ]
+}
