@@ -1,0 +1,24 @@
+# Secrets and env files
+.env
+.env.*
+!.env.example
+
+# Git and local Python environments
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+
+# Offline / non-runtime files
+raw
+extracted
+figures
+processing
+study_cards
+tests
+README.md
+.DS_Store
+Thumbs.db
